@@ -1,7 +1,7 @@
 ---
 layout: collection
 title: Prevention in the app community
-description: Prevention in the App is a new community bringing together colleagues across the Digital Prevention Service Portfolio and Product & Platforms who are delivering prevention-related services, journeys and capabilities through the NHS App. It's a space to step back from our individual work, understand what others are doing and find opportunities to work together.
+description: A community for teams delivering prevention-related services through the NHS App. A space to connect, share knowledge, and reuse approaches.
 area: cross-digital-prevention-services
 eleventyNavigation:
   key: Prevention in the app community
