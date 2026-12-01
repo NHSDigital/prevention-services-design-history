@@ -17,7 +17,7 @@ That's why we've started the Prevention in the app community.
 
 ## What is the community?
 
-Prevention in the app is a community for people delivering prevention services, journeys and capabilities through the NHS app – across the Digital Prevention Services Portfolio and Product & Platforms.
+Prevention in the app is a community for people delivering prevention services, journeys and capabilities through the NHS app – across the [Digital Prevention Services Portfolio](https://www.digital-prevention-services.nhs.uk) and Product & Platforms.
 
 We meet for an hour, roughly once a month. One or two teams talk about something they've worked on: the problem, what they tried, what got in the way. Then we work through a shared question together. It's deliberately not a broadcast. Everyone comes in at the same level, and the point is the conversation, not the slides.
 
