@@ -41,7 +41,7 @@ Instead, we tried a Copilot notebook as a drafting companion. We built several v
 ## The importance of the right inputs
 It was obvious that a tool that depends on good inputs has to make that finding and adding those inputs easy. Notebooks only answer from the sources you give them. That helps prevent hallucinations and irrelevant answers, but it puts the burden on the user. People new to DPIAs didn't know which documents to add, and in a short session most skipped through the 'boring' part of finding documents to add so they could start using the chat interactions straight away. Testers also wanted it to draw on external advice as well as internal documents, which wasn't possible.
 
-[img]
+![Screenshot of a Copilot notebook with content about Information Governance](app/policy-and-communications/2026/12/Developing-an-AI-IG-Coach/Notebook.jpg "One of the prototype notebooks we tested")
 
 ## Rapidly changing tools
 Shortly after we shared the notebooks for wider testing, Microsoft redesigned them and our examples and instructions stopped working. Features also move between basic and premium licences of AI tools. We can't assume that what works today will work for others next month, so we now share what we learn about the approach rather than step-by-step instructions. But that makes it challenging to scale a single approach, even within a single organisation. 
