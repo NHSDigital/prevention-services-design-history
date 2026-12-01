@@ -32,7 +32,7 @@ Some of these are quick fixes. Others are cultural change that will take longer,
 The clearest immediate gap was that there was no one agreed version of the intended approach. Teams had already created their own Confluence and SharePoint pages, so approaches differed and IG colleagues faced extra coordination. Working with IG specialists and team representatives, we agreed a single description of the approach and published it on SharePoint. We also discussed it with communities of practice, framing keeping data secure as a user need of our services.
 A single source of guidance was a useful first step, but it wouldn't change the quality of conversations or DPIAs on its own. So we explored what else might help.
 
-[Img]
+![Screenshots of four different pieces of guidance og how to approach IG within the NHS](/policy-and-communications/2026/12/Developing-an-AI-IG-Coach/Guidance.jpg "Examples of IG and DPIA guidance found across NHS England")
 
 ## Prototyping using notebooks
 There was a lot of appetite to automate the completion of DPIA templates using, which in theory was possible using Power Automate. Licence and permission limits stopped us, but we also realised the approach would favour completing the document over improving the team's thinking and decisions.
