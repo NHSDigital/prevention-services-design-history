@@ -1,7 +1,7 @@
 ---
 layout: collection
 title: Prevention in the app community
-description: A community for teams delivering prevention-related services through the NHS App. A space to connect, share knowledge, and reuse approaches.
+description: A space to connect, share and reuse approaches.
 area: cross-digital-prevention-services
 eleventyNavigation:
   key: Prevention in the app community
