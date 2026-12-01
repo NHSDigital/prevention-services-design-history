@@ -5,7 +5,6 @@ description: A space to connect, share and reuse approaches.
 area: cross-digital-prevention-services
 eleventyNavigation:
   key: Prevention in the app community
-  parent: Managing my health
 pagination:
   data: collections.pita-community
   reverse: true
