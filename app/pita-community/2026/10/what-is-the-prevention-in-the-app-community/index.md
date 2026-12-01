@@ -36,7 +36,7 @@ As the NHS app moves [from a front door to a companion for people's health](http
 
 ## Follow along
 
-If you're building prevention services for the app, or about to, you're welcome. Drop us a message and we'll add you to the invite.
+If you're building prevention services for the app, or are about to, you're welcome. Drop us a message and we'll add you to the invite.
 
 We'll write up what comes out of the sessions here, including the connections they make between teams.
 
