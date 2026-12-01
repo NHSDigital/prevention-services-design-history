@@ -9,7 +9,7 @@ author:
 
 There's a lot happening across prevention services in the NHS app.
 
-Teams are developing new services, improving existing journeys, researching user needs and solving difficult problems. But when we're heads-down delivering our own work, it's not always easy to see the bigger picture.
+Teams are developing services, researching user needs and solving difficult problems. But when we're heads-down delivering our own work, it's not always easy to see the bigger picture.
 
 We might be tackling similar challenges, learning things that would be useful to others, or working on different parts of the same user journey without realising it.
 
