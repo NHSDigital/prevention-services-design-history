@@ -32,7 +32,7 @@ It should help with four things.
 
 People don't experience the NHS as a set of separate products owned by different teams. They see one app, and they expect it to help them understand their health and do something about it. If someone books a screening, gets a result and is pointed towards support, that's one journey to them – even if three teams built it.
 
-As the NHS app moves from a front door to a companion for people's health, the joins between services matter more. And it's hard to design good joins when the people building each side don't know each other.
+As the NHS app moves [from a front door to a companion for people's health](https://digital.nhs.uk/blog/transformation-blog/2026/the-nhs-app-from-digital-front-door-to-lifelong-companion), the joins between services matter more. And it's hard to design good joins when the people building each side don't know each other.
 
 ## Follow along
 
