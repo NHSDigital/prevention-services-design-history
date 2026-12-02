@@ -1,7 +1,7 @@
 ---
 title: Developing an AI agent to support information governance conversations
 description: Using data effectively, in a safe way, is essential to improving health outcomes. We've explored how AI could enable teams to understand the policy landscape so they ask better questions. 
-date: 2026-12-01
+date: 2026-12-03
 tags:
   - AI
   - prototype
