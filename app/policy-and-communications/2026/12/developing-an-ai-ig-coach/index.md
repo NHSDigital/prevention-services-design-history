@@ -38,7 +38,7 @@ A single source of guidance was a useful first step, but it wouldn't change the 
 ![Screenshots of four different pieces of guidance of how to approach IG within the NHS](Guidance.jpg)
 
 ## Prototyping using notebooks
-There was a lot of appetite to automate the completion of DPIA templates using, which in theory was possible using Power Automate. Licence and permission limits stopped us, but we also realised the approach would favour completing the document over improving the team's thinking and decisions.
+There was a lot of appetite to automate the completion of DPIA templates, which in theory was possible using [Power Automate] (https://www.microsoft.com/en-us/power-platform/products/power-automate/), a low-code business process automation tool. Licence and permission limits stopped us, but we also realised the approach would favour completing the document over improving the team's thinking and decisions.
 
 Instead, we tried a Copilot notebook as a drafting companion. We built several versions with different sources and prompts, then watched colleagues use it in informal usability sessions and asked them to review the output.
 
@@ -73,6 +73,9 @@ We still believe the best route to "safe by design" is embedding NHS-specific ex
 
 We are still a bit unsure about:
 
-* The need for all conversations to be powered via an LLM Agent. Lots of the questions are simple decision trees, so we’re exploring ‘offline’ options.
-* The risk of giving teams false confidence that they know the answers, and the impact that could have on relationships with SMEs - if they rely too heavily on the agent’s suggestions
+* the need for all conversations to be powered via an agent powered by a large language model. Lots of the questions are simple decision trees, so we’re exploring ‘offline’ options.
+* the risk of giving teams false confidence that they know the answers, and the impact that could have on relationships with SMEs - if they rely too heavily on the agent’s suggestions
+
+## Next steps
+We've got more teams lined up to trial the coach, and want to get their feedback before improving it or changing direction. We're also aware that there's other people exploring similar challenges and potentially similar solutions across the NHS, so would be keen to hear from any others actively looking at opportunities to improve assurance processes. 
 
