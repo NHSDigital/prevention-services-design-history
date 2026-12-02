@@ -4,8 +4,8 @@ description: Making it easy for staff to run a breast screening clinic
 date: 2026-12-02
 author: Rebecca Cottrell
 opengraphImage:
-  src: /manage-breast-screening/2026/09/ [tbc]
-  alt: tbc
+  src: /manage-breast-screening/2026/12/clinic-list-redesign/clinic-overview.png
+  alt: Redesigned clinic list showing filter and tabs, with remaining tab selected showing a list of participants
 tags:
   - beta
   - prototype
