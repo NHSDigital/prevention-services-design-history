@@ -11,8 +11,8 @@ author:
   - Alistair Ruff
   - Oli Lovell
 opengraphImage:
-  src: /your-service/2025/12/post-title/image-name.png
-  alt: Alternative text for the lead image
+  src: /app/policy-and-communications/2026/12/Developing-an-AI-IG-Coach/Guidance.jpg
+  alt: Screenshots of four different pieces of guidance of how to approach IG within the NHS
 ---
 Information governance (IG) matters in the NHS. People expect their data to be stored safely, used appropriately and for their benefit. The consequences of getting it wrong are serious, but it also needs to work well enough that data can be used to improve health outcomes.
 This post describes what we've learned from testing one way of helping delivery teams in the Digital Prevention Services Portfolio (DPSP) have better, earlier conversations with IG colleagues. We're calling it an AI "coach" and it's still an experiment for now. Most of what we've learned is about the problem and the challenges of developing AI prototypes, rather than whether an Agent is the best answer.
