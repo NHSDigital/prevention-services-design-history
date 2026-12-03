@@ -38,7 +38,7 @@ A single source of guidance was a useful first step, but it wouldn't change the 
 ![Screenshots of four different pieces of guidance of how to approach IG within the NHS](Guidance.jpg)
 
 ## Prototyping using notebooks
-There was a lot of appetite to automate the completion of DPIA templates, which in theory was possible using [Power Automate] (https://www.microsoft.com/en-us/power-platform/products/power-automate/), a low-code business process automation tool. Licence and permission limits stopped us, but we also realised the approach would favour completing the document over improving the team's thinking and decisions.
+There was a lot of appetite to automate the completion of DPIA templates, which in theory was possible using [Power Automate](https://www.microsoft.com/en-us/power-platform/products/power-automate/), a low-code business process automation tool. Licence and permission limits stopped us, but we also realised the approach would favour completing the document over improving the team's thinking and decisions.
 
 Instead, we tried a Copilot notebook as a drafting companion. We built several versions with different sources and prompts, then watched colleagues use it in informal usability sessions and asked them to review the output.
 
