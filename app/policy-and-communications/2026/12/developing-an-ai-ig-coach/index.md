@@ -11,7 +11,7 @@ author:
   - Alistair Ruff
   - Oli Lovell
 opengraphImage:
-  src: /app/policy-and-communications/2026/12/developing-an-ai-ig-coach/Guidance.jpg
+  src: /policy-and-communications/2026/12/developing-an-ai-ig-coach/Guidance.jpg
   alt: Screenshots of four different pieces of guidance of how to approach IG within the NHS
 ---
 Information governance (IG) matters in the NHS. People expect their data to be stored safely, used appropriately and for their benefit. The consequences of getting it wrong are serious, but it also needs to work well enough that data can be used to improve health outcomes.
