@@ -23,7 +23,7 @@ It tells users:
 * who is attending a clinic and when 
 * their appointment status (for example, `scheduled`, `checked in`, `in progress`) 
 
-It’s a visual representation of everything going on in the clinic that day, allowing for the smooth running the clinic. 
+It’s a visual representation of everything going on in the clinic that day, allowing for the smooth running of the clinic. 
 
 The redesigned clinic list needed to better support the tasks associated with running of the clinic. Our previous iteration of the clinic list didn’t allow searching or sorting, and hid some information (for example, it showed special appointment, but not the actual reason for the special appointment). 
 
