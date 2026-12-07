@@ -44,8 +44,8 @@ The notebooks were evolving into Python scripts, making it easier to run the col
 **Who was all this information actually for?**
 
 We could keep collecting more data. We could build more reports, add more integrations and produce increasingly sophisticated analyses.
-There was certainly enough material to keep us occupied, but collecting information isn't the same as making it useful. Within Digital Prevention Services Portfolio (henceforth DPSP), teams had plenty of ways to describe *what* they were delivering.
-They had much less accessible information about *how* their delivery systems and infrastructure were behaving. How long did work take to move through a team? How frequently were changes reaching production? How reliably were those changes being delivered?
+There was certainly enough material to keep us occupied, but collecting information isn't the same as making it useful. Within Digital Prevention Services Portfolio (henceforth DPSP), teams had plenty of ways to describe **what** they were delivering.
+They had much less accessible information about **how** their delivery systems and infrastructure were behaving. How long did work take to move through a team? How frequently were changes reaching production? How reliably were those changes being delivered?
 And, perhaps more importantly, were those things getting better or worse? We wanted engineering teams to have the evidence to answer those questions themselves.
 Not simply to produce another set of reports for leadership, but to give engineers information they could use to understand their own work, discuss problems, and make the case for improvement.
 
