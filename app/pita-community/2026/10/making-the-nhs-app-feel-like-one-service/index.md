@@ -53,7 +53,7 @@ For other teams, there's a broader lesson here.
 
 ## Designing for coherence across the NHS app
 
-An NHS app designer talked about designing for coherence: making different services feel like parts of one experience rather than a collection of separate destinations.
+The NHS app lead designer talked about [designing for coherence](https://design-history.nhsapp.service.nhs.uk/design-for-coherence/): making different services feel like parts of one experience rather than a collection of separate destinations.
 
 The NHS app grew by bringing together services that teams designed and built on their own. That can leave users navigating between different experiences, even when they're trying to complete a single task.
 
@@ -61,7 +61,7 @@ As more services are built natively into the app, rather than linked out to, the
 
 But nobody holds the whole picture. Individual teams know their services, users and technical constraints. The central app team sees the overall experience. Neither view is enough on its own.
 
-**To create something coherent, we need to understand how the pieces fit together and make space for teams to influence that wider picture.**
+To create something coherent, we need to understand how the pieces fit together, design together, and make space for teams to influence that wider picture.
 
 ## What would help teams design together?
 
@@ -69,9 +69,7 @@ One of the most useful moments came during the discussion that followed.
 
 A colleague asked what teams should actually do differently to design for coherence.
 
-A colleague asked what teams should actually do differently.
-
-It's the right question. Telling teams to 'think beyond their service' is easy. Knowing what that means on a Tuesday afternoon is harder.
+It's the right question. Telling teams to 'think beyond their service' is easy. Knowing what that means when you're trying to stitch services together is harder.
 
 We can encourage teams to think beyond their own services, but they also need to know where the NHS app is heading, what constraints exist and where they can influence decisions.
 
