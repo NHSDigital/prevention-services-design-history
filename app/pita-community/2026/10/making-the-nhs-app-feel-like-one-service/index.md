@@ -7,7 +7,7 @@ author:
   - Steve Messer
 ---
 
-^ What we learned from the first [Prevention in the app community](/2026/10/what-is-the-prevention-in-the-app-community/) session about creating joined-up experiences, sharing research and designing beyond our own services.
+What we learned from the first [Prevention in the app community](/2026/10/what-is-the-prevention-in-the-app-community/) session about creating joined-up experiences, sharing research and designing beyond our own services.
 
 Imagine receiving an invitation to book a vaccination. You follow a link, check which vaccinations you need, read some information and book an appointment.
 
