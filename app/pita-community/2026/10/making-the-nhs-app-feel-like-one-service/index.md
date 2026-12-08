@@ -49,7 +49,7 @@ The team is using these findings to shape what comes next: clearer language, mor
 
 For other teams, there's a broader lesson here.
 
-**Personalisation is more than showing people the right information. They need to understand what it means for them and what to do next.**
+Personalisation is more than showing people the right information. They need to understand what it means for them and what to do next.
 
 ## Designing for coherence across the NHS app
 
