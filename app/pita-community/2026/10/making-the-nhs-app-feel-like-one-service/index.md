@@ -29,7 +29,7 @@ The team reviewed content across vaccination services, including NHS.UK, the Nat
 
 None of it was wrong. But someone moving between services could read different words for the same thing. That's a problem when we're asking people to understand their health information and take action.
 
-Rather than fix inconsistencies after launch, the team now agrees terminology with other services up front. They're starting with the vaccination catch-up programme for 16- to 24-year-olds.
+Rather than fix inconsistencies after launch, the team now agrees terminology with other services up front. They're starting with the vaccination catch-up programme for people aged 16 to 24.
 
 It's a useful approach for other teams to consider: **look at the whole journey, identify where language or interactions differ, and work together to resolve those differences before they reach users.**
 
