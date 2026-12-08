@@ -1,5 +1,5 @@
 ---
-title: We had plenty of data - What we needed was a product
+title: "We had plenty of data: What we needed was a product"
 description: How an exploration of engineering health became the metrics dashboard for Digital Prevention Services.
 date: 2026-12-07
 tags:
