@@ -7,7 +7,7 @@ author:
   - Steve Messer
 ---
 
-^ What we learned from the first [Prevention in the app community](/2026/10/what-is-the-prevention-in-the-app-community/) session about creating joined-up experiences, sharing research and designing beyond our own services.
+What we learned from the first [Prevention in the app community](/2026/10/what-is-the-prevention-in-the-app-community/) session about creating joined-up experiences, sharing research and designing beyond our own services.
 
 Imagine receiving an invitation to book a vaccination. You follow a link, check which vaccinations you need, read some information and book an appointment.
 
@@ -15,7 +15,7 @@ To users, that's one journey. But behind the scenes, several teams designed and 
 
 How do we make those separate parts feel like one connected experience?
 
-That question ran through our first Prevention in the app community session in October. Colleagues from the Digital Prevention Services Portfolio and Product & Platforms came together to share what they're working on, what they're learning and where we might help each other.
+That question ran through our first Prevention in the app community session in October. Colleagues from [Digital Prevention Services](https://www.digital-prevention-services.nhs.uk) and Product & Platforms came together to share what they're working on, what they're learning and where we might help each other.
 
 ## When the information is right, but the experience doesn't quite join up
 
@@ -29,9 +29,12 @@ The team reviewed content across vaccination services, including NHS.UK, the Nat
 
 None of it was wrong. But someone moving between services could read different words for the same thing. That's a problem when we're asking people to understand their health information and take action.
 
-Rather than fix inconsistencies after launch, the team now agrees terminology with other services up front. They're starting with the vaccination catch-up programme for 16- to 24-year-olds.
+Rather than fix inconsistencies after launch, the team now agrees terminology with other services up front. They're starting with the vaccination catch-up programme for people aged 16 to 24.
 
-It's a useful approach for other teams to consider: **look at the whole journey, identify where language or interactions differ, and work together to resolve those differences before they reach users.**
+It's a useful approach for other teams to consider:
+- look at the whole journey
+- identify where language or interactions differ
+- work together to resolve those differences before they reach users
 
 ## What young adults told us about vaccination journeys
 
@@ -49,7 +52,7 @@ The team is using these findings to shape what comes next: clearer language, mor
 
 For other teams, there's a broader lesson here.
 
-**Personalisation is more than showing people the right information. They need to understand what it means for them and what to do next.**
+Personalisation is more than showing people the right information. They need to understand what it means for them and what to do next.
 
 ## Designing for coherence across the NHS app
 
@@ -100,4 +103,4 @@ It's another example of a challenge that crosses service boundaries. Improving a
 
 Some of the most useful learning happens when someone recognises a problem they've already run into themselves and shares how they worked through it.
 
-**People experience the NHS app as one service. Designing it that way takes all of us.**
+People experience the NHS app as one service. Designing it that way takes all of us.
