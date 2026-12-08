@@ -105,4 +105,4 @@ It's another example of a challenge that crosses service boundaries. Improving a
 
 Some of the most useful learning happens when someone recognises a problem they've already run into themselves and shares how they worked through it.
 
-**People experience the NHS app as one service. Designing it that way takes all of us.**
+People experience the NHS app as one service. Designing it that way takes all of us.
