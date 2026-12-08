@@ -64,7 +64,7 @@ As more services are built natively into the app, rather than linked out to, the
 
 But nobody holds the whole picture. Individual teams know their services, users and technical constraints. The central app team sees the overall experience. Neither view is enough on its own.
 
-**To create something coherent, we need to understand how the pieces fit together and make space for teams to influence that wider picture.**
+To create something coherent, we need to understand how the pieces fit together and make space for teams to influence that wider picture.
 
 ## What would help teams design together?
 
