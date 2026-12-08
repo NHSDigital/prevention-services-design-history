@@ -1,6 +1,6 @@
 ---
 title: Launching HPV self-testing private beta 
-description: HPV self-testing has been rolled out to 200,000 people. Understand what private beta means and what our next steps are.
+description: HPV self-testing has been rolled out to a subset of people. Understand what private beta means and what our next steps are.
 date: 2026-11-19
 tags:
   - research
@@ -17,7 +17,7 @@ On the 25th August 2026 we began rolling out our new [HPV self-testing service](
 
 Many eligible people do not attend cervical screening appointments. Prior research has shown that some people face barriers to attending screening in person, including practical, emotional and accessibility related reasons. HPV self-testing aims to provide an alternative way to participate in screening by allowing people to take a sample at home. 
 
-As part of the private beta, 200,000 people who have not responded to cervical screening are being invited to take part. 
+As part of the private beta, a subset of the people who have not responded to cervical screening are being invited to take part. 
 
 ## What is a private beta and why is it important? 
 
@@ -25,7 +25,7 @@ To quote [GOV.UK]( https://www.gov.uk/service-manual/agile-delivery/how-the-beta
 
 > The beta phase is where you … start building it for real… You’ll start in private beta by inviting a limited number of people to use your service.
 
-This is the time to test our service in the real world with people who would use it. By doing this on a smaller scale, inviting 200,000 people rather than all 4 million people who have not responded to cervical screening, we can minimise risk and identify opportunities to improve the service. 
+This is the time to test our service in the real world with people who would use it. By doing this on a smaller scale, inviting a subset of people rather than all 4 million people who have not responded to cervical screening, we can minimise risk and identify opportunities to improve the service. 
 
 ## What are we testing? 
 
@@ -44,7 +44,7 @@ A key part of a private beta is testing the full end-to-end journey. For HPV sel
  
 Invitations are going out via the NHS App, text message, email or letter respectively, and once invited you will be able to order a free kit through the NHS App or the telephone helpline. 
 
-The self-testing kit contains a swab, which is used to collect a sample from the vagina. How you do the test depends on which type of test kit you have either Copan FLOQSwabs or Hologic Aptima. The sample is then posted back to the NHS for free, where it is checked for high-risk HPV. 
+The self-testing kit contains a swab, which is used to collect a sample from the vagina. How you do the test depends on which type of test kit you have. The sample is then posted back to the NHS for free, where it is checked for high-risk HPV. 
 
 ![Image of example of what HPV self-testing kit looks like](kit.jpg)
  
