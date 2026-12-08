@@ -72,7 +72,6 @@ One of the most useful moments came during the discussion that followed.
 
 A colleague asked what teams should actually do differently to design for coherence.
 
-A colleague asked what teams should actually do differently.
 
 It's the right question. Telling teams to 'think beyond their service' is easy. Knowing what that means on a Tuesday afternoon is harder.
 
