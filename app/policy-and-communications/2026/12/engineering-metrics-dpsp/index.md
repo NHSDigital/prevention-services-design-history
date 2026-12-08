@@ -73,5 +73,5 @@ We didn't make the decision to focus on DORA in isolation. NHS England's Enginee
 
 We saw an opportunity. Rather than developing a DPSP-specific dashboard that might eventually compete with other engineering reporting initiatives, we could build something that complemented the bigger ambition. If we could demonstrate a useful DORA capability within DPSP, it might eventually become part of the broader NHS England engineering ‘health service’.
 
-[^1]: <https://en.wikipedia.org/wiki/Hobbit#Lifestyle>  "Jupyter notebooks are a way of writing queries in data in Python. They can also contain visualisation of results. They are self contained ‘books’ that can be stored edited and reused. They are great for single purpose problem solving and often form the basis of larger and more complex queries."
-[^2]: <https://dora.dev/> "More details on DORA."
+[^1]: <https://en.wikipedia.org/wiki/Hobbit#Lifestyle>  Jupyter notebooks are a way of writing queries in data in Python. They can also contain visualisation of results. They are self contained ‘books’ that can be stored edited and reused. They are great for single purpose problem solving and often form the basis of larger and more complex queries.
+[^2]: <https://dora.dev/> More details on DORA.
