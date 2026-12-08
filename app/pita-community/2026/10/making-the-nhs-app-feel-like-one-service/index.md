@@ -15,7 +15,7 @@ To users, that's one journey. But behind the scenes, several teams designed and 
 
 How do we make those separate parts feel like one connected experience?
 
-That question ran through our first Prevention in the app community session in October. Colleagues from the Digital Prevention Services Portfolio and Product & Platforms came together to share what they're working on, what they're learning and where we might help each other.
+That question ran through our first Prevention in the app community session in October. Colleagues from [Digital Prevention Services](https://www.digital-prevention-services.nhs.uk) and Product & Platforms came together to share what they're working on, what they're learning and where we might help each other.
 
 ## When the information is right, but the experience doesn't quite join up
 
