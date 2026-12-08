@@ -22,7 +22,7 @@ GitHub and Jira contain an enormous amount of information about how engineering 
 All of that activity leaves traces much like an electrocardiogram (ECG) or a scan of a patient would.
 The question the initiators of the work wanted to answer was what those traces could tell us about the beating heart of our digital services.
 
-The original work consisted of a collection of [Jupyter notebooks][1] that extracted and analyzed this information.
+The original work consisted of a collection of Jupyter notebooks [^1] that extracted and analyzed this information.
 
 These notebooks output comma-separated values (CSV) files, Markdown reports and visualizations showing, for example, when deployments happened, where work spent its time and how activity moved through engineering workflows.
 
@@ -48,9 +48,9 @@ They had much less accessible information about **how** their delivery systems a
 
 That was a different ambition from building an increasingly capable collection tool. It meant we needed to stop thinking primarily about what data we could extract and start thinking about what people would find useful.
 
-### We would start with something engineering relevant: [DORA metrics][2]
+### We would start with something engineering relevant: DORA metrics
 
-[DORA][2] gave us a recognised starting point for understanding software delivery through four measures:
+DORA [^2] gave us a recognised starting point for understanding software delivery through four measures:
 
 * Deployment frequency
 * Lead time for changes
@@ -73,5 +73,5 @@ We didn't make the decision to focus on DORA in isolation. NHS England's Enginee
 
 We saw an opportunity. Rather than developing a DPSP-specific dashboard that might eventually compete with other engineering reporting initiatives, we could build something that complemented the bigger ambition. If we could demonstrate a useful DORA capability within DPSP, it might eventually become part of the broader NHS England engineering ‘health service’.
 
-[1]: <https://en.wikipedia.org/wiki/Hobbit#Lifestyle>  "Jupyter notebooks are a way of writing queries in data in Python. They can also contain visualisation of results. They are self contained ‘books’ that can be stored edited and reused. They are great for single purpose problem solving and often form the basis of larger and more complex queries."
-[2]: <https://dora.dev/> "More details on DORA."
+[^1]: <https://en.wikipedia.org/wiki/Hobbit#Lifestyle>  "Jupyter notebooks are a way of writing queries in data in Python. They can also contain visualisation of results. They are self contained ‘books’ that can be stored edited and reused. They are great for single purpose problem solving and often form the basis of larger and more complex queries."
+[^2]: <https://dora.dev/> "More details on DORA."
