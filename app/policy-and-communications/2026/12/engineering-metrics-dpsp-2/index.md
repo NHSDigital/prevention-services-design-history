@@ -15,7 +15,7 @@ author:
   - Rob Stearn
 ---
 
-This post continues the journey we took building internal tooling to understand engineering health in teams. [You can read the first part here](https://design-history.prevention-services.nhs.uk/policy-and-communications/2026/12/engineering-metrics-dpsp/).
+This post continues the journey we took building internal tooling to understand engineering health in teams. [You can read the first part here](/policy-and-communications/2026/12/engineering-metrics-dpsp/).
 
 ## Moving from concept to actuality
 
@@ -60,7 +60,7 @@ With such a small team, we couldn't possibly understand every engineering workfl
 
 We had to give them something real to respond to. I've often described our approach this way:
 
-> *We're not afraid of being wrong. We're afraid of not hearing that we're wrong.*
+> **We're not afraid of being wrong. We're afraid of not hearing that we're wrong.**
 
 Whilst we weren’t interested in shipping broken software or knowingly presenting misleading information as fact, we knew that moving quickly would mean it was wrong in **some** way.
 
