@@ -107,11 +107,3 @@ As Suppliers integrate with NHS Notify, the team will continue to support the pr
 We considered locations for early adopters and identified potential candidates due to demographic and geographical richness; they will be a subject to further conversations with the national programme and Suppliers as part of any future test and learn approach. Timeline is dependent on several factors and to be confirmed.  
 ### Future proofing 
 The team wants to learn from an early adopters release and be able to scale up use of NHS Notify quickly. Therefore, the next communication types need to be planned for, and to cater for quite complex DES scenarios (such as fixed, partially fixed, open appointments). NHS Notify templates ownership model also needs detailed design work to ensure it can balance national standards with local service delivery needs.  
-
-
-![Alt text for an image](/your-service/2025/12/post-title/image.jpg)
-
-This image has a visible caption:
-
-![Alt text for an image](nhs-logo.png "Caption for the image")
-
