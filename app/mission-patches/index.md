@@ -117,6 +117,15 @@ groups:
         image:
           alt: Managing my health mission patch showing an orca leaping through a yellow ring reading DPSP and Managing my health
           src: managing-my-health-whale.png
+  - title: Personalised prevention service
+    description: The team chose an owl as their mascot.
+    columns: 3
+    type: "secondary"
+    items:
+      - description: The mission patch for the Personalised prevention service, created in July 2026.
+        image:
+          alt: Personalised Prevention Services mission patch showing a burrowing owl tilting its head in front of a burrow, inside a blue ring
+          src: pps-owl-mission-patch.png
   - title: Mission patch print specifications
     description: >
       We use [Diginate](http://diginate.com) to print our stickers. Recommended specifications:
@@ -160,5 +169,9 @@ groups:
         image:
           alt: VDS Ideas Summit 2025
           src: vds-ideas-summit-2025.png
+      - description: This sticker celebrated the Vaccination Digital Services (VDS) Away Day in November 2026, exploring the future of vaccinations.
+        image:
+          alt: Vaccination Digital Services 2026 Away Day sticker showing a syringe-shaped rocket launching from Earth into a starry sky, with the words 'Exploring the future of vaccinations'
+          src: vds-away-day-2026-sticker.png
 
 ---
