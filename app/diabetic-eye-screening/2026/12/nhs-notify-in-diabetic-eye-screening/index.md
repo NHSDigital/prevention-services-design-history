@@ -24,7 +24,7 @@ Diabetic eye screening is run by the internal NHS England national programme. It
 DES is delivered by two external suppliers: IHI/InHealth and NEC. They provide software to local diabetic eye screening programmes (DESPs) and help them deliver the DES services. There are 55 local DESPs that run services in regions. Suppliers and DESPs are responsible for meeting programme standards and KPIs and have some reasonable flexibility in how they approach it. 
 
 ![A map of England illustrating locations of DESPs supported by one of the suppliers.](
-DESPs_England_map_dh.png.png "Representation of DESPs locations and suppliers supporting them in England. The map contains public sector information licensed under the Open Government Licence v3.0.")
+DESPs_England_map_dh.png "Representation of DESPs locations and suppliers supporting them in England. The map contains public sector information licensed under the Open Government Licence v3.0.")
 
 DES is quite a unique programme compared to bowel cancer screening or cervical cancer screening because it doesn’t have a one national platform that’s managed by NHS England, such as Bowel Cancer Screening System (BCSS) or Cervical Screening Management System (CSMS).  
 
