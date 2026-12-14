@@ -20,16 +20,16 @@ This is a brand-new service and people using HPV self-testing kits at home will 
 
 ## What we did
 
-To hedge our bets and prepare for any issues or delays, we combined: 
+To hedge our bets and prepare for any issues or delays, we combined:
 
-1. remote interviews with 4 people who had not responded to previous cervical screening invitations  
-   - non-responders are notoriously difficult to recruit but are ultimately the target users of the service  
-2. in-person testing with English language learners  
-   - to improve accessibility, we wanted to test instructions with people who may have more challenges understanding the language 
-3. unmoderated testing with 67 people through UserZoom 
+1. remote interviews with 4 people who had not responded to previous cervical screening invitations
+   - non-responders are notoriously difficult to recruit but are ultimately the target users of the service
+2. in-person testing with English language learners
+   - to improve accessibility, we wanted to test instructions with people who may have more challenges understanding the language
+3. unmoderated testing with 67 people through UserZoom
    - we wanted scale to ensure we could get a sense of how common issues might be
 
-In total, **79 people** took part. The sample included people who spoke English as a second language, people from minority ethnic groups, and people with disabilities. 
+In total, **79 people** took part. The sample included people who spoke English as a second language, people from minority ethnic groups, and people with disabilities.
 
 ### In-person testing
 
