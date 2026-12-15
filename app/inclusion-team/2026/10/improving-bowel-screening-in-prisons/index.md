@@ -31,8 +31,8 @@ We aimed to investigate the impact of GP Spine registration – also known as Ge
 
 Bowel screening for the general public is automatic. Everyone who is eligible can participate, as long as they are:
 
-* between 50 and 74 years old
-* registered with a GP on Spine
+- between 50 and 74 years old
+- registered with a GP on Spine
 
 For the prison population, bowel screening depends on patient choice around GP registration, or it might depend on manual processes in prisons.
 
@@ -40,8 +40,8 @@ For the prison population, bowel screening depends on patient choice around GP r
 
 Currently, people who are being detained in prison can decide whether to be GMS registered or not. There are 3 possible outcomes of this decision:
 
-* when someone says “yes” to GMS registration and record sharing, their prison GP is noted on Spine and healthcare information becomes known to the prison healthcare team
-* when someone says “no” to GMS registration, they still have access to the prison GP, and either:
+- when someone says “yes” to GMS registration and record sharing, their prison GP is noted on Spine and healthcare information becomes known to the prison healthcare team
+- when someone says “no” to GMS registration, they still have access to the prison GP, and either:
   - stay registered with their community GP on Spine if they were already registered with them
   - have no GP recorded on Spine (with GP status “unknown” or lack of information)
 
@@ -57,10 +57,10 @@ We wanted to understand all the steps and operational processes that enabled the
 
 The steps included:
 
-* an entry into the prison
-* being invited to bowel screening and offered [a FIT kit](https://www.nhs.uk/tests-and-treatments/bowel-cancer-screening/)
-* conditions in which the test can be done and potential barriers
-* transferring or leaving the prison
+- an entry into the prison
+- being invited to bowel screening and offered [a FIT kit](https://www.nhs.uk/tests-and-treatments/bowel-cancer-screening/)
+- conditions in which the test can be done and potential barriers
+- transferring or leaving the prison
 
 ### Research in prisons
 
@@ -70,10 +70,10 @@ To understand the lived experience of the participants and what it takes to prov
 
 To untangle organisational and delivery context, we worked in collaboration with around 80 subject matter experts (SMEs) and stakeholders across NHS England. They included the:
 
-* National Digital Screening team
-* Bowel Screening Programme (clinical) team
-* Health and Justice (H&J) national and regional teams
-* Health and Justice Information System (HJIS) team
+- National Digital Screening team
+- Bowel Screening Programme (clinical) team
+- Health and Justice (H&J) national and regional teams
+- Health and Justice Information System (HJIS) team
 
 We met with key stakeholders regularly during working group sessions. They allowed us to update on recent progress, receive feedback and align on direction. Also, they helped us build good relationships, trust and invaluable collaboration with experts in their domains.
 

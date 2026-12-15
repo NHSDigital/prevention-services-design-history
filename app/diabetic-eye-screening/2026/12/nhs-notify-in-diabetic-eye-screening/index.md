@@ -24,8 +24,7 @@ Diabetic eye screening is run by the internal NHS England national programme. It
 
 DES software is delivered by two external suppliers: IHI/InHealth and NEC. They provide software to NHS-commissioned local diabetic eye screening programmes (DESPs) and help them deliver the DES services. There are 55 local DESPs that run services in regions. Suppliers and DESPs are responsible for meeting programme standards and KPIs and have some reasonable flexibility in how they approach it.
 
-![A map of England illustrating locations of DESPs supported by one of the suppliers.](
-DESPs_England_map_dh.png "Representation of DESPs locations and suppliers supporting them in England. The map contains public sector information licensed under the Open Government Licence v3.0.")
+![A map of England illustrating locations of DESPs supported by one of the suppliers.](DESPs_England_map_dh.png 'Representation of DESPs locations and suppliers supporting them in England. The map contains public sector information licensed under the Open Government Licence v3.0.')
 
 DES is quite a unique programme compared to bowel cancer screening or cervical cancer screening because it doesn’t have a single national platform that’s managed by NHS England, such as Bowel Cancer Screening System (BCSS) or Cervical Screening Management System (CSMS).  
 
@@ -62,36 +61,36 @@ It may translate into a few user journeys, depending on someone’s circumstance
 
 **1a. A person is registered with the NHS app and uses notifications.**
 
-![NHS app invitation journey starting with NHS app notification.](Journey1a.png "NHS-App first invitation journey when NHS app notifications are used.")
+![NHS app invitation journey starting with NHS app notification.](Journey1a.png 'NHS-App first invitation journey when NHS app notifications are used.')
 
-* NHS app message is sent.
-* They see a notification informing them of a new NHS app message.
-* When they click on it, they’re taken to the NHS app Messages section, where they see the invitation to diabetic eye screening appointment and can open it.
-* If they interact with the invitation, we consider them being invited.
-* If they don’t open the NHS app message within 24 hours, NHS sends a text notification about a message waiting for them in the NHS app, with a link to NHS login profile on NHS.UK too – so that they can access it in a web browser if needed.
-* If they don’t open the NHS app message within 24 hours, NHS Notify sends a letter by post invitation.
-* If a person has access needs registered in the system, NHS Notify sends a relevant alternative format by post alongside the NHS app message.
+- NHS app message is sent.
+- They see a notification informing them of a new NHS app message.
+- When they click on it, they’re taken to the NHS app Messages section, where they see the invitation to diabetic eye screening appointment and can open it.
+- If they interact with the invitation, we consider them being invited.
+- If they don’t open the NHS app message within 24 hours, NHS sends a text notification about a message waiting for them in the NHS app, with a link to NHS login profile on NHS.UK too – so that they can access it in a web browser if needed.
+- If they don’t open the NHS app message within 24 hours, NHS Notify sends a letter by post invitation.
+- If a person has access needs registered in the system, NHS Notify sends a relevant alternative format by post alongside the NHS app message.
 
 **1b. A person is registered with the NHS app but doesn’t use NHS app notifications.**
 
-![NHS-App journey starting with a text message notification.](Journey1b.png "NHS-App first journey when notifications are not used.")
+![NHS-App journey starting with a text message notification.](Journey1b.png 'NHS-App first journey when notifications are not used.')
 
-* NHS app message is sent.
-* They receive a text notification about a message waiting for them in the NHS app, with a link to NHS login profile on NHS.UK too – so that they can access it in a web browser if needed.
-* If they don’t open the NHS app message within 48 hours, NHS Notify sends a letter by post invitation.
-* If a person has access needs registered in the system, NHS Notify sends a relevant alternative format by post alongside the NHS app message.
+- NHS app message is sent.
+- They receive a text notification about a message waiting for them in the NHS app, with a link to NHS login profile on NHS.UK too – so that they can access it in a web browser if needed.
+- If they don’t open the NHS app message within 48 hours, NHS Notify sends a letter by post invitation.
+- If a person has access needs registered in the system, NHS Notify sends a relevant alternative format by post alongside the NHS app message.
 
 **2. A person didn’t register with the NHS app, or is younger than 18 years old, or/and has a legal guardian – a letter by post invitation journey.**
 
-* They are sent a letter by post.
-* Because NHS proxy access doesn’t have a messaging function yet people under 18 years old or/and with a legal guardian are sent a letter by post, addressed to their parents or a guardian, as it happens now.
-* If a person has access needs registered in the system, NHS Notify sends a relevant alternative format by post alongside the standardised letter.
+- They are sent a letter by post.
+- Because NHS proxy access doesn’t have a messaging function yet people under 18 years old or/and with a legal guardian are sent a letter by post, addressed to their parents or a guardian, as it happens now.
+- If a person has access needs registered in the system, NHS Notify sends a relevant alternative format by post alongside the standardised letter.
 
 ## Impact on the service processes
 
 When introduced, NHS Notify will impact service processes and current delivery responsibilities. DESPs and suppliers will manage the delivery of a pathway, and some communication will be handled by NHS Notify. National templates will be set us allowing for some flexibility to address local services’ needs.
 
-![A process of DES invitation process - from diagnosis and identifying a participant, through NHS Notify invitations, potential Patient portal use, reminders, taking a screening test and further communication.](Process.png "A process of DES invitation when NHS Notify and NHS app are used.")
+![A process of DES invitation process - from diagnosis and identifying a participant, through NHS Notify invitations, potential Patient portal use, reminders, taking a screening test and further communication.](Process.png 'A process of DES invitation when NHS Notify and NHS app are used.')
 
 ## Accessibility and inclusion
 
