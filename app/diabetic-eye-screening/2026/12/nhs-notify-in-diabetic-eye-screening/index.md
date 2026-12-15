@@ -21,7 +21,7 @@ For the past couple of months, we explored what good looks like for NHS Notify i
 ### How DES works
 Diabetic eye screening is run by the internal NHS England national programme. It sets the standards, such as a service specification, and key performance indicators (KPIs), and oversees the delivery in the whole of England.  
 
-DES software is delivered by two external suppliers: IHI/InHealth and NEC. They provide software to NHS commissioned local diabetic eye screening programmes (DESPs) and help them deliver the DES services. There are 55 local DESPs that run services in regions. Suppliers and DESPs are responsible for meeting programme standards and KPIs and have some reasonable flexibility in how they approach it. 
+DES software is delivered by two external suppliers: IHI/InHealth and NEC. They provide software to NHS-commissioned local diabetic eye screening programmes (DESPs) and help them deliver the DES services. There are 55 local DESPs that run services in regions. Suppliers and DESPs are responsible for meeting programme standards and KPIs and have some reasonable flexibility in how they approach it. 
 
 ![A map of England illustrating locations of DESPs supported by one of the suppliers.](
 DESPs_England_map_dh.png "Representation of DESPs locations and suppliers supporting them in England. The map contains public sector information licensed under the Open Government Licence v3.0.")
