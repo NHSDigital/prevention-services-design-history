@@ -97,7 +97,7 @@ To improve the instructions, we:
 - improved imagery and use of colour to highlight important information and make steps easier to distinguish 
 - added clearer anatomical guidance, including labelling where the cervix is located
 - reordered steps to better reflect how people naturally use the kit 
-- moved warnings earlier in the process and adding additional warnings to prevent common mistakes, such as spilling liquid or handling the swab incorrectly 
+- moved warnings earlier in the process and added additional warnings to prevent common mistakes, such as spilling liquid or handling the swab incorrectly 
 - simplified return instructions so they consistently state that samples should be returned within 24 hours 
 - ensured supporting information and video content addressed common concerns, including insertion depth, movement during testing, and swabbing duration 
 - introduced clearer envelope labelling and an adhesive seal to make return packaging easier to identify and use 
