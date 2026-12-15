@@ -69,7 +69,7 @@ Our user research also uncovered two confusing elements related to these forms t
 
 ### 1. Different ways to add a mastectomy
 
-During an appointment a participant might say that they'd had breast cancer, or they could say they'd had a mastectomy. 
+During an appointment a participant might say that they'd had breast cancer, or they could say they'd had a mastectomy.
 
 We present these as separate options within our medical history section.
 
@@ -97,7 +97,7 @@ Our original forms had a way for users to say if there was any tissue to scan or
 
 ![Our old form with mastectomy options with tissue remaining or no tissue remaining](mastectomy-tissue-options.png)
 
-The purpose of this was to establish if images needed to be taken. If not, we planned to design something that would advise against taking images of that side, avoiding any unnecessary radiation exposure for the participant. But this is not a black and white distinction based on the presence of tissue alone. 
+The purpose of this was to establish if images needed to be taken. If not, we planned to design something that would advise against taking images of that side, avoiding any unnecessary radiation exposure for the participant. But this is not a black and white distinction based on the presence of tissue alone.
 
 There will always be some residual tissue left behind after a mastectomy. It's down to the mammographer to decide whether images need to be taken or not.
 
