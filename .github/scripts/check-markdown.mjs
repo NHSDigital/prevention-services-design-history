@@ -396,7 +396,11 @@ export function getMistakes(baseRef) {
     // e.g. "diff --git a/app/test.md b/app/test.md"
     const diffFileMatch = rawLine.match(/^diff --git a\/.+ b\/(.+)$/)
     if (diffFileMatch) {
-      currentFile = diffFileMatch[1].endsWith('.md') ? diffFileMatch[1] : null
+      currentFile =
+        diffFileMatch[1].startsWith('app/') &&
+        diffFileMatch[1].endsWith('.md')
+          ? diffFileMatch[1]
+          : null
       lineNumber = 0
       continue
     }
