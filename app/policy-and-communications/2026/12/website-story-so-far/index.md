@@ -10,7 +10,7 @@ author:
   - Lidiya Tosheva
   - Frankie Roberto
 opengraphImage:
-  src: /your-service/2025/12/post-title/image-name.png
+  src: /policy-and-communications/2026/12/website-story-so-far/first-version.png
   alt: Screenshot of the DPSP home page when it was first published in 2025
 ---
 
