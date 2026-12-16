@@ -8,6 +8,7 @@ tags:
 author:
   - Giles Turnbull
   - Lidiya Tosheva
+  - Frankie Roberto
 opengraphImage:
   src: /your-service/2025/12/post-title/image-name.png
   alt: Screenshot of the DPSP home page when it was first published in 2025
