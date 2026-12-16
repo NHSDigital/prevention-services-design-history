@@ -158,7 +158,7 @@ Design outcome: actionable, evidence-based strategic and tactical recommendation
 
 Find out more:
 *	[‘Improving bowel screening in prisons’]( /inclusion-team/2026/10/improving-bowel-screening-in-prisons/)
-*	[What we learned about designing for people in prison through user research]( https://design-history.prevention-services.nhs.uk/inclusion-team/2026/10/designing-for-people-in-prison-ur/)
+*	[What we learned about designing for people in prison through user research]( /inclusion-team/2026/10/designing-for-people-in-prison-ur/)
 
 ## The inclusion journey
 Working towards services that are more accessible, inclusive and equitable is most fruitful when it is embedded in team’s ways of working and not treated as an afterthought. It’s perfectly fine to start small, learn from others, including patients and clinical colleagues, and see what works well in each setting. 
