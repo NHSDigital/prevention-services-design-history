@@ -15,7 +15,7 @@ opengraphImage:
 
 We've been iterating and improving the [DPSP website](https://www.digital-prevention-services.nhs.uk) since summer 2025. We've made some good progress, but there are still many improvements to make. 
 
-The first version was a very simple text-heavy page. Later, we began adding information about the largest sub-areas of DPSP (vaccinations and screening), and moved some existing content over from other NHS-run domains (such as [nhs.uk]() and [digital.nhs.uk]()). Later still, we moved most of the home page text to a separate [about us](about) page.
+The first version was a very simple text-heavy page. Later, we began adding information about the largest sub-areas of DPSP (vaccinations and screening), and moved some existing content over from other NHS-run domains (such as [nhs.uk](https://www.nhs.uk) and [digital.nhs.uk](https://digital.nhs.uk)). Later still, we moved most of the home page text to a separate [about us](https://www.digital-prevention-services.nhs.ukabout) page.
 
 ![The first DPSP home page published in 2025](first-version.png)
 
