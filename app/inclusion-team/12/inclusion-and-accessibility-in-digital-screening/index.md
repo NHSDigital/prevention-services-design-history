@@ -157,7 +157,7 @@ Accessibility, inclusion and/or equity aspects of the service considered: litera
 Design outcome: actionable, evidence-based strategic and tactical recommendations for improving service issues and increasing equitable access to bowel screening among people in prisons.
 
 Find out more:
-*	[‘Improving bowel screening in prisons’]( https://design-history.prevention-services.nhs.uk/inclusion-team/2026/10/improving-bowel-screening-in-prisons/)
+*	[‘Improving bowel screening in prisons’]( /inclusion-team/2026/10/improving-bowel-screening-in-prisons/)
 *	[What we learned about designing for people in prison through user research]( https://design-history.prevention-services.nhs.uk/inclusion-team/2026/10/designing-for-people-in-prison-ur/)
 
 ## The inclusion journey
