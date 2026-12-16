@@ -137,7 +137,7 @@ Design outcome: improvements to how digital service collects the shisha smoking 
 
 Find out more:
 *	['Why and how we used co-design to understand shisha smoking history']( /lung-health-check/2026/10/why-and-how-we-used-codesign/) 
-*	['Learning how to capture shisha smoking history through co-design'](https://design-history.prevention-services.nhs.uk/lung-health-check/2026/10/shisha-smoking-history-codesign/)
+*	['Learning how to capture shisha smoking history through co-design'](/lung-health-check/2026/10/shisha-smoking-history-codesign/)
 
 ### 2.	HPV self-testing: usability and accessibility research
 Groups involved: female and non-binary participants, mostly 24-54 years old, who had diverse ethnic background and sexuality. Some of them were blind or had low vision and used were screen users and/or were neurodivergent.
