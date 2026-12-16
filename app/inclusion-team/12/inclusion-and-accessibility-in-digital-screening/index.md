@@ -147,7 +147,7 @@ Cultural and personal aspects of smoking shisha, language and translation needs.
 Female and non-binary participants, mostly 24-54 years old, who had diverse ethnic background and sexuality. Some of them were blind or had low vision and used were screen users and/or were neurodivergent.
 
 **Accessibility, inclusion and/or equity aspects of the service considered** 
-Accessibility of the journeys and the content, incl. readability; alternative format (such as braille) needs.
+Accessibility of the journeys and the content, including readability; alternative format (such as Braille) needs.
 
 **Design outcome** 
 Content, information architecture and journey improvements.
@@ -171,7 +171,8 @@ Actionable, evidence-based strategic and tactical recommendations for improving 
 *	['What we learned about designing for people in prison through user research'](/inclusion-team/2026/10/designing-for-people-in-prison-ur/)
 
 ## The inclusion journey
-Working towards services that are more accessible, inclusive and equitable is most fruitful when it is embedded in team’s ways of working and not treated as an afterthought. It’s perfectly fine to start small, learn from others, including patients and clinical colleagues, and see what works well in each setting. 
-As showed by the examples above, there’re many ways to go about it. Each contributes to reducing healthcare inequalities in its own way. 
+Working towards services that are more accessible, inclusive and equitable is most fruitful when it is embedded in team’s ways of working and not treated as an afterthought. It is perfectly fine to start small, learn from others, including patients and clinical colleagues, and see what works well in each setting. 
+
+As showed by the examples above, there are many ways to go about it. Each contributes to reducing healthcare inequalities in its own way. 
 The most important step you can make is to start and see where the evidence and user needs take you. If you do it right, the impact on people relying on your service will be well worth the effort.
 
