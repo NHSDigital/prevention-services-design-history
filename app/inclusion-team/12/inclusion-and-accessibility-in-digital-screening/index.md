@@ -146,7 +146,7 @@ Accessibility, inclusion and/or equity aspects of the service considered: access
 
 Design outcome: content, information architecture and journey improvements.
 
-Find out more: ['Usability and accessibility testing in July 2025']( https://design-history.prevention-services.nhs.uk/hpv-self-testing/2025/07/usability-testing/)
+Find out more: ['Usability and accessibility testing in July 2025']( /hpv-self-testing/2025/07/usability-testing/)
 
 ### 3.	Inclusion and equity: improving bowel screening in prisons
 
