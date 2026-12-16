@@ -1,7 +1,7 @@
 ---
 title: Opting-out of age-based messaging
 description: Exploration of how parents understand, manage and control their participation in age-based messaging, including opting out, resubscribing and managing preferences.
-date: 2026-08-14
+date: 2026-12-18
 tags:
   - consensual design
   - unsubscribe
