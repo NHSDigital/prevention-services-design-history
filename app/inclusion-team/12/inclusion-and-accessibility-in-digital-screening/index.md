@@ -25,7 +25,7 @@ Recently, we’ve been reflecting on how Digital screening can support these goa
 > 'Our reimagined NHS will be designed to tackle inequalities in both access and outcomes - as well as to give everyone, no matter who they are or where they come from, the means to engage with the NHS on their own terms.' 
 > (Fit for the future: 10 Year Health Plan for England)
 
-NHS services need to be designed in accessible, inclusive and equitable way, so that they deliver good healthcare outcomes for all. This direction is set and described in many documents and guidance, such as
+NHS services need to be designed in an accessible, inclusive, and equitable way, so that they deliver good healthcare outcomes for all. This direction is set and described in many documents and guidance, such as
 *	[NHS Constitution for England](https://www.gov.uk/government/publications/the-nhs-constitution-for-england/) 
 *	[Fit for the future: 10 Year Health Plan for England](https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future/)
 *	NHS frameworks, such as	[Core20PLUS5 (adults) – an approach to reducing healthcare inequalities](https://www.england.nhs.uk/about/equality/equality-hub/national-healthcare-inequalities-improvement-programme/core20plus5/) or [NHS England Inclusion Health Framework](https://www.england.nhs.uk/long-read/a-national-framework-for-nhs-action-on-inclusion-health/)  
@@ -55,10 +55,10 @@ The number of people affected by low literacy is significant
 It is available to all irrespective of gender, race, disability, age, sexual orientation, religion, belief, gender reassignment, pregnancy and maternity or marital or civil partnership status.’
 >  (NHS Constitution for England)
 
-Although [protected characteristics](https://www.legislation.gov.uk/ukpga/2010/15/part/2/chapter/1/) include a disability, they add another dimension to inclusion in the NHS. They list personal characteristics that people may be discriminated against, willingly or not. We can prevent this by actively considering them when designing and delivering services. 
+Although disability is one of the listed [protected characteristics](https://www.legislation.gov.uk/ukpga/2010/15/part/2/chapter/1/), the others add further dimensions to inclusion in the NHS. They describe personal characteristics that could result in people being discriminated against, whether intentionally or not. We can prevent this by actively considering them when designing and delivering services. 
 
 ### Inclusion health groups
-Additionally, we can consider inclusion health groups. They describe those who are at a risk of higher inequalities in access to healthcare due to their life circumstances. They often experience overlapping barriers, such as discrimination and stigma, poverty, invisibility in health datasets and violence and trauma.
+Additionally, we can consider inclusion health groups. They describe those who are at a risk of higher inequalities in access to healthcare due to their life circumstances. They often experience overlapping barriers, such as discrimination and stigma, poverty, invisibility in health datasets, and violence and trauma.
 
 These groups include
 *	people who experience homelessness
@@ -77,7 +77,7 @@ In addition to protected characteristics and inclusion health groups, healthcare
   
 We talk about 'intersectional characteristics' in a situation when some of them overlap, for example when a person is a young woman with a sight impairment in precarious and low income employment. They may be more complex to address than a stand alone need and should be considered together to allow for most meaningful interventions.
 
-## What does it mean for Digital screening
+## The impact on Digital screening
 15 million people are invited to screening every year.
 
 Among this population, this many people [are estimated](https://accessibility.education.gov.uk/app/how-many-people/) to have disability, impairments, and conditions that may require accessibility or inclusion interventions
@@ -97,7 +97,7 @@ Inclusion and accessibility are relevant to NHS administrative or clinical staff
 
 Good design can shape services in a way that addresses these issues and prevents users’ exclusion.
 
-## Tools that can help design inclusive digital-first services
+## Tools that can help deliver inclusive digital-first services
 Although reducing healthcare inequalities may seem overwhelming, user-centred practitioners and others involved in delivering digital-first services have great toolkit to aid these efforts.
 
 ### Using NHS Service standard
