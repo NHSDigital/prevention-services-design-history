@@ -136,7 +136,7 @@ Accessibility, inclusion and/or equity aspects of the service considered: cultur
 Design outcome: improvements to how digital service collects the shisha smoking history.
 
 Find out more:
-*	['Why and how we used co-design to understand shisha smoking history']( https://design-history.prevention-services.nhs.uk/lung-health-check/2026/10/why-and-how-we-used-codesign/) 
+*	['Why and how we used co-design to understand shisha smoking history']( /lung-health-check/2026/10/why-and-how-we-used-codesign/) 
 *	['Learning how to capture shisha smoking history through co-design'](https://design-history.prevention-services.nhs.uk/lung-health-check/2026/10/shisha-smoking-history-codesign/)
 
 ### 2.	HPV self-testing: usability and accessibility research
