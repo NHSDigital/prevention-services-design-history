@@ -33,19 +33,21 @@
     "serve": "http-server ./_site"
   },
   "dependencies": {
-    "@11ty/eleventy": "^3.1.6",
-    "@x-govuk/nhsuk-eleventy-plugin": "^1.4.3",
+    "@11ty/eleventy": "^3.1.8",
+    "@x-govuk/nhsuk-eleventy-plugin": "^1.5.0",
     "http-server": "^14.1.1"
   },
   "devDependencies": {
-    "@x-govuk/eslint-config": "^0.0.2",
-    "prettier": "^3.9.6",
-    "stylelint": "^17.14.1",
+    "@x-govuk/eslint-config": "^0.0.3",
+    "markdown-it": "^15.0.3",
+    "markdown-it-footnote": "^4.0.0",
+    "prettier": "^3.10.2",
+    "stylelint": "^17.16.0",
     "stylelint-config-gds": "^3.0.0"
   },
   "private": true,
   "engines": {
-    "node": "24.x",
+    "node": ">= 26.13.0",
     "npm": ">=11.0.0"
   },
   "type": "module",
@@ -53,5 +55,19 @@
     "unrs-resolver": false,
     "@parcel/watcher": false,
     "fsevents": false
+  },
+  "overrides": {
+    "@typescript-eslint/typescript-estree@^8": {
+      "minimatch": "^11"
+    },
+    "@eslint/config-array@^0": {
+      "minimatch": "^11"
+    },
+    "eslint@10": {
+      "minimatch": "^11"
+    },
+    "micromark-extension-math@3": {
+      "katex": "^0.19.1"
+    }
   }
 }

@@ -57,6 +57,10 @@ groups:
         image:
           alt: RAVS Streamlined mission patch
           src: ravs-streamlined.png
+      - description: This mission patch celebrated reaching the milestone of recording 10 million vaccinations using the service by October 2026.
+        image:
+          alt: RAVS mission patch showing a queue of hares leading into a pharmacy
+          src: ravs-10-million-jabs-mission-patch.png
   - title: Vaccinations
     description: These mission patches celebrate work that spanned multiple vaccination teams.
     columns: 3
@@ -103,6 +107,16 @@ groups:
         image:
           alt: Mission patch for alpha phase of Manage breast screening
           src: manage-alpha-bat-mission-patch.png
+  - title: Managing my health
+    description: The team chose an orca as their mascot because orcas hunt as a group, they get further by helping others than by working alone.
+    columns: 3
+    type: "secondary"
+    items:
+      - description: This mission patch celebrated the team forming.
+        date: 2026-02-18
+        image:
+          alt: Managing my health mission patch showing an orca leaping through a yellow ring reading DPSP and Managing my health
+          src: managing-my-health-whale.png
   - title: Mission patch print specifications
     description: >
       We use [Diginate](http://diginate.com) to print our stickers. Recommended specifications:
