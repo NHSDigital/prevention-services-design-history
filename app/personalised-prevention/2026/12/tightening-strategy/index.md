@@ -7,6 +7,10 @@ tags:
   - strategy
 author:
   - Maia Tarling-Hunter
+image:
+  src: /personalised-prevention/2026/12/tightening-strategy/personalised-prevention-services.png
+  alt: An illustration of an owl with “Personalised Prevention Services” written around it.
+  opengraphImage: true
 ---
 
 This design history reflects how the Personalised Prevention Services (PPS) senior leadership team balanced the need for strategic clarity with the realities of working in a complex and changing environment.
