@@ -129,4 +129,4 @@ Looking into that further, how to determine which 'pieces of work' are signal an
 
 In the next piece we will explore how the numbers were right until they weren't and how that changed our approach to visualisation.
 
-[^1]: <https://dora.org> dora link to go here
+[^1]: <https://dora.org> More on DORA available here.
