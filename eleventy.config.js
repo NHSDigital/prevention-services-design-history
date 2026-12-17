@@ -15,6 +15,7 @@ const cspInlineScriptHash =
 export default function (eleventyConfig) {
   eleventyConfig.addPlugin(nhsukEleventyPlugin, {
     stylesheets: ['/styles/application.css'],
+    opengraphImageUrl: '/digital-prevention-services-design-history.png',
     templates: {
       feed: {
         title: serviceName

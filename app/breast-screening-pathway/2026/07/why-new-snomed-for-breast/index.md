@@ -6,6 +6,7 @@ tags:
   - GP IT
   - SNOMED CT
   - test results  
+  - breast screening
 author:
   - Veronika Jermolina
 opengraphImage:

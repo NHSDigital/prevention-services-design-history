@@ -6,6 +6,7 @@ author: Chloe Eaborn
 tags:
   - discovery
   - cohort manager diabetic eye screening
+  - diabetic eye screening
 ---
 
 Following our design workshop, we developed a set of ideas aimed at improving the accuracy, efficiency, and clinical confidence in the diabetic eye screening (DES) cohorting process. These proposals were shaped by user-centred design principles and informed by technical feasibility assessments.

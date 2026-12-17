@@ -17,6 +17,7 @@ screenshots:
     - NHS app – vaccinations showing in medicines
     - NHS covid pass – COVID-19 vaccinations
 tags:
+  - HPV vaccine
   - MMR vaccine
 ---
 

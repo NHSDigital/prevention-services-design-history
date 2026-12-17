@@ -7,6 +7,7 @@ tags:
   - pertussis vaccine
   - RSV vaccine
   - maternity
+  - maternity vaccinations
 ---
 
 ## Context

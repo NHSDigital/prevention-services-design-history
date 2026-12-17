@@ -6,7 +6,7 @@ tags:
   - engineering
   - tools
   - metrics
-  - dashboard
+  - dashboards
   - DORA
   - data
   - jupyter notebooks

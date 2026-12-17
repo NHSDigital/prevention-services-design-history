@@ -5,7 +5,7 @@ date: 2025-04-11
 author: Mat Johnson
 tags:
 - alpha
-- prototyping
+- prototype
 ---
 
 The personalised prevention platform (PPP) team has moved into an alpha phase.
