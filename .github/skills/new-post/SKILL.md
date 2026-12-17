@@ -49,12 +49,12 @@ opengraphImage:
   src: /<service>/<YYYY>/<MM>/<slug>/<lead-image.png>
   alt: Alt text for the lead image
 tags:
-  - relevant-tag
+  - relevant tag
 ---
 ```
 
 - Use sentence case for `title` and `description`.
-- Pick `tags` consistent with existing posts in `app/<service>/` (for example `beta`, `prototype`, service/topic tags). Tags should be lowercase, except when referencing an acronym like `Td/IPV vaccine`. They should use spaces where it’s a multiple word phrase.
+- Pick `tags` consistent with existing posts in `app/<service>/` (for example `beta`, `prototype`, service/topic tags). Tags should be lowercase, except when referencing an acronym like `Td/IPV vaccine`. They should use spaces where it’s a multiple word phrase. Default to plural for countable nouns (for example `appointments`, `clinics`, `annotations`) unless singular or an uncountable phrase makes more sense (for example `breast screening`, `image reading`, `prototype`).
 - When images are referenced in the draft, pick a sensible lead screenshot for `opengraphImage` and reuse or adapt its alt text.
 - For a title-only stub with no images yet, keep `opengraphImage` in the frontmatter with placeholder values (such as `/<service>/<YYYY>/<MM>/<slug>/image-name.png` and `Alt text for the lead image`) so the author remembers to populate it, and note it in your recap.
 
@@ -67,14 +67,15 @@ Write a short placeholder intro paragraph and 2–3 `##` section headings ready 
 Preserve the author’s voice and wording. Fix copy-paste artefacts and repo markdown rules:
 
 - **Title prefix**: strip any leading `Design history: ` from the title and place it in frontmatter `title`.
-- **Headings and paragraphs**: Slack canvases often strip `##` headings and collapse line breaks when copied. Reconstruct paragraph breaks and heading levels (`##` for main sections, `###` for subsections). Never add a `#` H1 heading in the body — Eleventy renders the H1 from `title`.
-- **Image captions**: replace curly quotes around markdown image title/caption attributes (for example `![alt](file.png “caption”)`) with straight quotes (`'caption'` or `"caption"`) so `markdown-it` parses the caption. Keep smart quotes (`“ ”`, `‘ ’`) in body prose.
+- **Headings and paragraphs**: Slack canvases often strip `##` headings and collapse line breaks when copied. Reconstruct paragraph breaks and heading levels (`##` for main sections, `###` for subsections). Never add a `#` H1 heading in the body — Eleventy renders the H1 from `title` — and do not add a heading before the introductory paragraph.
+- **Image captions and alt text**: replace curly quotes around markdown image title/caption attributes (for example `![alt](file.png “caption”)`) with straight quotes (`'caption'` or `"caption"`) so `markdown-it` parses the caption. Keep smart quotes (`“ ”`, `‘ ’`) in body prose. Alt text should describe the key information or layout shown rather than generic placeholders like “Screenshot of homepage”; if a draft is unfinished and alt text is missing or placeholder, leave it clearly marked and flag it in your recap rather than inventing details without seeing the image.
 - **Internal links**: convert any absolute links to `https://design-history.prevention-services.nhs.uk/...` into relative paths starting with `/`, and check that referenced post paths exist under `app/`.
-- **Repo markdown rules** (enforced by `.github/scripts/check-markdown.mjs`):
+- **Repo markdown conventions** (see `app/guide/using-markdown.md` and `.github/scripts/check-markdown.mjs`):
   - No `#` H1 headings.
   - No absolute URLs to the design history domain.
   - No italics (`*text*` or `_text_`) — against the NHS content style guide.
-  - No explicit quotation marks around `>` blockquotes (the renderer adds them automatically).
+  - No explicit quotation marks around `>` blockquotes (the renderer adds them automatically). Attribute quotes with `> -- Author` inside the blockquote.
+  - Use `> [!NOTE]` and `> [!IMPORTANT]` (with an optional title on the same line) for notes and warning callouts, and `[^1]` / `[^1]: ...` for footnotes.
 - **Formatting**: use UK English spelling, sentence case for headings, and no hard line wraps in prose (one line per paragraph or bullet).
 - If you spot minor typos or rough phrasing in a pasted draft, leave the author’s wording intact and list suggested fixes in your recap rather than rewriting silently.
 
