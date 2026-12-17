@@ -9,7 +9,7 @@ tags:
 author:
   - Alistair Ruff
 opengraphImage:
-  src: /safe-by-design.png
+  src: safe-by-design.png
   alt: I responded to DCB 0129 and DCB 0160 consultation sticker
 ---
 
@@ -60,4 +60,4 @@ It would be encouraging to see some of these approaches better reflected in any 
 
 And of course, because this is DPSP, we made a sticker for those who contributed to the consultation.
 
-![I responded to DCB 0129 and DCB 0160 consultation sticker](/safe-by-design.png)
+![I responded to DCB 0129 and DCB 0160 consultation sticker](safe-by-design.png)
