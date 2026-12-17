@@ -54,7 +54,7 @@ tags:
 ```
 
 - Use sentence case for `title` and `description`.
-- Pick `tags` consistent with existing posts in `app/<service>/` (for example `beta`, `prototype`, service/topic tags).
+- Pick `tags` consistent with existing posts in `app/<service>/` (for example `beta`, `prototype`, service/topic tags). Tags should be lowercase, except when referencing an acronym like `Td/IPV vaccine`. They should use spaces where it’s a multiple word phrase.
 - When images are referenced in the draft, pick a sensible lead screenshot for `opengraphImage` and reuse or adapt its alt text.
 - For a title-only stub with no images yet, keep `opengraphImage` in the frontmatter with placeholder values (such as `/<service>/<YYYY>/<MM>/<slug>/image-name.png` and `Alt text for the lead image`) so the author remembers to populate it, and note it in your recap.
 
