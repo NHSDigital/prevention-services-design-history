@@ -13,7 +13,7 @@ image:
   opengraphImage: true
 ---
 
-This design history reflects how the Personalised Prevention Services (PPS) senior leadership team balanced the need for strategic clarity with the realities of working in a complex and changing environment.
+The Personalised Prevention Services (PPS) senior leadership team have balanced the need for strategic clarity with the realities of working in a complex and changing environment.
 
 Our main reflections:
 
