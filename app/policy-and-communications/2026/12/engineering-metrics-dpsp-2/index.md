@@ -23,13 +23,11 @@ During the latter part of 2025, we began experimenting with ways of presenting e
 
 Early prototypes explored organisational, group and squad-level views. They combined measurements, visualisations and different approaches to communicating engineering activity. Some of these experiments were more ambitious than the eventual first DORA[^1] dashboard. But they helped us explore what it might mean to turn engineering analysis into something people could navigate and understand.
 
-![First mock-up in Excel.](DH1.png "The first mock-up, created in Excel")
+Select either image to view it full size.
 
-![First web prototype.](DH2.png "The first web prototype running locally with manually created test data.")
+[![The first mock-up in Excel alongside the first web prototype using manually created test data.](DH-overview-1.png "From left to right: the first mock-up created in Excel; and the first web prototype running locally with manually created test data.")](DH-overview-1.png)
 
-![Updated prototype with live data from the metrics service code.](DH3.png "An evolution of the prototype with live data from the python code connecting to Github and JIRA.")
-
-![The first touch-point with the NHS Design System](DH4.png "The first attempt to bring the NHS Design System into play resulted in some very ugly clashes. However it felt important to do this early.")
+[![The prototype using live data alongside the first attempt to use the NHS Design System.](DH-overview-2.png "From left to right: an evolution of the prototype with live data from the metrics service code; and the first attempt to bring the NHS Design System into play.")](DH-overview-2.png)
 
 By January 2026, the work had developed into a more standard DORA dashboard.
 
@@ -50,7 +48,7 @@ We were building something intended to be used by people who hadn't written the 
 * Could they investigate the information if something looked wrong?
 * And, perhaps most importantly, would they trust it enough to use it?
 
-Those questions would become central to the next stage of the project.
+Those questions would become central to the next stage of the work.
 
 ### We needed to be wrong quickly
 
@@ -85,7 +83,7 @@ We needed them to trust the information, understand what it meant and believe th
 
 Some saw the potential immediately. Others questioned the measurements or worried about how the information might be used.
 
-It would have been easy to be discouraged. It was  important for us to remember that these reactions weren't an obstacle to the work, simply the next part of it. We'd started by asking what engineering data could tell us. Then we'd asked how we could make that information useful.
+It would have been easy to be discouraged. It was important for us to remember that these reactions weren't an obstacle to the work, simply the next part of it. We'd started by asking what engineering data could tell us. Then we'd asked how we could make that information useful.
 
 Now we faced a different question:
 
@@ -108,7 +106,7 @@ We first agreed internally on a couple of principals for this tooling:
 * The service is first and foremost for engineers to understand the health of their own processes.
 * The service will not provide or support comparison of health across teams, squads or services.
 
-Our squads are autonomous, driven and have widely varying goals, working methods and tools. Although we do have well manged internal guidance on the 'how' of software engineering, there is still a range of options and the types of services and tools differ hugely across the estate.
+Our squads are autonomous, which results in varying goals, working methods, and tools. Although we do have well managed internal guidance on the 'how' of software engineering, there is still a range of options and the types of services and tools differ hugely across the estate.
 
 We started to make sure that everything from README files in the code repository to our language and messaging in conversations was consistent with the principals we had agreed on.
 
