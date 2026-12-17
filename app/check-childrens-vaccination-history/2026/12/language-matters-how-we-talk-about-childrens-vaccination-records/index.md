@@ -62,7 +62,7 @@ It’s important to be clear when an out-of-schedule vaccination does not contri
 There are many valid reasons for children having more doses than the schedule specifies, but without context we can’t tell why, so we needed a neutral label. Our language evolved over several iterations:
 
 - ‘Not counted dose’ stated why the dose was not contributing to the routine count, but it sounded like the dose was a mistake
-- ‘Extra dose’ was less judgemental but it suggested superfluity, and sounded wrong when it appeared as the 1st dose on the timeline
+- ‘Extra dose’ was less judgemental but it suggested superfluity, and looked wrong when it appeared as the 1st dose on the timeline
 
 We settled on ‘Non-routine dose’ as the most neutral term to show that a dose sits outside the expected routine. We also updated the supporting content to explain that more than the typical number of doses is perfectly safe, and often necessary for some children.
 
