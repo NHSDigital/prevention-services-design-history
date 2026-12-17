@@ -56,7 +56,7 @@ tags:
 - Use sentence case for `title` and `description`.
 - Pick `tags` consistent with existing posts in `app/<service>/` (for example `beta`, `prototype`, service/topic tags).
 - When images are referenced in the draft, pick a sensible lead screenshot for `opengraphImage` and reuse or adapt its alt text.
-- For a title-only stub with no images yet, omit `opengraphImage` (or note it as a TODO in your recap) so the build does not reference a non-existent file.
+- For a title-only stub with no images yet, keep `opengraphImage` in the frontmatter with placeholder values (such as `/<service>/<YYYY>/<MM>/<slug>/image-name.png` and `Alt text for the lead image`) so the author remembers to populate it, and note it in your recap.
 
 ### Body: title-only stub
 
