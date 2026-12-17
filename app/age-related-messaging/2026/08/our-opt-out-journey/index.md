@@ -15,13 +15,13 @@ author:
 
 The opt-out journey has been a significant area of design work within the age-based messaging (ABM) programme.
 
-While current cohorts are enrolled through a consensual model where participants explicitly agree to receive messages, the long-term ambition is to move towards a national service where eligible parents and carers are automatically enrolled. This reflects the anticipated public health value of delivering timely, evidence-based information throughout a child's early years.
+While current cohorts are enrolled through a consensual model where participants explicitly agree to receive messages, the long-term ambition is to move towards a national service where eligible parents and carers are automatically enrolled. This reflects the anticipated public health value of delivering important, timely information throughout a child's early years.
 
-As automatic enrolment increases, to adhere to the principles of consensual design, users must be able to easily stop receiving messages if the service no longer meets their needs. For this reason, the opt-out journey forms a critical part of the service experience, ensuring participants remain in control of their communications.
+As automatic enrolment increases, to follow the principles of consensual design, users must be able to easily stop receiving messages when they need to. For this reason, the opt-out journey forms a critical part of the service experience, ensuring users remain in control of their communications.
 
-This work is particularly important because ABM is not delivering traditional appointment reminders or transactional communications. Instead, it provides developmental information, advice and support over a five-year period, creating unique considerations around consent, relevance, engagement and user control.
+This work is particularly important because ABM is not delivering traditional appointment reminders or other transactional NHS communications. Instead, it provides developmental information, advice and support over a five-year period, creating unique considerations around consent, relevance, engagement and user control.
 
-So far in the pilot, only two people have opted out- however we have gone for a different consensual model as we are asking users if they would like to partake in our trial. This has resulted in a large proportion of users disagreeing beforehand which may skew our results of the lack of opt-outs. The plan after our pilot is to resume our consensual model of automatically enroling users ourselves. 
+Only two people have opted out in the pilot- however we have gone for a different consensual model as we are asking users if they would like to partake in our trial. This has resulted in a large proportion of users disagreeing beforehand which may skew our results of the lack of opt-outs. The plan after our pilot is to resume our consensual model of automatically enrolling users ourselves. 
 
 
 ## User needs
@@ -79,7 +79,7 @@ Understanding users' mental models and expectations became a key focus of the re
 
 ## Research approach
 
-Participants were shown ABM messages within the NHS App before being asked to:
+Participants were shown ABM messages within the NHS App with one group, and the SMS messages with the other, before being asked to:
 
 - Explain their understanding of the service
 - Locate and complete the unsubscribe journey
@@ -90,11 +90,11 @@ The research explored both usability and users' expectations around message pref
 ![Opt out page with a choice to keep receiving messages or unsubscribe](opt-out-screen.png "Unsubscribe screen that was used in testing")
 
 
-## What we learned
+## What we learned in testing
 
-### Relevance is the biggest driver of opt-out
+### Relevance or frequency is the biggest driver of opt-out
 
-Participants were generally comfortable with receiving messages automatically. The primary reason users said they would opt out was not automatic enrolment itself, but a lack of relevance. Messages perceived as generic, repetitive or not applicable to their circumstances were more likely to result in disengagement or opt-out behaviour.
+Participants were generally comfortable with receiving messages automatically. The primary reason users said they would opt out was not automatic enrolment itself, but a lack of relevance or too many messages. Messages perceived as generic, repetitive or not applicable to their circumstances were more likely to result in disengagement or opt-out behaviour.
 
 ### Users expect preference management rather than a final Opt-Out
 
@@ -120,23 +120,29 @@ As a result, participants often struggled to understand:
 
 This lack of service identity created confusion throughout the unsubscribe and re-subscription experience. Users viewed subscription management as reversible and expected they would be able to change their decision as their circumstances evolved.
 
+### Users expected an offline opt-out mechanism
+
+Many users that viewed the SMS messages and were prompted to go through the online journey to opt out expressed the desire to have an opt-out capability via text; there was a familiarity with a "Text STOP to 1234" model of opting-out. Unfortunately, due to Notify constraints and privacy concerns this has been ruled out presently. 
+
 
 ## Design decisions
 
 Based on the research, we have prioritised the following areas for further exploration:
 
-As a result, we will:
 
-- strengthen the ABM service identity and clarify its relationship with Best Start in Life/other communications
+- strengthened the ABM service identity and clarified its relationship with Best Start in Life/other communications
 
-- improve message content to better communicate the value and purpose of messages
+- improved message content to better communicate the value and purpose of messages (especially the intro message)
 
 - explore preference management options rather than a simple unsubscribe model
 
-- investigate pause and resubscription journeys
-
 - assess whether message categories/tiers could provide users with greater control
 
+## Progress and next steps
+
+Due to delivery constraints, we have decided to use a Qualtrics-based opt-out journey as the temporary solution for private beta. Qualtrics is he journey allows users to identify themselves, request to stop receiving messages and optionally provide reasons for opting out, which we then process on our end. We are still aiming to have our own solutions developed in time. 
+
+In the meantimes, we presented our findings and proposed a reusable design pattern for managing certain communication preferences across NHS services. This includes highlighting in what situations the pattern can and can't be used. We are developing guidance to ensure that nHS services use a consistent approach to managing communication preferencing including opting-out or managing multiple choice of preferences. 
 
 ## Next steps
 
@@ -144,15 +150,14 @@ We will continue testing service iterations throughout the remaining cohort peri
 
 Alongside this, we will:
 
-- refine the ABM service proposition and identity
-
-- review the relationship between ABM and existing parent-facing communications
-
-- develop the content strategy to ensure messaging remains relevant and valuable over time
-
-- explore opportunities for preference management and re-subscription
+- explore opportunities where usrs can rejoin ABM after opting out, ensuring that decisions can be reversed later
 
 - validate whether message categorisation provides meaningful user value without adding complexity
+
+- explore if there are other ways that we can work with Notify to allow a seamless opt out via SMS or the app
+
+- long-term solution: Explore replacing the temporary Qualtrics journey with a more sustainable, service-owned preference management capability for the future
+- using the upcoming inequalities research to understand and explore how trust, digital literacy and accessibility barriers may affect engagement with ABM and decisions to opt out
 
 The long-term goal is to create an experience that balances public health benefits with user autonomy, ensuring users remain informed, engaged and in control throughout their child's journey.
 
