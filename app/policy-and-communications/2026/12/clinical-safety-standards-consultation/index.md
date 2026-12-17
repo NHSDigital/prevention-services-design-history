@@ -9,7 +9,7 @@ tags:
 author:
   - Alistair Ruff
 opengraphImage:
-  src: /your-service/2025/12/post-title/image-name.png
+  src: safe by design.png
   alt: Alternative text for the lead image
 ---
 
@@ -60,4 +60,4 @@ It would be encouraging to see some of these approaches better reflected in any 
 
 And of course, because this is DPSP, we made a sticker for those who contributed to the consultation.
 
-![I responded to DCB 0129 and DCB 0160 consultation sticker](sticker.jpg)
+![I responded to DCB 0129 and DCB 0160 consultation sticker](safe by design.png)
