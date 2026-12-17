@@ -117,12 +117,13 @@ groups:
         image:
           alt: Managing my health mission patch showing an orca leaping through a yellow ring reading DPSP and Managing my health
           src: managing-my-health-whale.png
-  - title: Personalised prevention service
-    description: The team chose an owl as their mascot.
+  - title: Personalised prevention services
+    description: The team chose a burrowing owl as their mascot. Burrowing owls nest in networks of tunnels underground. In the same way, the team works to understand how complex local health systems are, so that what they build fits within them. Owls are also clever and can turn their heads to look in almost any direction, which reflects the team’s long-term aim to build things that can scale and be reused across the health system.
     columns: 3
     type: "secondary"
     items:
-      - description: The mission patch for the Personalised prevention service, created in July 2026.
+      - description: The mission patch for the Personalised prevention services.
+        date: 2026-07-01
         image:
           alt: Personalised Prevention Services mission patch showing a burrowing owl tilting its head in front of a burrow, inside a blue ring
           src: pps-owl-mission-patch.png
