@@ -1,6 +1,6 @@
 ---
 title: Inclusion and accessibility in Digital screening and the wider NHS England
-description: Recently, we’ve been reflecting on how Digital screening can support these goals. This post highlights available tools and examples of accessible, inclusive and equitable design work from Digital screening.
+description: Recently, we’ve been reflecting on how Digital screening teams can support NHS England in reducing healthcare inequalities. This post highlights available tools and examples of accessible, inclusive and equitable design work from Digital screening.
 date: 2026-12-16
 tags:
   - inclusion
