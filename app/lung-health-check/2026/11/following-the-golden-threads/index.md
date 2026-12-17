@@ -6,6 +6,7 @@ tags:
   - service design
   - golden threads
   - lung cancer screening
+  - workshops
 author:
   - Simon Whatley
 opengraphImage:
