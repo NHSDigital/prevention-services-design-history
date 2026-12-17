@@ -10,7 +10,7 @@ author:
   - Alistair Ruff
 opengraphImage:
   src: safe by design.png
-  alt: Alternative text for the lead image
+  alt: I responded to DCB 0129 and DCB 0160 consultation sticker
 ---
 
 Within the NHS, there are clinical safety standards that dictate the approach to managing clinical safety that each organisation who ‘manufactures’ and ‘deploys’ Health IT systems must meet.
