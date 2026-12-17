@@ -4,7 +4,7 @@ description: "How do we know if someone’s actually going to do something based
 date: 2025-10-02
 author: Mat Johnson and Roz Strachan
 tags:
-- prototyping
+- prototype
 ---
 
 A central piece of our proposition (and that of PPS strategy in general) is the idea of a cycle. Our team is exploring how me might work as a “connecting capability”:

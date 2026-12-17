@@ -1,6 +1,8 @@
 ---
 title: Sharing screening results with GPs
 description: How we kicked off the next round of discovery
+tags:
+  - discovery
 date: 2025-01-07
 ---
 

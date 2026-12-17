@@ -1,6 +1,8 @@
 ---
 title: What we learned about sharing breast and bowel results with GPs
 description: Findings from the first burst of work
+tags:
+  - discovery
 date: 2025-03-12
 ---
 
