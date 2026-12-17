@@ -52,18 +52,18 @@ That was a different ambition from building an increasingly capable collection t
 
 DORA [^2] gave us a recognised starting point for understanding software delivery through four measures:
 
-* Deployment frequency
-* Lead time for changes
-* Change failure rate
-* Time to restore service
+- Deployment frequency
+- Lead time for changes
+- Change failure rate
+- Time to restore service
 
 These weren't the only things we could measure, or really the only things that mattered.
 
 However they provided a coherent, industry acknowledged starting point, and we already had much of the underlying data needed to support them. That made DORA a practical first deliverable. The thinking was straightforward...
 
-* Let's build something useful.
-* Let's put it in front of engineering teams.
-* Let's see whether it helps them understand their delivery systems. Then we can ask what else they need.
+- Let's build something useful.
+- Let's put it in front of engineering teams.
+- Let's see whether it helps them understand their delivery systems. Then we can ask what else they need.
 
 The wider collection capability could continue to evolve, however it now had a concrete purpose against which we could test its usefulness.
 
@@ -73,5 +73,6 @@ We didn't make the decision to focus on DORA in isolation. NHS England's Enginee
 
 We saw an opportunity. Rather than developing a DPSP-specific dashboard that might eventually compete with other engineering reporting initiatives, we could build something that complemented the bigger ambition. If we could demonstrate a useful DORA capability within DPSP, it might eventually become part of the broader NHS England engineering ‘health service’.
 
-[^1]: <https://jupyter.org>  Jupyter notebooks are a way of writing queries in data in Python. They can also contain visualisation of results. They are self contained ‘books’ that can be stored edited and reused. They are great for single purpose problem solving and often form the basis of larger and more complex queries.
+[^1]: <https://jupyter.org> Jupyter notebooks are a way of writing queries in data in Python. They can also contain visualisation of results. They are self contained ‘books’ that can be stored edited and reused. They are great for single purpose problem solving and often form the basis of larger and more complex queries.
+
 [^2]: <https://dora.dev/> More details on DORA.

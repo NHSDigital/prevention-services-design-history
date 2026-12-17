@@ -1,6 +1,6 @@
 ---
 title: Rapidly testing the HPV self-testing kit instructions
-description: Summary of the usability testing round for the HPV Self-testing kit instructions in July 2026
+description: Summary of the usability testing round for the HPV self-testing kit instructions in July 2026
 date: 2026-10-06
 tags:
   - cervical screening
@@ -13,7 +13,7 @@ author:
 
 ## Why we needed to test the instructions quickly
 
-The kits and instructions are produced by a third-party supplier, RDi. We had a short window to test the instructions with time for changes to be made before they were needed for go-live.
+The kits and instructions are produced by a third-party supplier. We had a short window to test the instructions with time for changes to be made before they were needed for go-live.
 
 This is a brand-new service and people using HPV self-testing kits at home will not have a healthcare professional there to guide them. The instructions need to help people complete the test correctly and confidently, and return a usable sample that can be tested by the laboratory.
 
@@ -34,7 +34,7 @@ In total, **79 people** took part. The sample included people who spoke English 
 
 The in-person testing took place in Sheffield, at an English learning centre. In total, we tested prototypes of the kits with 8 participants.
 
-There are 2 types of HPV self-testing kits, Copan and Hologic. RDi, the kit provider, was able to send us 8 sealed prototypes (4 of each type) of the kits that contained the draft version of instructions. This made a huge difference as participants were able to physically interact with the kit as they would do if they had ordered a kit themselves.
+There are 2 types of HPV self-testing kits, Copan and Hologic. The kit provider was able to send us 8 sealed prototypes (4 of each type) of the kits that containted the draft version of instructions. This made a huge difference as participants were able to physically interact with the kit as they would do if they had ordered a kit themselves.
 
 ![A prototype of an HPV self-testing kit with its draft instructions, photographed against a plain background. Left image shows the open box with instructions printed on the inside. Right image shows the prototype of the envelope in which the sample must be returned in. ](kitprototype.png 'Prototype of the kit. Left image shows the open box. Right image shows the prototype of the return envelope.')
 

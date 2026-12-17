@@ -23,7 +23,7 @@ Following the threads changed the question we were asking. It stopped being ‘w
 
 **Where should each thread be owned: nationally, shared or locally?**
 
-![Flow diagram of the proposed lung cancer screening service, read from top to bottom. The programme sets out how screening should be delivered. Cohorting as a Service builds the first cohort and then sends changes. Manage lung cancer screening holds the central record and rules. NHS Notify sends messages by NHS App, email, text message and letter. Check if you need a lung scan, currently a pilot, assesses risk online, with help from staff or by phone. These 4 services are national. Book a lung screening appointment is shared. Providers are local and assess, scan and refer people onwards. Finally, the programme receives performance reports. Brackets show where each golden thread runs. Cohorting runs from the programme to Manage lung cancer screening. Notifications covers Manage lung cancer screening and NHS Notify. Risk assessment covers Check if you need a lung scan. Capacity and capability covers booking and providers. Data and analytics runs from the programme through to providers.](golden-threads.png "The 5 golden threads run across the national, shared and local parts of the proposed service. The services shown are opportunities, or areas we are exploring creating services for.")
+![Flow diagram of the proposed lung cancer screening service, read from top to bottom. The programme sets out how screening should be delivered. Cohorting as a Service builds the first cohort and then sends changes. Manage lung cancer screening holds the central record and rules. NHS Notify sends messages by NHS App, email, text message and letter. Check if you need a lung scan, currently a pilot, assesses risk online, with help from staff or by phone. These 4 services are national. Book a lung screening appointment is shared. Providers are local and assess, scan and refer people onwards. Finally, the programme receives performance reports. Brackets show where each golden thread runs. Cohorting runs from the programme to Manage lung cancer screening. Notifications covers Manage lung cancer screening and NHS Notify. Risk assessment covers Check if you need a lung scan. Capacity and capability covers booking and providers. Data and analytics runs from the programme through to providers.](golden-threads.png 'The 5 golden threads run across the national, shared and local parts of the proposed service. The services shown are opportunities, or areas we are exploring creating services for.')
 
 ## How lung cancer screening is run
 
@@ -39,15 +39,13 @@ Each thread has a central decision. These are policy and clinical decisions, not
 
 We propose running 4 threads nationally. Capacity and capability stays shared and local, because providers know their local population, scanners and staff best.
 
-
-
-| **Golden thread** | **What it follows** | **The central decision** | **Where we propose it sits** |
-| --- | --- | --- | --- |
-| Cohorting | How people are identified and enter the service | Whether GP smoking records are used to filter invitations, sort them, or not used at all | National: CaaS builds the cohort, and a new ‘Manage lung cancer screening’ service holds the record |
-| Notifications | How the service reaches people | The order of channels (NHS App, text message, email or letter) and how invitations are standardised | National: Manage lung cancer screening sets the contact rules, and NHS Notify sends the messages |
-| Risk assessment | How people’s answers become a risk decision | How answers are turned into calculator inputs, and who signs this off clinically | National: Check if you need a lung scan, one engine for digital, assisted digital and phone |
-| Capacity and capability | How providers limit what the service can offer | What capacity information providers share: individual appointments or weekly totals per site | Shared booking (Book a lung screening appointment) and local providers |
-| Data and analytics | How the service measures, learns and improves | What each audience needs to see, and how often | National: every step creates an event, and reports are built from those events |
+| **Golden thread**       | **What it follows**                             | **The central decision**                                                                            | **Where we propose it sits**                                                                        |
+| ----------------------- | ----------------------------------------------- | --------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
+| Cohorting               | How people are identified and enter the service | Whether GP smoking records are used to filter invitations, sort them, or not used at all            | National: CaaS builds the cohort, and a new ‘Manage lung cancer screening’ service holds the record |
+| Notifications           | How the service reaches people                  | The order of channels (NHS App, text message, email or letter) and how invitations are standardised | National: Manage lung cancer screening sets the contact rules, and NHS Notify sends the messages    |
+| Risk assessment         | How people’s answers become a risk decision     | How answers are turned into calculator inputs, and who signs this off clinically                    | National: Check if you need a lung scan, one engine for digital, assisted digital and phone         |
+| Capacity and capability | How providers limit what the service can offer  | What capacity information providers share: individual appointments or weekly totals per site        | Shared booking (Book a lung screening appointment) and local providers                              |
+| Data and analytics      | How the service measures, learns and improves   | What each audience needs to see, and how often                                                      | National: every step creates an event, and reports are built from those events                      |
 
 ## How the threads emerged
 
