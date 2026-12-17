@@ -80,7 +80,10 @@ Preserve the author’s voice and wording. Fix copy-paste artefacts and repo mar
 
 ## 4. Check referenced images
 
-Extract all local image filenames referenced in `index.md` (both markdown images and `opengraphImage.src`). Check which files already exist in `app/<service>/<YYYY>/<MM>/<slug>/` and list any missing filenames in your recap so the author knows what to copy into the folder (reminding them to compress images before committing if they haven’t already).
+Extract all local image filenames referenced in `index.md` (both markdown images and `opengraphImage.src`).
+
+- **Missing files**: check which files exist in `app/<service>/<YYYY>/<MM>/<slug>/` and list any missing filenames in your recap so the author knows what to copy into the folder (reminding them to compress images before committing if they haven’t already).
+- **Resolution, file size, and format** (for any images already in the folder): inspect dimensions, file size, and format. Warn if any image looks unoptimised, oversized, or in an unsuitable web format (for example TIFF, BMP, or HEIC instead of PNG, JPEG, GIF, SVG, or WebP). As a rough guide, flag images wider than ~2000px (suggesting downsizing to around 1200px wide) or over ~500 KB, suggest running them through an optimiser such as TinyPNG, and offer to resize or compress them locally if suitable tools are available. Be pragmatic about context — a tall full-page screenshot or an animated GIF may reasonably be larger than 500 KB.
 
 ## 5. Validate
 
@@ -97,6 +100,6 @@ Finish with a brief bulleted recap covering:
 - Branch name and created file path
 - Local preview URL as a clickable Markdown link (for example, [http://localhost:8080/service/YYYY/MM/slug/](http://localhost:8080/service/YYYY/MM/slug/), not wrapped in backticks), noting `npm start` if the dev server is not already running
 - Inferred defaults and assumptions (service, author, tags, `opengraphImage`, reconstructed headings)
-- Missing image filenames to copy into the post folder
+- Missing image filenames to copy into the post folder, plus any warnings about existing image size, resolution, or format
 - Any minor typos or wording suggestions spotted in a pasted draft
 - Validation results (`check:markdown`, `prettier`, `build`)
