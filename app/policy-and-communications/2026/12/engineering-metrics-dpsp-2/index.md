@@ -13,6 +13,9 @@ tags:
   - python
 author:
   - Rob Stearn
+opengraphImage:
+  src: /policy-and-communications/2026/12/engineering-metrics-dpsp-2/DH7.png
+  alt: "Later version of the DORA metrics dashboard"
 ---
 
 This post continues the journey we took building internal tooling to understand engineering health in teams. [You can read the first part here](/policy-and-communications/2026/12/engineering-metrics-dpsp/).
