@@ -1,6 +1,6 @@
 ---
 name: new-post
-description: Scaffold a new design history post in this repository. Creates a git branch, post folder, and index.md from a title or pasted draft (including Slack canvas pastes), checks image references, and validates markdown and the Eleventy build.
+description: Scaffold or draft a new design history post in this repository. Creates a git branch, post folder, and index.md from a title or pasted draft (including Slack canvas pastes), checks image references, and validates markdown and the Eleventy build.
 ---
 
 # Scaffold a new design history post
