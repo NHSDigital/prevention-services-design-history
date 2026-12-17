@@ -7,6 +7,7 @@ tags:
   - permissions
   - reporting
   - user management
+  - dashboards
 ---
 
 How we created a new interface and a new permission level in RAVS for teams who work in the head office of a pharmacy chain.

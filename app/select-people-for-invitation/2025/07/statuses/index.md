@@ -8,6 +8,7 @@ tags:
   - workflows
   - statuses
   - service design
+  - iterations
 ---
 
 Following on from the workshop and design work we did to define the overall [workflows and approvals process](/select-people-for-invitation/workflows/), we did some work to document the different iteration statuses that the workflow requires.

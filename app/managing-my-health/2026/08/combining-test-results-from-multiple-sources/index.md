@@ -6,7 +6,7 @@ tags:
   - data
   - GP results
   - NHS App
-  - prototyping
+  - prototype
   - test results
 author:
   - Matt Dooner
