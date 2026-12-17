@@ -10,7 +10,7 @@ tags:
   - flu vaccine
 ---
 
-We recently [launched a new area of RAVS](https://design-history.prevention-services.nhs.uk/record-a-vaccination/2026/10/a-pilot-to-support-maternity-vaccination-uptake/) to help maternity staff manage vaccinations for pregnant people. Since then, we've made our first updates and seen our private beta users increase vaccine uptake already.  
+We recently [launched a new area of RAVS](/record-a-vaccination/2026/10/a-pilot-to-support-maternity-vaccination-uptake/) to help maternity staff manage vaccinations for pregnant people. Since then, we've made our first updates and seen our private beta users increase vaccine uptake already.  
 
 ## What we've achieved so far 
 
