@@ -95,7 +95,7 @@ Run these checks before finishing:
 Finish with a brief bulleted recap covering:
 
 - Branch name and created file path
-- Local preview URL (`http://localhost:8080/<service>/<YYYY>/<MM>/<slug>/`, noting `npm start` if the dev server is not already running)
+- Local preview URL as a clickable Markdown link (for example, [http://localhost:8080/service/YYYY/MM/slug/](http://localhost:8080/service/YYYY/MM/slug/), not wrapped in backticks), noting `npm start` if the dev server is not already running
 - Inferred defaults and assumptions (service, author, tags, `opengraphImage`, reconstructed headings)
 - Missing image filenames to copy into the post folder
 - Any minor typos or wording suggestions spotted in a pasted draft
