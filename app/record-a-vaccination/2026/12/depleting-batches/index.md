@@ -70,7 +70,7 @@ The Deactivated tab of a vaccine product page shows deactivated batches with a *
 
 ![Abrysvo vaccine product screen showing deactivated batches with a link to reactivate each batch.](abrysvo-with-reactivate.png)
 
-We chose the terms "deactivate" and "reactivate" because they are used elsewhere in RAVS and familiar to users. 
+We chose the terms "deactivate" and "reactivate" because they are used elsewhere in RAVS and are familiar to users. 
 
 We changed the RAVS logic so if users added a batch with the same number and expiry date as a deactivated batch, we would no longer prevent that batch from being added but instead we would reactivate the deactivated batch. In this scenario, we displayed a success notification saying "Batch xyz reactivated" rather than "Batch xyz added". 
 
