@@ -7,7 +7,7 @@ date: 2026-12-18
 
 Since mid-2025 the Talking Therapies team in Personalised Prevention Services has been working with the NHS Mental Health Policy and Behavioural Science teams to help more people in underserved groups self‑refer to NHS Talking Therapies. Underserved groups are people who are less likely to access services than we would expect, based on their representation in the wider population and the prevalence of common mental health conditions in their demographic. 
 
-A discovery found some of the barriers faced by people in underserved groups. During alpha, we ran a local pilot with one GP surgery to test some of our assumptions. We wrote about what we learned from this experiment. We have now run and evaluated a private beta with West Yorkshire ICB using national products and platforms.
+A discovery found some of the barriers faced by people in underserved groups. During alpha, we ran a local pilot with one GP surgery to test some of our assumptions. We wrote about [what we learned from this experiment](/talking-therapies/2025/11/learning-through-small-scale-experimentation/). We have now run and evaluated a private beta with West Yorkshire ICB using national products and platforms.
 
 ## The problem and opportunity
 
