@@ -12,15 +12,17 @@ What does depleting even mean? Why it's caused problems and what we're changing.
 
 Vaccination records must include the batch number and expiry date of the vaccine product. 
 
-To capture this information, RAVS doesn't ask users to input the batch number and expiry date each time they record a vaccination. Instead, users add details of a batch in the Vaccines section of RAVS. And once that is done, the batch appears in a list of available batches to select  when you record a vaccination. 
+To capture this information, Record a vaccination (RAVS) doesn't ask users to input the batch number and expiry date each time they record a vaccination. Instead, users add details of a batch in the Vaccines section of RAVS. 
 
 ![Add batch screen in the Vaccines section of RAVS where users have to input a batch number and expiry date.](add-batch.png)
 
-INSERT IMAGE ![Which batch are you using? screen where users select the batch they are using.](select-batch.png)
+And once that is done, the batch appears in a list of available batches to select  when you record a vaccination. 
+
+![Which batch are you using? screen where users select the batch they are using.](select-batch.png)
 
 As well as being able to add vaccine batches in the Vaccines section, users have until recently also had an option to deplete a batch that was no longer needed.  If you depleted a batch in RAVS, that batch would be listed as inactive in the Vaccines section and it would no longer be available to select when you record a vaccination. 
 
-INSERT IMAGE ![Screen showing batches of Adjuvanted Trivalent Influenza Vaccine (aTIV) with a "Deplete" link next to all the active batches.](adjuvatned-with-deplete)
+![Screen showing batches of Adjuvanted Trivalent Influenza Vaccine (aTIV) with a "Deplete" link next to all the active batches.](adjuvatned-with-deplete.png)
 
 This was especially useful for organisations doing large numbers of vaccinations and using lots of different batches. When they'd used up a particular batch, they could deplete it in RAVS. This would make the list of batches available to select in the recording journey shorter and reduce the risk of a user selecting the wrong batch. 
 
@@ -58,15 +60,15 @@ Deactivating a batch works in a similar way to depleting but is reversible. A de
 
 Our new design for a vaccine product page has 2 tabs. The default view shows the Active batches tab with a **Deactivate** link next to each batch. 
 
-![Abrysvo vaccine product screen showing active batches with a link to deactivate each batch.](abrysvo-with-deactivate)
+![Abrysvo vaccine product screen showing active batches with a link to deactivate each batch.](abrysvo-with-deactivate.png)
 
 If you select **Deactivate** next to a batch, the next screen informs you that you will not be able to select the deactivated when you record or edit a vaccination, but you can reactivate it anytime. There is a **Deactivate** button to confirm you want to go ahead.
 
-![Screen shown when a user selects to deactivate a batch.](deactivate-batch)
+![Screen shown when a user selects to deactivate a batch.](deactivate-batch.png)
 
 The Deactivated tab of a vaccine product page shows deactivated batches with a **Reactivate** link next to each batch.
 
-![Abrysvo vaccine product screen showing deactivated batches with a link to reactivate each batch.](abrysvo-with-reactivate)
+![Abrysvo vaccine product screen showing deactivated batches with a link to reactivate each batch.](abrysvo-with-reactivate.png)
 
 We chose the terms "deactivate" and "reactivate" because they are used elsewhere in RAVS and familiar to users. 
 
@@ -80,10 +82,10 @@ We shared the new designs with 9 organisations, mostly by visiting pharmacies in
 
 The key things we learned:
 
-•	Participants found the term "deactivate" more intuitive than "deplete".
-•	They thought reactivating a batch was quick, clear and easy.
-•	Allowing a deactivated batch to be re-added was helpful and participants thought the success notification was clear.
-•	Some people thought being able to add extra information about why the batch was deactivated would be helpful for audit purposes.
+* Participants found the term "deactivate" more intuitive than "deplete".
+* They thought reactivating a batch was quick, clear and easy.
+* Allowing a deactivated batch to be re-added was helpful and participants thought the success notification was clear.
+* Some people thought being able to add extra information about why the batch was deactivated would be helpful for audit purposes.
 
 ## What next
 
