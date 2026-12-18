@@ -46,11 +46,11 @@ Most parents we spoke to said they’d answer the questions there and then. But 
 
 In May 2026, ahead of the pilot, we took the health questions out of the parents’ booking journey altogether. Where a child didn’t already have health answers, nurses would ask the questions in person at the clinic, using a new ‘triage in person’ status. We kept the questions about vaccine type (for flu) and about support the child needs at their appointment, to help teams plan clinics and prepare vaccine stocks.
 
-We had several reasons for this:
+We had several reasons for removing the health questions:
 
-- **The journey was getting long.** At the time, parents could book more than one child at once. Clinic bookings are also more likely to cover several programmes than school consent, so a parent booking for several children could face a lot of health questions before they could confirm an appointment. We were worried that too many parents would give up partway through.
-- **Not asking would rarely waste a trip.** Relatively few children need triage because of their health answers, and fewer still turn out to be unsuitable for vaccination. Mavis’s own data showed that only 2 in 10,000 children left a session unable to be vaccinated (and an order of magnitude fewer for flu). So, even without the questions, the risk of a family turning up to a clinic only to be turned away was very low.
-- **Most children would already have health answers.** Most children booked into a clinic would already have answered the health questions in a consent response for a school session. Needing to answer them for a clinic would be the exception rather than the rule.
+1. **The journey was getting long.** At the time, parents could book more than one child at once. Clinic bookings are also more likely to cover several programmes than school consent, so a parent booking for several children could face a lot of health questions before they could confirm an appointment. We were worried that too many parents would give up partway through.
+2. **Not asking would rarely waste a trip.** Relatively few children need triage because of their health answers, and fewer still turn out to be unsuitable for vaccination. Mavis’s own data showed that only 2 in 10,000 children left a session unable to be vaccinated (and an order of magnitude fewer for flu). So, even without the questions, the risk of a family turning up to a clinic only to be turned away was very low.
+3. **Most children would already have health answers.** Most children booked into a clinic would already have answered the health questions in a consent response for a school session. Needing to answer them for a clinic would be the exception rather than the rule.
 
 Teams’ views also supported moving the questions out of the booking step. In a card sort with 35 SAIS staff, the most common place to put each contraindication and medical history question was after the parent’s response to the booking request but before the clinic. Only around 1 in 5 put them at the point of booking. In a survey in June 2026, 25 of 27 SAIS respondents said asking the questions at the clinic would work really well or make no difference.
 
@@ -60,7 +60,7 @@ The card sort fitted the optional design best: answers after booking, but before
 
 We piloted clinic booking with 4 SAIS teams over 4 weeks in summer 2026, observing clinics in person and remotely, holding regular calls and running dedicated support channels.
 
-Overall, the pilot went well. Teams’ System Usability Scale (SUS) score rose from 34 for their previous clinic booking systems to 58 for Mavis. Teams liked that parents could choose their own times, and that automatic reminders cut the number of children who didn’t attend.
+Overall, the pilot went well. Teams’ System Usability Scale (SUS) score rose from 34 for their previous clinic booking systems to 58 for Mavis. Teams liked that parents could choose their own times, and that automatic reminders cut the number of children who did not attend.
 
 Health questions and triage were teams’ most common complaint, though. They told us about:
 
@@ -93,7 +93,7 @@ In early September 2026, we decided to make them mandatory for parents.
 
 Our guiding principle in Mavis is to put the child’s needs first, then parents’, then SAIS teams’. Asking the questions at booking means the parent, who knows the answers, is the one giving them, and the child is less likely to leave the clinic unvaccinated.
 
-Our main concern was still that parents might give up partway through a longer journey. Three things reassured us:
+Our main concern was still that parents might give up partway through a longer journey. 3 things reassured us:
 
 - Mavis data from the school consent journey showed that only 1.4% of journeys were abandoned at the health questions.
 - By the time of the pilot, parents were booking for one child at a time, so the questions would lengthen the journey by a similar amount to school consent.
@@ -131,4 +131,4 @@ Now that the change is live, we’ll be looking at:
 
 Taking the questions out was a pragmatic choice, based on good evidence that it rarely affected whether a child was vaccinated. It kept the journey short for parents and let us pilot sooner.
 
-But real use showed us something research sessions hadn’t: for SAIS teams, health answers and consent are considered together — even if largely due to historical systems gathering them together — and unanswered questions cost them time in clinics that are already busy. Putting the questions back costs parents a little more time, but it puts the work where the answers are known, and makes it easier for teams to prepare the right proportion of vaccines and for sessions to run more smoothly.
+But real use showed us something research sessions hadn’t: for SAIS teams, health answers and consent are considered together — even if largely due to historical systems gathering them together — and unanswered questions cost them time in clinics that are already busy. Putting the questions back costs parents a little more time in booking, but saves time for both the parent and the team during the session, and makes it easier to prepare the right proportion of vaccines.
