@@ -9,7 +9,9 @@ tags:
   - identity validation
 author:
   - Ash Finnegan
-
+opengraphImage:
+  src: /age-related-messaging/2026/12/our-opt-out-journey/opt-out-screen.png
+  alt: Opt out page with a choice to keep receiving messages or unsubscribe
 
 ---
 
