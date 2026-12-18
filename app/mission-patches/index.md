@@ -2,6 +2,9 @@
 layout: hub
 title: Mission patches and other stickers
 description: Archive of mission patches and other stickers created to celebrate the milestones and support our culture
+opengraphImage:
+  src: /mission-patches/mission-patches-opengraph.png
+  alt: A collection of mission patches from digital prevention services
 tags:
   - reference
 eleventyComputed:
