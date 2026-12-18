@@ -17,7 +17,7 @@ Following our [first round of design and research](/record-a-vaccination/2026/11
 - creating lists of patients in advance
 - capturing why a vaccination wasn't given
 
-We also learnt that the new functionality was most useful for users in GP settings, delivering vaccinations to housebound patients and people in care homes. So we decided to focus our recruitment efforts there.
+Our previous research indicated that the new functionality was most useful for users in GP settings who deliver vaccinations to housebound patients and people in care homes. So we decided to focus on that user group.
 
 ## Changes to the prototype
 
