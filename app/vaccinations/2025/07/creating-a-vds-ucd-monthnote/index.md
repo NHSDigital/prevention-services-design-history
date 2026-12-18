@@ -50,7 +50,7 @@ We then reached out to UCD colleagues in other teams across Product and Platform
 
 - **Digital Primary Care:** they use a Word newsletter, which is sent via email to their directorate and other interested stakeholders. It is also shared in the Teams channels for their directorate and the UCD updates channel on Slack. Each month, a volunteer from the team coordinates the newsletter.
 - **NHS website:** they use a PowerPoint document, shared on the UCD updates channel on Slack. They have a dedicated user researcher who coordinates their updates.
-- **NHS App:** they use a Slack canvas sprint-note, shared on the NHS App Slack channel.
+- **NHS app:** they use a Slack canvas sprint-note, shared on the NHS app Slack channel.
 
 Feedback from the Digital Primary Care team highlighted that their approach worked well in terms of visibility of their work and articulating the value of their achievements. They also noticed increased engagement with UCD since starting their updates.
 

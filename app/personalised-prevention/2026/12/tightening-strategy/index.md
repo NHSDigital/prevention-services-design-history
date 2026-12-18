@@ -76,7 +76,7 @@ We’ve learnt that we can deliver real world value, more quickly when we try to
 >
 > **To:** our focus is on interventions with a clear route to being public-facing at scale.
 
-This aligns better with our vision for personalised prevention in the NHS App and with our learning from system engagement: local areas already have a range of prevention services, pathways and digital capabilities, but these vary considerably. The clearest opportunity for national digital is therefore to provide a consistent route for people to understand their risk and take action, while connecting into rather than duplicating local provision.
+This aligns better with our vision for personalised prevention in the NHS app and with our learning from system engagement: local areas already have a range of prevention services, pathways and digital capabilities, but these vary considerably. The clearest opportunity for national digital is therefore to provide a consistent route for people to understand their risk and take action, while connecting into rather than duplicating local provision.
 
 > [!NOTE]
 > **From:** consider how to make sure our patterns and components are reusable alongside testing if an idea works for real people

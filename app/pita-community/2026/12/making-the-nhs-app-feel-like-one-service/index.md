@@ -3,7 +3,7 @@ title: Making the NHS app feel like one service
 description: Users should experience services as connected journeys, even when those services are designed and delivered by different teams.
 date: 2026-12-18
 tags:
-  - NHS App
+  - NHS app
   - service design
   - content
   - user research

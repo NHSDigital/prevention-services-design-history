@@ -68,7 +68,7 @@ Parents were also more interested in the bigger picture than in the detail. Almo
 
 > For me as a parent, I would like to see a summary page of all of them.
 
-And seeing the record mattered to parents. Once children start having vaccinations at school, parents are not there to bring the red book, and it often stops being updated. A couple of parents kept it going themselves, for example by printing off vaccination confirmation messages and tucking them inside the red book. Most had tried to see their child’s record in the NHS App. Some had asked their GP practice, but had been told it was not something their GP supported. They were largely in the dark about what their child had been given since starting school, and what was due next.
+And seeing the record mattered to parents. Once children start having vaccinations at school, parents are not there to bring the red book, and it often stops being updated. A couple of parents kept it going themselves, for example by printing off vaccination confirmation messages and tucking them inside the red book. Most had tried to see their child’s record in the NHS app. Some had asked their GP practice, but had been told it was not something their GP supported. They were largely in the dark about what their child had been given since starting school, and what was due next.
 
 > As they get older, you haven’t got anything like that... you’re hoping it’s on his record.
 

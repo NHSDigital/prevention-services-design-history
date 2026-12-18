@@ -32,7 +32,7 @@ We were only capturing data once users reached the terms and conditions page (ap
 
 3. Friction between invite and service start
 
-Due to technical constraints, we were unable to deep link directly to the service start page as we had initially hoped. Users had to navigate from the NHS App home screen to find the service.
+Due to technical constraints, we were unable to deep link directly to the service start page as we had initially hoped. Users had to navigate from the NHS app home screen to find the service.
 
 ## Research and discovery
 
@@ -106,7 +106,7 @@ The tone of the final reminder initially felt too threatening and was softened b
 
 ## Deep linking and journey tracking
 
-Previously, technical constraints with local GP messaging service providers meant we could not deep link from the invite directly to the service start page. This required us to use valuable message space to explain how to navigate via the NHS App home screen.
+Previously, technical constraints with local GP messaging service providers meant we could not deep link from the invite directly to the service start page. This required us to use valuable message space to explain how to navigate via the NHS app home screen.
 
 At the same time as deploying the updated invites and reminders, we:
 

@@ -17,7 +17,7 @@ This discovery explored the challenges faced by users of prevention and behaviou
 
 Our users are those participating in (or could benefit from) healthy behaviour change or prevention services. Our review of existing research focused on users at various stages of that journey:
 
-- Better Health users and NHS App users
+- Better Health users and NHS app users
 - adults in the UK aged between 18 and 60, who were mostly from deprived areas (socioeconomic groups C2, D, E)
 - people with at least one raised health risk factor (being overweight, being inactive, smoking, heavier drinking)
 

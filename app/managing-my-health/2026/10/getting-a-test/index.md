@@ -4,13 +4,13 @@ description: There are already many ways to get a test through the NHS App, but
 date: 2026-10-30
 tags:
   - information architecture
-  - NHS App
+  - NHS app
   - test results
 author:
   - Frankie Roberto
 opengraphImage:
   src: /managing-my-health/2026/10/getting-a-test/choosing-a-test.png
-  alt: NHS App screen asking ‘Which test do you need to get?’, with a list of tests including blood pressure, bowel screening, chlamydia, HIV and hepatitis C.
+  alt: NHS app screen asking ‘Which test do you need to get?’, with a list of tests including blood pressure, bowel screening, chlamydia, HIV and hepatitis C.
 ---
 
 In our work on [how we help people get more from their test results](/managing-my-health/2026/07/helping-users-do-more-with-results/), we’ve spoken to many teams who help people get tests, and [looked at how results appear in the NHS App](/managing-my-health/2026/08/examples-of-results/). We’ve also spoken to people about their experience of testing.
@@ -140,6 +140,6 @@ Both ideas also follow the precedent set by the NHS App teams, who did the hard
 
 ## What happens next
 
-We’re collaborating with other teams, including the NHS App information architecture and navigation team and the NHS App health information team, on the whole experience of testing, from getting a test to getting the result.
+We’re collaborating with other teams, including the NHS app information architecture and navigation team and the NHS app health information team, on the whole experience of testing, from getting a test to getting the result.
 
 These ideas – and others – will be researched and explored in more detail to see what is valuable, usable and feasible.

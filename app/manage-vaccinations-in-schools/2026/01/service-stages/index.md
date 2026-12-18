@@ -75,4 +75,4 @@ Bringing it all together. Combining the information about schools, clinic locati
 
 This one is a true linear journey: receive a consent request for your child, give or refuse your consent, get updates on what happens next, and if necessary, book and attend a community clinic.
 
-Currently underpinned by [GOV.UK Notify](https://www.notifications.service.gov.uk), in future [NHS Notify](https://notify.nhs.uk) and the NHS App.
+Currently underpinned by [GOV.UK Notify](https://www.notifications.service.gov.uk), in future [NHS Notify](https://notify.nhs.uk) and the NHS app.

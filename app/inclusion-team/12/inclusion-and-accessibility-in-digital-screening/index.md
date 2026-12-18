@@ -119,7 +119,7 @@ The accessibility lab in Leeds and pop-up lab in London are spaces run by volunt
 ### NHS guidance and frameworks
 There are more NHS-wide resources and evidence to support work towards bettering healthcare outcomes for diverse, often under-served communities, such as 
 *	Equality Healthcare Impact Assessment - please refer to internal guidance
-*	[NHS App resources for digital inclusion]( https://digital.nhs.uk/services/nhs-app/toolkit/digital-inclusion)
+*	[NHS app resources for digital inclusion]( https://digital.nhs.uk/services/nhs-app/toolkit/digital-inclusion)
 *	[Inclusive digital healthcare: a framework for NHS action on digital inclusion]( https://www.england.nhs.uk/long-read/inclusive-digital-healthcare-a-framework-for-nhs-action-on-digital-inclusion/)
 *	[NHS population screening: identifying and reducing inequalities](https://www.gov.uk/guidance/nhs-screening-identifying-and-reducing-inequalities/)
 *	[The Digital Exclusion Risk Atlas(DERA)]( https://www.england.nhs.uk/about/equality/equality-hub/national-healthcare-inequalities-improvement-programme/the-digital-exclusion-risk-atlas/)
