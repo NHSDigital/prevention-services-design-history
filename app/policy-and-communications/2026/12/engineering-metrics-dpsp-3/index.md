@@ -38,9 +38,13 @@ We also had to consider the audience and how they would consume it best.
 
 ## Jira seemed like a reasonable answer
 
-When the data collection capability was begun, it was understood that we wanted to understand engineering delivery around operational services. A repository might contain the code for part of a service, but the repository itself wasn't necessarily what we wanted to measure, there are other tools for that already. Equally, a team might work on several services, making the team an imperfect representation of any one of them. The many-to-many puzzle.
+When the data collection capability was begun, it was understood that we wanted to understand engineering delivery around operational services. A repository might contain the code for part of a service, but the repository itself wasn't necessarily what we wanted to measure, there are other tools for that already. 
 
-Looking for something reasonably stable around which to organise the information, Jira projects seemed like a sensible starting point. They are already widely used to organise and track work, and they offer a reference around which we could associate repositories, engineering activity and other information.
+Equally, a team might work on several services, making the team an imperfect representation of any one of them. The many-to-many puzzle.
+
+Looking for something reasonably stable around which to organise the information, Jira projects seemed like a sensible starting point.
+
+They are already widely used to organise and track work, and they offer a reference around which we could associate repositories, engineering activity and other information.
 
 We knew this wasn't a perfect representation of the world. A Jira project isn't clean map to an operational service. But we had a working assumption, a practical way forward and a growing collection of engineering information to organise. The important this was to decide in order to move forward.
 
@@ -166,13 +170,15 @@ The resulting configuration was authoritative for how our service operates, but 
 
 ## Choosing not to rebuild
 
-Before moving into a more production-ready environment, we meant to preserve the existing configuration, generate a fresh model from the established engineering metadata and then carefully reapply the additional information we'd accumulated. It would be an opportunity to clean things up.
+Before moving into a more production-ready environment, we meant to preserve the existing configuration, generate a fresh model from the established engineering metadata and then carefully reapply the additional information we'd accumulated. 
 
-That wholesale rebuild never happened though.
+It would be an opportunity to clean things up. That wholesale rebuild never happened though.
 
 Not because we'd forgotten about it or decided the existing configuration was good enough; instead we made a conscious choice to continue improving the model incrementally.
 
-As we worked, we were tweaking the configuration, correcting relationships, improving the way information was represented and trying to document the knowledge we'd already accumulated. The structure became progressively cleaner without us having to stop delivery and replace everything at once.
+As we worked, we were tweaking the configuration, correcting relationships, improving the way information was represented and trying to document the knowledge we'd already accumulated. 
+
+The structure became progressively cleaner without us having to stop delivery and replace everything at once.
 
 It's tempting to clean the stables as it feels, logically, like the easiest way forward. It's worth taking a moment to think about being more pragmatic.
 
