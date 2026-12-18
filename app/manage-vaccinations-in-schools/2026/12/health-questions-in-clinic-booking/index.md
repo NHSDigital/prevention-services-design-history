@@ -77,7 +77,7 @@ Arguably, the most important thing we learned was about how teams see consent.
 
 In Mavis, booking a clinic appointment counts as consent for the vaccinations booked, with the health questions as a separate step. But for many SAIS teams, the health answers are part of consent, and a consent form without them isn’t complete. One team told us:
 
-> I think not being able to book a clinic apt unless we have a completed consent form is fundamental to ensuring a smooth running clinic.
+> I think not being able to book a clinic appointment unless we have a completed consent form is fundamental to ensuring a smooth running clinic.
 
 Teams also pointed out that children are often brought to clinic by a grandparent, sibling or other relative who can’t answer the questions on the parent’s behalf. And a child with additional needs may not be able to answer them themselves.
 
