@@ -23,7 +23,7 @@ We also learnt that the new functionality was most useful for users in GP settin
 
 ### Setting up the clinic
 
-We spent more time exploring the steps needed for users to setup a clinic. This is where we ask users set default answers for every vaccination and upload their list of patients in advance.
+We spent more time exploring the steps needed for users to set up a clinic. This is where we ask users to set default answers for every vaccination and upload their list of patients in advance.
 
 ![Set a clinic name or copy an existing clinic](set-name-or-copy-existing.png)
 
@@ -61,4 +61,4 @@ For our next iteration, we'd like to explore the following:
 - allowing users to set a date range for clinics that might last for several days
 - helping users to find specific patients in long lists by adding searching and sorting
 - improving how we capture "vaccinations not given" by allowing users to enter free text information about why the vaccination did go ahead
-- explore how we might enable users to create a "mop-up clinic" (a follow-on clinic containing patients that weren't vaccinated during the first clinic)
+- how we might enable users to create a "mop-up clinic" (a follow-on clinic for patients who weren't vaccinated during the first clinic)
