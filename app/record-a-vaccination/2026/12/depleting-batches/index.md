@@ -1,123 +1,103 @@
 ---
-title: Creating an admin interface for pharmacy chains
-description: How we created a new interface and a new permission level in RAVS for pharmacy chains.
-date: 2026-11-04
+title: The problem with depleting batches
+description: What does depleting even mean? Why it's caused problems and what we're changing.
+date: 2026-12-18
 tags:
-  - onboarding
-  - permissions
-  - reporting
-  - user management
-  - dashboards
+  - vaccinations
 ---
 
-How we created a new interface and a new permission level in RAVS for teams who work in the head office of a pharmacy chain.
+What does depleting even mean? Why it's caused problems and what we're changing.
 
 ## Background
 
-In trying to meet the needs of pharmacy chains, we did 2 rounds of [design and user research focusing on bulk onboarding](/record-a-vaccination/2026/10/meeting-pharmacy-chain-needs/).
+Vaccination records must include the batch number and expiry date of the vaccine product. 
 
-But we then decided to rethink our approach as it became increasingly clear that "head office teams" also wanted:
+To capture this information, RAVS doesn't ask users to input the batch number and expiry date each time they record a vaccination. Instead, users add details of a batch in the Vaccines section of RAVS. And once that is done, the batch appears in a list of available batches to select  when you record a vaccination. 
 
-- to have a central view of operations after onboarding
-- an ongoing ability to manage pharmacies and users
-- the functionality to report on vaccination data across their branches
+![Add batch screen in the Vaccines section of RAVS where users have to input a batch number and expiry date.]()
 
-## A new admin interface
+INSERT IMAGE ![Which batch are you using? screen in the Record vaccinations where users select the batch they are using.]()
 
-We explored creating an interface specifically for users who have company-wide responsibilities where they could not only onboard their pharmacies but also manage users and create reports.
+As well as being able to add vaccine batches in the Vaccines section, users have until recently also had an option to deplete a batch that was no longer needed.  If you depleted a batch in RAVS, that batch would be listed as inactive in the Vaccines section and it would no longer be available to select when you record a vaccination. 
 
-This involved creating a different view of RAVS which we've been calling the "admin interface", and a new user type or permission level of "group administrator".
+INSERT IMAGE ![Screen showing batches of Adjuvanted Trivalent Influenza Vaccine (aTIV) with a "Deplete" link next to all the active batches.]()
 
-In our new designs, a group administrator logging into RAVS for their pharmacy chain can access 4 sections.
+This was especially useful for organisations doing large numbers of vaccinations and using lots of different batches. When they'd used up a particular batch, they could deplete it in RAVS. This would make the list of batches available to select in the recording journey shorter and reduce the risk of a user selecting the wrong batch. 
 
-### 1. Dashboard
+## The problem with depleting
 
-The **Dashboard** shows high-level vaccination data for all the pharmacy branches in their company.
+While being able to deplete a batch was a useful feature for some of our users, we also heard from feedback that the way we had designed it was problematic.
 
-![Screenshot showing the dashboard for a pharmacy chain with total numbers of vaccinations and options to view data by day, vaccination type and pharmacy branch.](dashboard1.png)
+### The term "deplete" is not well understood
 
-### 2. Pharmacies
+The term "deplete", although familiar to some users who had previously used other vaccination systems that had a deplete option, was not widely understood.  
 
-The **Pharmacies** section lists all the branches using RAVS, with options to add or onboard more pharmacies and to manage an individual pharmacy branch.
+### Depleting could not be reversed
 
-![Screenshot showing the Pharmacies page of the admin interface with all pharmacies using RAVS shown in a list.](pharmacies-page.png)
+A depleted batch could not be reactivated. Nor could a batch with the same number and expiry date as a depleted batch be added to RAVS.
 
-![Screenshot showing page where you can add more pharmacy branches.](add-pharmacies-page.png)
+We had designed depletion on the assumption that once a batch was depleted in RAVS that exact batch would not be needed again for future vaccinations. 
 
-![Screenshot showing an individual pharmacy branch page, where you view and manage users for that branch.](manage-pharmacy-page2.png)
+But we learned through feedback and user research that an organisation might get more than 1 delivery of vaccine stock with the same batch number and expiry date. 
 
-### 3. Users
+For example, a pharmacy might use up stock of a particular batch of flu vaccines in mid-October, deplete the batch in RAVS, and start using a different batch. But then a few weeks later they might get another delivery of stock with the same batch number and expiry date as the batch they had depleted in mid-October. And at that point they would not be able to add the batch to RAVS as you cannot add a batch that already exists in RAVS.  
 
-The **Users** section shows all their users, with options to manage existing users and add other users, including more group administrators.
+The only workaround was to add a suffix or prefix to the batch number so that it was not identical to that of an existing depleted batch. But doing this introduced inaccurate data. 
 
-![Screenshot showing the Users page of the admin interface, which lists both group admninistrators and users at individual branches.](users-page.png)
+### Depleting did not happen immediately
 
-### 4. Reports
+When a user depleted a batch, we asked them to set a depletion date. But that date could only be in future – at earliest the next day. 
 
-The **Reports** section allows them to create a report that includes vaccination data from all their branches.
+We had chosen not to allow depletion to happen immediately because we wanted to avoid a scenario where one user depleted a batch while another might be recording a vaccination. By delaying depletion till the next day, we could make it happen just after midnight when it was  unlikely anyone would be recording a vaccination. However, users found this confusing and wanted to be able to deplete a batch immediately.
 
-![Screenshot showing Reports landing page.](create-a-report.png)
+## What we changed
 
-![Screenshot showing the page in reports where you can select which pharmacies to include.](select-pharmacies-reports.png)
+We decided to replace depleting with functionality to deactivate and reactivate a batch. 
 
-## Feedback from user research
+Deactivating a batch works in a similar way to depleting but is reversible. A deactivated batch, like a depleted batch, cannot be selected in the recording journey. But crucially it can be reactivated if an organisation gets more stock from the same batch later.
 
-Overall, participants from large pharmacy chains were very positive about the new designs.
+Our new design for a vaccine product page has 2 tabs. The default view shows the Active batches tab with a **Deactivate** link next to each batch. 
 
-- Being able to run reports across all their branches and manage pharmacies plus users centrally was universally popular and considered a great timesaver.
-- Adding pharmacies and users (onboarding) was considered intuitive.
-- Participants appreciated having visibility and some control of their pharmacies and users within RAVS – for example the option to add more users or reactivate users.
+![Abrysvo vaccine product screen showing Active batches with a link to Deactivate each batch.]()
 
-They suggested several changes that would make the admin interface even more useful.
+If you select **Deactivate** next to a batch, the next screen informs you that you will not be able to select the deactivated when you record or edit a vaccination, but you can reactivate it anytime. There is a **Deactivate** button to confirm you want to go ahead.
 
-- They thought the dashboard could meet all their basic reporting needs instantly if it showed the number and type of vaccinations done by each pharmacy and by timeframe.
-- They told us that some of the timeframes you can currently select when you create a report are not useful, such as last 7 days, last 14 days and last 31 days. It would be more useful to have last calendar week (previous Monday to Sunday) and last calendar month.
-- As well as being able to reactivate individual users 1 at the time, they'd like a way of reactivating all users across all their branches at the start of a campaign.
-- A couple of participants observed that there was no way of adding a vaccination programme which is something they'd like to be able to do centrally.
+![Screen shown when a user selects to deactivate a batch.]()
 
-Most participants said they would still want to be able to access RAVS at individual branches, for example to investigate an issue or make a correction to a record.
+The Deactivated tab of a vaccine product page shows deactivated batches with a **Reactivate** link next to each batch.
 
-## Iterations to the CP admin interface
+![Abrysvo vaccine product screen showing Deactivated batches with a link to Reactivate each batch.]()
 
-Following this round of UR, we made some further changes to the designs, including:
+We chose the terms "deactivate" and "reactivate" because they are used elsewhere in RAVS and familiar to users. 
 
-- changes to the timeframes users can select for reports – specifically adding last calendar week and last calendar month and removing the options of last 7 days, last 14 days and last 31 days
-- adding the functionality for a group admin to access an individual branch directly, as if they were a lead admin at that pharmacy – which would enable them to view and amend vaccination records recorded by that branch
+We changed the RAVS logic so if users added a batch with the same number and expiry date as a deactivated batch, we would no longer prevent that batch from being added but instead we would reactivate the deactivated batch. In this scenario, we displayed a success notification saying "Batch xyz reactivated" rather than "Batch xyz added". 
 
-![Screenshot showing page where you select the timeframe for a report.](select-timeframe-reports.png)
+We also decided that deactivating a batch should happen immediately. We thought the risk of a user deactivating a batch while someone was recording a vaccination with that same batch was small. If this did happen, we would display an error page when the user tries to save the record. This would tell them the batch they selected needs to be reactivated before they can record the vaccination.  
 
-![Screenshot showing pharmacy branch page with an "Access this pharmacy" button.](access-pharmacy.png)
+## What users told us
 
-We decided not to address any changes to the dashboard until users had an opportunity to use it and we'd obtained further feedback.
+We shared the new designs with 9 organisations, mostly by visiting pharmacies in person and showing the prototype, but also via remote Teams calls. 
 
-## Onboarding happened sooner than expected and not as planned
+The key things we learned:
 
-We had been aiming to get our new CP admin interface, or at least a version of it, live by the end of August ahead of the busy flu and COVID-19 autumn/winter vaccination campaign – to make it easier for chains to sign up for RAVS.
+•	Participants found the term "deactivate" more intuitive than "deplete".
+•	They thought reactivating a batch was quick, clear and easy.
+•	Allowing a deactivated batch to be re-added was helpful and participants thought the success notification was clear.
+•	Some people thought being able to add extra information about why the batch was deactivated would be helpful for audit purposes.
 
-But due to the launch of the national MenB campaign in July 2026 and the accompanying requirement for participating pharmacies to record MenB vaccinations in RAVS, a huge number of pharmacies suddenly needed to onboard to RAVS before we had time to develop the new interface.
+## What next
 
-Despite our various efforts to design a way for chains to bulk onboard their branches themselves, we ended up with only the existing sign-up form being available which could only be used to sign up 1 pharmacy at the time.
+These changes are currently being developed and we hope to get them live in January 2027. 
 
-Because we knew how onerous it would be for the large chains to use the existing form, we offered to help in another way. We contacted all the chains with 40 plus pharmacies and told them that if they gave us a list of all the pharmacies and associated lead admins they wanted to onboard, we would do it for them. Our dev team was able to run a script to add these pharmacies and users in bulk to RAVS.
+In the meantime, earlier this autumn a few organisations contacted us to ask how they could re-add a depleted batch. Not being able to do this was preventing them from recording vaccinations. The only workaround was problematic as it involved amending the batch number (adding a suffix or prefix) and therefore entering inaccurate data.
 
-Several chains took up this offer though others signed up their branches individually using the sign-up form despite the effort involved.
+Although our designs for the new deactivate/reactivate batch functionality were ready, the dev team could not pick them up immediately because of other priorities. 
 
-## Making the admin interface available to users
+We decided that in the short term it was better to remove the deplete option completely, rather than run the risk of more organisations adding inaccurate batch details as a workaround to re-add a previously depleted batch.
 
-When it came to developing the admin interface, we decided to prioritise the Reports section so that we could make this section available to users as soon as possible.
+ So we removed the option to deplete a batch in early November. 
 
-Since the chains had ended up onboarding to RAVS without the admin interface, enabling them to sign up pharmacies and users was less of an immediate need.
+Since then, we've had a flurry of requests from users asking to reinstate the deplete option and questioning why we removed it. The feedback has highlighted how important this type of functionality is to our users. It's also told us that we did not do enough to communicate this change – but more on that in a future design history on telling users about updates to RAVS.   
 
-On the other hand, now that the chains had started recording MenB vaccinations, they would want to run reports across all their branches by the end of the first month of vaccinations.
-
-In August 2026, we went live with a simplified version of the interface that included the Reports and the Pharmacies sections, but not the Dashboard or Users sections.
-
-The initial version of the Pharmacies section showed all the pharmacy branches that were signed up to RAVS, and all users at these branches including their permissions. But it did not include the functionality to add users or change a user's status or permissions.
-
-But critically in the Reports section, a group admin could run a report that includes vaccination data across all their branches.
-
-In October 2026, we released a first version of the Users section, enabling group admins to see all group admins at their company and to add more group admins.
-
-## What's next
 
 We are planning to make a full version of the CP admin interface available over the next few months, releasing additional features in increments.
