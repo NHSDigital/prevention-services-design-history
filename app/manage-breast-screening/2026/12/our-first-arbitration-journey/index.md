@@ -9,6 +9,7 @@ opengraphImage:
 tags:
   - beta
   - prototype
+  - breast screening
   - image reading
   - arbitration
 ---
@@ -33,7 +34,7 @@ The key differences are:
 - users need to see the opinions that led to the case coming to arbitration
 - this is the final opinion that directly influences what happens next
 
-Whilst image reading cases might have a cancer rate around 3 to 6%, the rate of cancers in arbitration will be significantly higher, as these are generally either all the borderline cases, or explicitly includes any cases where cancer was spotted. This doesn’t affect our UI, but does affect how long each case takes, and we should expect the ‘recall for assessment’ journey will be used more frequently together with working on annotations.
+Whilst image reading cases might have a cancer rate around 3 to 6%, the rate of cancers in arbitration will be significantly higher, as these are generally either all the borderline cases, or explicitly include any cases where cancer was spotted. This doesn’t affect our UI, but does affect how long each case takes, and we should expect the ‘recall for assessment’ journey will be used more frequently together with working on annotations.
 
 ## The rules for what makes a case come to arbitration
 
@@ -51,19 +52,19 @@ Thankfully whilst the rules that decide what cases go to arbitration can be comp
 
 ### Image reading dashboard
 
-There’ll usually be far fewer cases requiring arbitration, and an arbitration meeting can to aim to complete all of them. We’re starting with a similar [batched approach as image reading](/manage-breast-screening/2026/02/reading-in-batches/), but expect we will likely want to offer an option to read all available cases.
+There’ll usually be far fewer cases requiring arbitration, and an arbitration meeting can aim to complete all of them. We’re starting with a similar [batched approach as image reading](/manage-breast-screening/2026/02/reading-in-batches/), but expect we will likely want to offer an option to read all available cases.
 
 ![Our image reading dashboard, where users can start a reading or arbitration session.](1-image-reading-dashboard.png 'Our image reading dashboard, where users can start a reading or arbitration session.')
 
 ### Telling us who is arbitrating
 
-In the existing service only the current user can be automatically logged as an arbitrator. Other readers may get noted down on paper. It’s important to know who was involved in the decision for clinical safety and having a clear record of decision making. When starting a session we’ll ask if it’s the current users or if others are involved. If it’s just them, then we will default to not letting them arbitrate cases they were already a reader on.
+In the existing service only the current user can be automatically logged as an arbitrator. Other readers may get noted down on paper. It’s important to know who was involved in the decision for clinical safety and having a clear record of decision making. When starting a session we’ll ask if it’s just the current user or if others are involved. If it’s just them, then we will default to not letting them arbitrate cases they were already a reader on.
 
 In these first designs we don’t support changing these names once you’ve started a session. If someone leaves the arbitration meeting early, users can stop the current session and start a new one. In a future iteration we can look at letting this be edited as you go.
 
 ![After choosing to start a session, we show a page asking who is arbitrating, with a choice of ‘just me’ or ‘me with other people’. The page lets users know that not all cases are available at this time as 2 are awaiting priors or have an issue.](2-start-arbitration-session.png 'Readers need to tell us whether they are arbitrating alone or with other people')
 
-![If a reader is arbitrating alone, we will default to excluding cases where they were a reader](3-exclude-self.png 'If a reader is arbitrating alone, we will default to excluding cases where they were a reader')
+![The ‘Who is arbitrating?’ question with ‘Just me’ selected, revealing a ticked checkbox labelled ‘Exclude cases I have read’.](3-exclude-self.png 'If a reader is arbitrating alone, we will default to excluding cases where they were a reader')
 
 ![If the user tells us they are arbitrating with other people we show a checkbox page asking who else is with them, together with a list of reader names](4-who-else.png 'If a reader is arbitrating with other people, we ask who is in the session')
 
