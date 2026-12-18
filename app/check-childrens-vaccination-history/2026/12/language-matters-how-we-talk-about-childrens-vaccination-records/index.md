@@ -8,7 +8,7 @@ date: 2026-12-17
 
 Our research with parents has shown that above all they want a clear, simple answer about whether their child is protected.
 
-However, a digital record is only as good as the data that has - or has not - been fed into it. It cannot tell the whole story.
+However, a digital record is only as good as the data that has – or has not – been fed into it. It cannot tell the whole story.
 
 Parents assume that the NHS is all joined up, that the record is the full picture of their child’s vaccination history. This creates a design challenge. We want to meet parents’ needs without overstating what we know, or making unsafe assumptions. For example:
 
@@ -66,7 +66,7 @@ There are many valid reasons for children having more doses than the schedule sp
 
 We settled on ‘Non-routine dose’ as the most neutral term to show that a dose sits outside the expected routine. We also updated the supporting content to explain that more than the typical number of doses is perfectly safe, and often necessary for some children.
 
-![A dose card headed ‘Non-routine dose’, reading ‘Given 17 October 2020 (aged 9 months and 3 days)’, with a ‘View details’ link and the text ‘This vaccine was given before the age of 12 months, so it's outside the MMR dose schedule. Read non-routine doses for more information.’](./non-routine-dose.png '**Figure 1:** A dose given outside the routine schedule')
+![A dose card headed ‘Non-routine dose’, reading ‘Given 17 October 2020 (aged 9 months and 3 days)’, with a ‘View details’ link and the text ‘This vaccine was given before the age of 12 months, so it’s outside the MMR dose schedule. Read non-routine doses for more information.’](./non-routine-dose.png '**Figure 1:** A dose given outside the routine schedule')
 
 ## Never inferring what the record doesn’t show
 
