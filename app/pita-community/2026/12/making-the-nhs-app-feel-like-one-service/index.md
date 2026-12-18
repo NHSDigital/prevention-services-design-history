@@ -14,7 +14,7 @@ author:
 
 When someone gets an invitation to book a vaccination, they follow a link, check which vaccinations they need, read some information and book an appointment. To the user that is one journey. But several teams designed and built the separate parts.
 
-Hhow do we make those parts feel like one connected experience?
+How do we make those parts feel like one connected experience?
 
 That question was the theme of the first [Prevention in the app community](/pita-community/2026/10/what-is-the-prevention-in-the-app-community/) session in October.
 
@@ -55,7 +55,7 @@ The NHS app grew by bringing together services that teams designed and built on
 
 But nobody holds the whole picture. Individual teams know their services, their users and their technical constraints. The central app team sees the overall experience. Neither view is enough on its own.
 
-A community member asked what should teams actually do differently? Telling services to think beyond their own service is easy. Knowing what that means when you are stitching services together is harder. Teams asked for clearer guidance, earlier sight of future designs and more chances to contribute ideas.
+A community member asked what teams should actually do differently? Telling services to think beyond their own service is easy. Knowing what that means when you are stitching services together is harder. Teams asked for clearer guidance, earlier sight of future designs and more chances to contribute ideas.
 
 Two questions came up that no single team can answer on its own. How to keep language accessible while meeting clinical, governance and assurance requirements, and how services support people acting on someone else’s behalf, which has real consequences for health inequalities.
 
