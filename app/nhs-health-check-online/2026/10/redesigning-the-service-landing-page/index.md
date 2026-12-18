@@ -6,7 +6,7 @@ date: 2026-10-13
 
 ## Context and problem
 
-When users access an invite link to complete their NHS Health Check online from outside the NHS App, they land on a public-facing entry page which we tend to refer to on the team as the “Logged Out Homepage”.
+When users access an invite link to complete their NHS Health Check online from outside the NHS app, they land on a public-facing entry page which we tend to refer to on the team as the “Logged Out Homepage”.
 
 The original version of this page relied strictly on standard components from the NHS Design System. One might characterise this as an ‘information first’ approach. The result was (naturally) largely plain text detailing what the Health Check online is, who it is for, and how it works. Although the content was refined and improved over several iterations, this remained a significant drop-out point for the service, with only around 40-50% of users continuing past this point, and the challenge was to improve on this performance.
 

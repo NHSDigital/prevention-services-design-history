@@ -115,7 +115,7 @@ Moving forward, we recommend looking more closely at this type of comms because 
 
 ### Appointment management
 
-**View appointments in the NHS App** - Usability testing showed that participants strongly expect to be able to view screening appointments in the appointments section of the app, particularly if the invitation itself comes through it. This would:
+**View appointments in the NHS app** - Usability testing showed that participants strongly expect to be able to view screening appointments in the appointments section of the app, particularly if the invitation itself comes through it. This would:
 
 - help people manage reschedules
 - reduce confusion for those who receive multiple messages about screening or have busy inboxes to manage
@@ -131,7 +131,7 @@ Moving forward, we recommend looking more closely at this type of comms because 
 - BSOs, as it could reduce manual workload, especially if linked to automated clinics management in the back-office system
 - participants, who viewed it as quicker, easier and more inclusive. This was seen as particularly beneficial for people who may struggle with phone calls or written English
 
-If online rescheduling were introduced, non-digital rescheduling options would need to stay in place for those who wouldn’t use NHS App or web-based services. It could be worth considering adding text message rescheduling or cancellations.
+If online rescheduling were introduced, non-digital rescheduling options would need to stay in place for those who wouldn’t use NHS app or web-based services. It could be worth considering adding text message rescheduling or cancellations.
 
 **Location-specific information** - A common reason for contacting BSOs was to ask about practical issues such as:
 

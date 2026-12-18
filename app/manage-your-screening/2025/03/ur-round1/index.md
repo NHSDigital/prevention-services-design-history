@@ -8,7 +8,7 @@ date: 2025-03-26
 
 Our goal with this research was to better understand what really matters to people when it comes to managing their screening. We wanted to hear directly from users about what’s working, what’s confusing, and where things could be improved.
 
-We focused on finding out why people might use the NHS App or website for screening—and what would make that experience more useful, reassuring, and easy to navigate.
+We focused on finding out why people might use the NHS app or website for screening—and what would make that experience more useful, reassuring, and easy to navigate.
 
 ## Methodology
 
@@ -34,12 +34,12 @@ Our participants were limited to a small group most of whom had a relatively goo
   “I could see myself looking on the app to see what other types of screening there is. I would find that quite useful to see what's out there.”
 
 - Health Journey Managers: Users actively use the app to manage appointments, track results, and organise their healthcare.
-  " If the NHS App offered screenings in the future, I’d love to use it to manage appointments and check results. I’m used to using the app for other health tasks, so it would be great to have everything in one place.”
+  " If the NHS app offered screenings in the future, I’d love to use it to manage appointments and check results. I’m used to using the app for other health tasks, so it would be great to have everything in one place.”
 
 ### Screening information and eligibility:
 
 - Users want clear indicators of which screenings they are eligible for based on age and individual circumstances.
-- Personalised, age-related messaging is highly valued.
+- Personalised, age-based messaging is highly valued.
 - Some users are concerned about potentially missing screenings they are eligible for.
   Key quote: “I didn’t realise there was a certain age when I’d be eligible for something like the AAA screening, but on the flip side, I wasn’t aware when I’d exceeded the age limit for others either. A reminder or update would have helped.”(Participant 3)
 
@@ -54,7 +54,7 @@ Key quote 2: "It would be really helpful to get a notification if I miss a scree
 
 ### User experience and trust:
 
-- High trust in the NHS App and its information, with users seeking a more integrated, seamless healthcare management experience.
+- High trust in the NHS app and its information, with users seeking a more integrated, seamless healthcare management experience.
 - Some users have accessibility needs, such as larger screens or text options.
 - Users want clear pathways for resolving errors or issues with their records.
 
@@ -62,7 +62,7 @@ Key quote: "It would help to know what to do if something’s missing, like a sc
 
 ### Conclusion
 
-People use the NHS App in different ways. Some want to explore information and learn more about their screening options. Others use it to actively manage their health—booking appointments, tracking results, and staying organised. The screening service needs to work well for both.
+People use the NHS app in different ways. Some want to explore information and learn more about their screening options. Others use it to actively manage their health—booking appointments, tracking results, and staying organised. The screening service needs to work well for both.
 
 People told us they want clear, personalised information—especially about when they’re eligible, what their results mean, and where to go for help. When the information feels relevant and easy to understand, it builds trust and helps people feel more in control of their screening journey.
 

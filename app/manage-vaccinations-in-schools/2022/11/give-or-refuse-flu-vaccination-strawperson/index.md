@@ -142,6 +142,6 @@ The service must be translatable to other languages, to make it easier for all p
 
 We need to research which languages would be most helpful.
 
-## NHS App
+## NHS app
 
 If consent was somehow made available through the app, we might get some information for free. This might include parent and child details. This could simplify the consent journey, if people can sign in hassle free.

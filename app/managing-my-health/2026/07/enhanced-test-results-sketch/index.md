@@ -13,15 +13,15 @@ As part of our discovery into [helping users do more with test results](/managin
 
 These sketches are informed by our understanding of the user needs, and existing research and design work by other teams. However they are intended to explore ideas for the overall journey rather than the fine details.
 
-The sketches are built on top of the [native app redesign work](https://design-history.nhsapp.service.nhs.uk/native/) from the NHS App team.
+The sketches are built on top of the [native app redesign work](https://design-history.nhsapp.service.nhs.uk/native/) from the NHS app team.
 
 ## Starting with a notification
 
-Currently, users of the NHS App can only be notified about new messages.
+Currently, users of the NHS app can only be notified about new messages.
 
 In our sketch, a notification is sent about a new test result instead:
 
-![Screenshot showing an iPhone home screen with a notification saying 'You have a new test result. Open the NHS App.'](notification.png 'A notification about a test result')
+![Screenshot showing an iPhone home screen with a notification saying 'You have a new test result. Open the NHS app.'](notification.png 'A notification about a test result')
 
 The content of this notification would need to be considered carefully. Should it mention the specific test result? Or should it be more vague, not mentioning test results but instead just suggesting that there is some new information to view?
 

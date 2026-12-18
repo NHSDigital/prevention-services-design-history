@@ -14,20 +14,20 @@ Anyone who is eligible for breast screening is invited to a timed appointment by
 
 The letter includes the appointment time, date, location, and how to prepare. It also includes information on when someone should get in touch with their BSO before the appointment and how to reschedule or cancel.
 
-Currently, there are no tools allowing people to access the details of their appointment online – in the NHS App or other patient portal.
+Currently, there are no tools allowing people to access the details of their appointment online – in the NHS app or other patient portal.
 
 ## Proposed changes to how people are invited to screening
 
-Introducing digital-first communication means inviting people to breast screening appointments through the NHS App first and enabling other channels when the NHS App message can’t be delivered or is not read quickly enough.
+Introducing digital-first communication means inviting people to breast screening appointments through the NHS app first and enabling other channels when the NHS app message can’t be delivered or is not read quickly enough.
 
 This will enable people to access their appointment details online and on their phone. Sending digital messages also means people can use accessibility tools on their computer or phone.
 
-We’re using NHS Notify to send these messages through the NHS App, text messages and letters.
+We’re using NHS Notify to send these messages through the NHS app, text messages and letters.
 
 ![An image illustrating the fallback process for sending out breast screening invitations](fallback-process.png 'Image of the fallback process')
 
-1. NHS App message invitation is sent.
-2. If an NHS App message is not opened within 24 hours, an SMS is sent.
+1. NHS app message invitation is sent.
+2. If an NHS app message is not opened within 24 hours, an SMS is sent.
 3. If an SMS is not delivered within 72 hours, a letter is sent.
 
 We designed the app message and SMS to maximise readability and usability in each format.  
@@ -54,7 +54,7 @@ We sent digital-first invitations to 50 people in each, 150 in total. The partic
 - had no known access needs
 - were screened in a routine recall pathway (meaning they weren’t at an increased risk of getting cancer due to family history or their background).
 
-The SMS reminders sent by individual breast screening services continued as usual. As part of our research, we asked service providers to follow up with the pilot participants who did not attend (DNAs), so that we could understand the reasons better. We also provided them with some guidance for how to navigate the NHS App if people called asking for support.
+The SMS reminders sent by individual breast screening services continued as usual. As part of our research, we asked service providers to follow up with the pilot participants who did not attend (DNAs), so that we could understand the reasons better. We also provided them with some guidance for how to navigate the NHS app if people called asking for support.
 
 As the pilot clinics were scheduled on certain dates, we could travel to BSOs to do in-person interviews with some of the participants. It helped us understand the benefits of the new channels (including accessibility), some disadvantages of the digital-first approach for certain groups (especially those who needed paper letter communication) and hear feedback.
 
@@ -65,7 +65,7 @@ When assessing the impact of the pilot, we used data from NHS Notify and feedbac
 - The digital-first cascade worked well from a technical perspective.
 - Although pilot processes, such as receiving and sending relevant clinic data, and reporting, were suitable for a small-scale release, they wouldn’t allow us to efficiently scale. We’d need to replace them with an automated solution.
 - BSOs’ experiences of taking part in the pilot were positive, they’d be keen to implement an automated solution in the future.
-- Participants' experiences of receiving NHS App or text message invitations were mostly positive. They saw huge benefits of the channel shift, such as convenience and easier findability of information when needed. However, as this was an unexpected change, people were sometimes worried that a text message could be a scam.
+- Participants' experiences of receiving NHS app or text message invitations were mostly positive. They saw huge benefits of the channel shift, such as convenience and easier findability of information when needed. However, as this was an unexpected change, people were sometimes worried that a text message could be a scam.
 - We confirmed that digital channels enhanced accessibility of communication.
 - We learned that for a small number of participants the physical letter was the only way they wanted to be contacted.
 - We confirmed a gap in knowledge of how we can successfully reach:  

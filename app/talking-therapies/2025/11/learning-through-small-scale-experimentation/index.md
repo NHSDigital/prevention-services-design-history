@@ -66,7 +66,7 @@ Based on data gathered in the first 7 days, it was decided that a follow-on mess
 
 ![A screenshot of two messages shown to users. The first message reads "Feeling anxious, low or stuck? NHS Talking Therapies offers free, confidential support for adults. You can refer yourself directly to the service. You don't need a diagnosed mental health condition or to talk to your GP" Then links the user the NHS service finder. The second message reads "Just a reminder that NHS Talking Therapies offers free, confidential support for adults who are feeling anxious, low or stuck. You can refer yourself directly to the service. You don't need a diagnosed mental health condition or to talk to your GP." Then links the user to NHS service finder](messages.png 'The messages we sent to users')
 
-Despite the GP surgery onboarding to the NHS App just before the pilot started, the messages were sent via SMS only. The reason for this decision was that the practice was new to using the NHS App for push notifications, and they believed that because users in their geography suffer from high levels of digital illiteracy, they would not respond well to NHS App notifications.
+Despite the GP surgery onboarding to the NHS app just before the pilot started, the messages were sent via SMS only. The reason for this decision was that the practice was new to using the NHS app for push notifications, and they believed that because users in their geography suffer from high levels of digital illiteracy, they would not respond well to NHS app notifications.
 
 #### What we learned from the pilot
 

@@ -52,7 +52,7 @@ The messages parents receive, including advice, reminders, signposting and guida
 
 The technical process used to identify eligible recipients and deliver messages at the appropriate time.
 
-This approach helps ensure information reaches both NHS App users and those who rely on SMS communications.
+This approach helps ensure information reaches both NHS app users and those who rely on SMS communications.
 
 ![Overview of the current age-based messaging journey showing six messages sent between birth and 6 months. The table maps each message topic, delivery timing, user problem, intended outcomes and success metrics, covering GP registration, health reviews, weaning and vitamin uptake.](messagebreakdown.png)
 
@@ -60,9 +60,9 @@ This approach helps ensure information reaches both NHS App users and those who 
 
 As part of the current service journey, information about the birth mother is made available through Personal Demographics Service (PDS) following the birth of a child. The first age-based message is sent 7 days after birth.
 
-Messages are delivered through [NHS Notify](https://notify.nhs.uk) using a multi-channel approach. The NHS App is the primary delivery channel. If a message remains unread after 3 days, an SMS version is automatically sent as a fallback. This helps ensure messages can reach both NHS App users and those who may not regularly access the app.
+Messages are delivered through [NHS Notify](https://notify.nhs.uk) using a multi-channel approach. The NHS app is the primary delivery channel. If a message remains unread after 3 days, an SMS version is automatically sent as a fallback. This helps ensure messages can reach both NHS app users and those who may not regularly access the app.
 
-Message content has been adapted for each channel, with separate versions designed for NHS App messaging and SMS delivery.
+Message content has been adapted for each channel, with separate versions designed for NHS app messaging and SMS delivery.
 
 ### Eligibility and safety checks
 

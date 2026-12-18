@@ -11,13 +11,13 @@ author:
   - Teodora Preda
 ---
 
-At the end of November 2025, we ran a short round of usability testing to finalise the design solution for a feedback banner on the HPV self-testing digital ordering journey on the NHS App. We also tested the first draft of content for our NHS website support page that will accompany the service when live.
+At the end of November 2025, we ran a short round of usability testing to finalise the design solution for a feedback banner on the HPV self-testing digital ordering journey on the NHS app. We also tested the first draft of content for our NHS website support page that will accompany the service when live.
 
 ## Research objectives
 
 As part of the HPV self-testing private beta, we wanted to implement multiple ways for users to give feedback on their journey.
 
-Following the NHS App design system pattern, we designed a feedback banner to go on various pages throughout the user’s journey to complete an order.
+Following the NHS app design system pattern, we designed a feedback banner to go on various pages throughout the user’s journey to complete an order.
 
 The research session was structured like a usability testing session. We also took this opportunity to test the first draft of the content for the NHS website support page, which can be accessed in various places throughout the journey, including invitations and the service start and confirmation pages.
 
@@ -75,7 +75,7 @@ The demographic breakdown of our participants:
 
 Participants were asked a series of tasks which took them through the ordering journey, from invitation to confirmation.
 
-![A simple diagram of the NHS App screens tested. First screen is of the start page with a feedback banner at the top, above the H1. Second screen shows the feedback banner at the bottom of the order confirmation page. Third screen shows the feedback content and button at the bottom of the order confirmation page. Fourth screen is of the Support page on NHS.UK. Fifth screen is showing the Qualtrics feedback survey. ](testscreens.png 'Screens tested in the usability testing')
+![A simple diagram of the NHS app screens tested. First screen is of the start page with a feedback banner at the top, above the H1. Second screen shows the feedback banner at the bottom of the order confirmation page. Third screen shows the feedback content and button at the bottom of the order confirmation page. Fourth screen is of the Support page on NHS.UK. Fifth screen is showing the Qualtrics feedback survey. ](testscreens.png 'Screens tested in the usability testing')
 
 Key testing points:
 
@@ -132,9 +132,9 @@ Additionally, throughout the support page, we signpost users to a helpline if th
 
 Most participants were also questioning the validity, accuracy and efficiency of the test. We have heard this before in our previous rounds of testing.
 
-Finally, there was some confusion around navigation caused by users opening the support page as a web view inside the native NHS App. They would read the call to action on the support page - ‘log in or open the NHS App’ - and find this jarring as they already had the NHS App open.
+Finally, there was some confusion around navigation caused by users opening the support page as a web view inside the native NHS app. They would read the call to action on the support page - ‘log in or open the NHS app’ - and find this jarring as they already had the NHS app open.
 
-![A support page screen showing the call to action to log in or open the NHS App, inside a web view within the app. The page is a clean NHS web interface with a direct, functional tone and a clear signpost for action.](login.png 'Screenshot of the content about login to order on the Support page')
+![A support page screen showing the call to action to log in or open the NHS app, inside a web view within the app. The page is a clean NHS web interface with a direct, functional tone and a clear signpost for action.](login.png 'Screenshot of the content about login to order on the Support page')
 
 ![A collaborative Mural analysis board with sticky notes and grouped findings from usability testing. The notes cluster around key themes such as support content, kit instructions, and the feedback banner, creating a busy but organised workspace with an analytical tone.](analysismural.png 'Screenshot of Mural analysis highlighting the confusion around navigation')
 
@@ -148,7 +148,7 @@ The ‘new service’ content did not lead to more participants wanting to give 
 
 The Qualtrics survey linked in the feedback banner itself was seen as “what I expected” (P4) and “easy enough to complete” (P3).
 
-![A side by side comparison of two feedback banner designs for the NHS App journey. Top version showcases a banner at the top of the start page, above H1. Bottom version showcases a secondary style button with the CTA Give Feedback](otheroptions.png 'Top image: Banner above H1 on Start page. Bottom image: Secondary button with Give feedback CTA.')
+![A side by side comparison of two feedback banner designs for the NHS app journey. Top version showcases a banner at the top of the start page, above H1. Bottom version showcases a secondary style button with the CTA Give Feedback](otheroptions.png 'Top image: Banner above H1 on Start page. Bottom image: Secondary button with Give feedback CTA.')
 
 There wasn't conclusive evidence between the two feedback design variations.
 
@@ -162,25 +162,25 @@ For screen reader participants, the banner at the bottom of the order submission
 
 ### Support page
 
-- With the NHS App and NHS.UK teams, we investigated what happens if a user tries to click on these CTAs while already in the App. Due to technical limitations, a dynamic page cannot be created, so we chose to have 2 versions of the same page depending on the route the participant is taking.
+- With the NHS app and NHS.UK teams, we investigated what happens if a user tries to click on these CTAs while already in the App. Due to technical limitations, a dynamic page cannot be created, so we chose to have 2 versions of the same page depending on the route the participant is taking.
 - Added content for ‘additional support’/‘reasonable adjustments’.
 - Added the finalised kit instructions for the 2 types of kits.
 - Added finalised support info and improved strategy around signposting e.g. only for specific issues or more generic.
 - Added information on HPV prevention aligned with HPV positive result letter.
 - Added a sentence under the ‘What your results mean’ header:
 
-> Your cervical screening results are usually sent to you in the NHS App or by letter. Your cervical screening results will explain if human papillomavirus (HPV) was found in your sample, what your result means, and what happens next.
+> Your cervical screening results are usually sent to you in the NHS app or by letter. Your cervical screening results will explain if human papillomavirus (HPV) was found in your sample, what your result means, and what happens next.
 
 - Had a clinical review for wording around if a test can be done during a period.
 
 ### Feedback banner
 
-![The final design showing the NHS App order confirmation page with a feedback banner placed at the bottom of the screen. The banner invites users to share feedback about their experience and includes a link to a survey.](finalscreen.png 'The final design with the feedback banner at the bottom of the Order Confirmation page')
+![The final design showing the NHS app order confirmation page with a feedback banner placed at the bottom of the screen. The banner invites users to share feedback about their experience and includes a link to a survey.](finalscreen.png 'The final design with the feedback banner at the bottom of the Order Confirmation page')
 
 1. UX
 
 - Kept feedback banner on the order submission page
-- Proceeded with the banner component for consistency with existing use in the NHS App and established feedback pattern
+- Proceeded with the banner component for consistency with existing use in the NHS app and established feedback pattern
 - Added hidden tag on the component to let screen readers know what the section is about
 
 2. Content

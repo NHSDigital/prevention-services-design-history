@@ -174,7 +174,7 @@ Stage 3 examined how feasible it would be to offer a digital version of an asses
 
 In this stage we map the data points that would be required to fulfil the end‑to‑end assessment. These data points are then categorised into the following:
 
-![Service map diagram for Stage 3: evaluating health conditions using existing methods. Shows data flow from patient sources (wearables, NHS App, patient records) through evaluation processes to three outcomes: clinical next steps, non-clinical next steps, or no action. Green indicators show currently possible data capture methods, red shows gaps.](stage-03-diagram.png 'Digital prevention service ecosystem map showing how patient data moves through NHS systems to determine next steps for condition management.')
+![Service map diagram for Stage 3: evaluating health conditions using existing methods. Shows data flow from patient sources (wearables, NHS app, patient records) through evaluation processes to three outcomes: clinical next steps, non-clinical next steps, or no action. Green indicators show currently possible data capture methods, red shows gaps.](stage-03-diagram.png 'Digital prevention service ecosystem map showing how patient data moves through NHS systems to determine next steps for condition management.')
 
 - Red – Not currently possible to capture, measure or evaluate
 - Green – Currently possible to capture, measure or evaluate

@@ -15,7 +15,7 @@ author:
 
 ## The scope
 
-Digital Best Start in Life aims to provide joined up information and resources connected with each child's health record (in the NHS App) to help parents and carers access the support they need, and the wider vision for improving children’s health by making it easier for families to access information and use digital services.
+Digital Best Start in Life aims to provide joined up information and resources connected with each child's health record (in the NHS app) to help parents and carers access the support they need, and the wider vision for improving children’s health by making it easier for families to access information and use digital services.
 
 As part of this, the Blood Spot Notifications pilot focuses on improving how parents receive newborn screening results. It aims to create a more accessible, timely and user-friendly experience, while reducing reliance on existing manual and paper-based processes.
 
@@ -52,7 +52,7 @@ From research and stakeholder feedback, we found that:
 
 ## The proposal
 
-During Alpha, we recommend making screening results available directly in the NHS App, within the child’s profile.
+During Alpha, we recommend making screening results available directly in the NHS app, within the child’s profile.
 
 Parents would receive a simple notification when a “not suspected” result is ready to view, allowing them to benefit from a digitial first approach.
 
@@ -60,7 +60,7 @@ This approach:
 
 - Enables value to be delivered sooner
 - Reduces the reliance on paper copies
-- Provides a more consistent and joined-up digital experience for families inline with other NHS App features
+- Provides a more consistent and joined-up digital experience for families inline with other NHS app features
 
 ---
 
@@ -72,12 +72,12 @@ We explored three formats:
 
 - The existing printed letter
 - A digital version of the letter (message format)
-- A results page within the child’s record in the NHS App
+- A results page within the child’s record in the NHS app
 
 We also reviewed the national template for the “not suspected” letter used by Child Health Information Services (CHIS). This informed our initial digital prototypes, including:
 
 - Revised letter content for digital use
-- A structured results page within the NHS App
+- A structured results page within the NHS app
 
 These prototypes were tested side by side in research sessions. This allowed us to:
 

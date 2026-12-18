@@ -45,7 +45,7 @@ Our research included several NHS internal technology platforms and data sets. T
 3. NHS GP Extraction Service (GPES)
 4. NHS Hospital Episode Statistics (HES)
 5. NHS Notify
-6. NHS App
+6. NHS app
 
 ## What the current technology and data landscape looks like
 
@@ -67,9 +67,9 @@ CaaS currently has access to several data services, sets and collections that ca
 
 We can use the NHS Notify platform to communicate with cohorts of people for national campaigns. This is because NHS Notify:
 
-- is a national level strategic platform for messaging and communicating with citizens via SMS messages, emails, NHS App messages, and even physical letters.
+- is a national level strategic platform for messaging and communicating with citizens via SMS messages, emails, NHS app messages, and even physical letters.
 - can easily integrate with CaaS and therefore use it to communicate with cohorts of people created by the latter.
-- can also easily integrate with the NHS App, to send messages directly to its users. These messages can appear in the NHS App inbox and are accompanied by push notifications, such as banner or badge alerts, to ensure recipients are aware of new communications.
+- can also easily integrate with the NHS app, to send messages directly to its users. These messages can appear in the NHS app inbox and are accompanied by push notifications, such as banner or badge alerts, to ensure recipients are aware of new communications.
 
 ## What we learned
 
@@ -113,4 +113,4 @@ One of many examples for this could be creating and communicating with a cohort 
 - [NHS General Practice Extraction Service (GPES) - NHS England Digital](https://digital.nhs.uk/services/general-practice-extraction-service)
 - [NHS Hospital Episode Statistics (HES) data - NHS England Digital](https://digital.nhs.uk/data-and-information/data-tools-and-services/data-services/hospital-episode-statistics)
 - [NHS Notify – NHS England Digital](https://digital.nhs.uk/services/nhs-notify)
-- [NHS App and your NHS account – NHS](https://www.nhs.uk/nhs-app/)
+- [NHS app and your NHS account – NHS](https://www.nhs.uk/nhs-app/)

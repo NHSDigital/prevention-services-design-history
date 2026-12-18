@@ -209,6 +209,7 @@ export default function (eleventyConfig) {
     'ai-health-coach',
     'health-risks-calculation',
     'help-to-stay-healthy',
+    'home-testing',
     'nhs-health-check-online',
     'personalised-prevention',
     'smoking-cessation',

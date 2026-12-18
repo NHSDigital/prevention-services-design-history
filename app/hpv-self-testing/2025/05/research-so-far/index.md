@@ -17,8 +17,8 @@ tags:
 
 ### Research done until March 2025
 
-- 1 Qualtrics surveys sent out to NHS App panel
-  - Aim: To understand user needs surrounding HPV self-testing and how personalisation within the NHS App, could be used
+- 1 Qualtrics surveys sent out to NHS app panel
+  - Aim: To understand user needs surrounding HPV self-testing and how personalisation within the NHS app, could be used
   - 240 participant responses
 
 - 1 Qualtrics survey sent out to Lived Experience panel and Citizens Panel
@@ -53,8 +53,8 @@ We conducted a **series of workshops** and other service design activities, such
 - Notifications and messaging workshop
 - Defining the service design phases with V&S stakeholders
 - Service design x technical considerations working sessions​
-- Clinical considerations with NHS App and Screening clinical teams
-- Content strategy workshop with V&S stakeholders, NHS App and NHS.UK stakeholders
+- Clinical considerations with NHS app and Screening clinical teams
+- Content strategy workshop with V&S stakeholders, NHS app and NHS.UK stakeholders
 - London Opportunistic Offering team collaboration session
 
 We created a number of **service design artefacts**:
@@ -73,7 +73,7 @@ We created a number of **service design artefacts**:
 
 In this study, we tested 2 journeys:
 
-1. One that started with an NHS App message, that would then take the user to a mobile browser view of an NHS.UK website with the ordering journey
+1. One that started with an NHS app message, that would then take the user to a mobile browser view of an NHS.UK website with the ordering journey
 
 2. One that started with an email, in a desktop client, that would then take the user to a web browser view of an NHS.UK website with the ordering journey
 

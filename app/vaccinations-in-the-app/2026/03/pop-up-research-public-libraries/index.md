@@ -6,7 +6,7 @@ author: Gabe Fender
 tags:
   - RSV vaccine
   - user research
-  - NHS App
+  - NHS app
 opengraphImage:
   src: /vaccinations-in-the-app/2026/03/pop-up-research-public-libraries/Leeds-library-pop-up-research.jpg
   alt: Photo of a table at Leeds library with paper on the desk and an NHS banner in the background
@@ -57,7 +57,7 @@ We ran two types of sessions in parallel, using two research teams:
 
 In the slow sessions, we walked participants through consent, asked them to complete a short paper survey including their age group, asked a few questions about vaccinations, selected the right prototype scenario for their age group, and then asked them to use our prototype to check whether they should have the RSV vaccination.
 
-We used the term "test version of the NHS App" rather than "prototype" — we found this was clearer and easier for participants to understand.
+We used the term "test version of the NHS app" rather than "prototype" — we found this was clearer and easier for participants to understand.
 
 ## **What we found**
 
@@ -75,8 +75,8 @@ We learned participants need:
 
 ### What else we learned
 
-**We uncovered barriers to using the NHS App**  
-At Newcastle library, there is a community outreach team that helps people sign up for and use the NHS App. They saw our research request come through and set up a meeting with us to share the challenges people face. This was a connection we would not have made through remote research.
+**We uncovered barriers to using the NHS app**  
+At Newcastle library, there is a community outreach team that helps people sign up for and use the NHS app. They saw our research request come through and set up a meeting with us to share the challenges people face. This was a connection we would not have made through remote research.
 
 **We learned that libraries run digital drop-in sessions**  
 At Leeds library, our pop-up session coincided with a [digital drop-in session](https://libraries.leeds.gov.uk/find-information/digital-support) running to help people with digital devices. Several attendees were willing to participate in our research, giving us access to people at the lower end of the digital confidence spectrum.
@@ -97,7 +97,7 @@ This research directly informed several changes we are making or exploring:
 
 ## What we would do differently
 
-One challenge was that very few participants were in our target age range of 75 to 79. Finding specific people in public spaces is difficult. We plan to visit GP practices and pharmacies as a way to speak with older adults about vaccinations in the NHS App.
+One challenge was that very few participants were in our target age range of 75 to 79. Finding specific people in public spaces is difficult. We plan to visit GP practices and pharmacies as a way to speak with older adults about vaccinations in the NHS app.
 
 ## Tips for running pop-up research
 
@@ -109,4 +109,4 @@ If you are considering taking your research into public spaces, here is what we 
 - **look for libraries with high footfall** — libraries that host other services nearby work well. Newcastle City Library, for example, has a Citizens Advice and a UK Visa and Immigration Service on site.
 - **use the library's digital sessions** — if a library already runs drop-in sessions to help people get online, these are a good way to reach participants with low digital confidence.
 - **use iOS screen recording** — it is built in and free, and captures audio alongside the screen. Be aware that audio quality can be affected in noisy environments.
-- **use "test version" not "prototype"** — not everyone knows what a prototype is. "Test version of the NHS App" was clear and easy for participants to understand.
+- **use "test version" not "prototype"** — not everyone knows what a prototype is. "Test version of the NHS app" was clear and easy for participants to understand.

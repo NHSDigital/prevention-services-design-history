@@ -6,7 +6,7 @@ tags:
   - experiments
   - hypotheses
   - GP results
-  - NHS App
+  - NHS app
   - results
   - risky assumptions
   - test results
@@ -15,7 +15,7 @@ author:
   - Matt Dooner
 opengraphImage:
   src: /managing-my-health/2026/08/how-might-we-give-teams-more-control-of-a-result/match-a-result.png
-  alt: A diagram showing how we might change the presentation and content for a test result in the NHS App. If we can identify the result in the test results feed and match it to one from a prevention service, we can apply the service’s content, change the presentation of the result and release it into the app. We’ll also look at how we can co-ordinate it with the message sent to the app.
+  alt: A diagram showing how we might change the presentation and content for a test result in the NHS app. If we can identify the result in the test results feed and match it to one from a prevention service, we can apply the service’s content, change the presentation of the result and release it into the app. We’ll also look at how we can co-ordinate it with the message sent to the app.
 ---
 
 During our alpha, we’re looking at whether we can support prevention services to give people test results in the app with the context they need, at the right time. We’re using research and testing to reduce risk and deepen our understanding of the problems and how to help solve them.
@@ -30,7 +30,7 @@ Over a few workshops, we’ve iterated on these hypotheses and pulled out the ri
 
 ## Initial thinking on a solution
 
-Our initial thinking is to change the way a test result is presented in the NHS App, replacing clinical descriptions and indecipherable titles with reassuring content. You can [see examples of what that looks like now](/managing-my-health/2026/08/examples-of-results/) and read about the other problems uncovered in a [discovery](/managing-my-health/2026/07/helping-users-do-more-with-results/).
+Our initial thinking is to change the way a test result is presented in the NHS app, replacing clinical descriptions and indecipherable titles with reassuring content. You can [see examples of what that looks like now](/managing-my-health/2026/08/examples-of-results/) and read about the other problems uncovered in a [discovery](/managing-my-health/2026/07/helping-users-do-more-with-results/).
 
 There are many ways to change how results are delivered and experienced in the app. Some involve changing NHS software and systems, others involve trying to change the wider technical landscape. We decided to start building something that improves the system as it exists now, as it’s smaller and quicker. [A thin slice](https://dafyddvaughan.uk/blog/2026/modernising-the-vehicle-logbook-by-delivering-value-early/#:~:text=slice%20the%20problem%20thin) is a good place to start.
 
@@ -44,7 +44,7 @@ The [Cervical Screening Management System (CSMS)](https://digital.nhs.uk/service
 
 In order to give a team control over a result in the test results feed, we need to be able to identify a specific result.
 
-![A diagram showing how we might change the presentation and content for a test result in the NHS App. If we can identify the result in the test results feed and match it to one from a prevention service, we can apply the service’s content, change the presentation of the result and release it into the app. We’ll also look at how we can co-ordinate it with the message sent to the app.](match-a-result.png 'A simple diagram showing how systems fit together to deliver test results to the NHS App. If we can identify a specific test result, we might be able to change what is shown.')
+![A diagram showing how we might change the presentation and content for a test result in the NHS app. If we can identify the result in the test results feed and match it to one from a prevention service, we can apply the service’s content, change the presentation of the result and release it into the app. We’ll also look at how we can co-ordinate it with the message sent to the app.](match-a-result.png 'A simple diagram showing how systems fit together to deliver test results to the NHS app. If we can identify a specific test result, we might be able to change what is shown.')
 
 Multiple systems add data to the test results feed, each using different data formats, and there isn’t much consistency in how standards are applied. In theory this makes it hard to match a result in the feed with one held by a service.
 
@@ -52,7 +52,7 @@ But we think there’s an opportunity to help users do more with their results, 
 
 ## Analysing data
 
-We analysed 3 months of anonymised data from the NHS App logging which test results had been viewed in the app. We asked 3 questions of the data.
+We analysed 3 months of anonymised data from the NHS app logging which test results had been viewed in the app. We asked 3 questions of the data.
 
 - Are results for one test type recorded differently?​
 - Can we understand the quality of data at scale?​
@@ -71,7 +71,7 @@ A quick analysis taught us a lot about what results look like and whether we cou
 
 We drew a few conclusions based on the limited analysis.
 
-- We think it’s possible to enhance cervical screening test results for a large proportion of relevant users using the NHS App.
+- We think it’s possible to enhance cervical screening test results for a large proportion of relevant users using the NHS app.
 - The number of coded results was higher than we thought, which makes it more feasible to identify and match results.
 - ​Uncoded results need another approach, like fuzzy matching or human review. This is less reliable, introduces operational concerns, and may mean we fall back to the current experience gracefully for some users. ​
 
