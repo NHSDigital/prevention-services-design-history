@@ -87,7 +87,7 @@ We showed participants an example app message and an example letter that would b
 
 ### HPV results unavailable, first occurrence
 
-We showed participants an example app message and an example letter that would be received in the first occurence of a HPV test's results being unavailable, prompting the recipient to complete a repeat test which has already been dispatched.
+We showed participants an example app message and an example letter that would be received in the first occurrence of a HPV test's results being unavailable, prompting the recipient to complete a repeat test which has already been dispatched.
 
 ![An NHS app message explaining that the participant's first HPV test did not provide any results. It is explained that this is nothing to worry about, and does not mean the test was abnormal, but that it is important the participant has a repeat test, and that this test has already been sent to the participant. There are some instructions on how to take the test again, and a reminder to refer to the instructions provided with the kit.](results-unavailable-1-app.png)
 
