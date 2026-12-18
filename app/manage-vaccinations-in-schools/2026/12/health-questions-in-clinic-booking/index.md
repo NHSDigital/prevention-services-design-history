@@ -48,7 +48,7 @@ In May 2026, ahead of the pilot, we took the health questions out of the parents
 
 We had several reasons for this:
 
-- **The journey was getting long.** At the time, parents could book more than one child at once. Clinic bookings are also more likely to cover several programmes than school consent, so a parent booking for several children could face _a lot_ of health questions before they could confirm an appointment. We were worried that too many parents would give up partway through.
+- **The journey was getting long.** At the time, parents could book more than one child at once. Clinic bookings are also more likely to cover several programmes than school consent, so a parent booking for several children could face a lot of health questions before they could confirm an appointment. We were worried that too many parents would give up partway through.
 - **Not asking would rarely waste a trip.** Relatively few children need triage because of their health answers, and fewer still turn out to be unsuitable for vaccination. Mavis’s own data showed that only 2 in 10,000 children left a session unable to be vaccinated (and an order of magnitude fewer for flu). So, even without the questions, the risk of a family turning up to a clinic only to be turned away was very low.
 - **Most children would already have health answers.** Most children booked into a clinic would already have answered the health questions in a consent response for a school session. Needing to answer them for a clinic would be the exception rather than the rule.
 
