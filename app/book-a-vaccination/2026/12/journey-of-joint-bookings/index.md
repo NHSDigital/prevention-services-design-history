@@ -9,8 +9,6 @@ description: How we delivered a large, complex feature in smaller, incremental c
 author: Jo Lumley
 ---
 
-## The problem
-
 In November 2024, we started [exploring enabling joint bookings](book-a-vaccination/2025/03/exploring-joint-bookings) in NBS (the National Booking Service).
 
 We had initially designed joint bookings to include:
