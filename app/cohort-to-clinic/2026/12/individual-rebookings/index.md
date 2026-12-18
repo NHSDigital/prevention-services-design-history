@@ -44,7 +44,7 @@ While this research focused on understanding admin staff’s experience of reboo
 
 Participants who want a date beyond the BSO’s confirmed availability have to call back nearer the time to book. In the meantime, the BSO must cancel their existing appointment and close their screening episode as a temporary opt-out.
 
-BSOs also told us that if a participant is booked into an appointment at short notice, it isn’t always possible to send an updated letter as it wouldn’t arrive in time. There are also cut-offs for third-party suppliers sending reminder texts, meaning participants booked in after the cut-off won’t get a reminder. There's also a chance that participants who change their appointment after the cut-off may still receive reminders for their old appointment, which may cause confusion.
+BSOs told us that if a participant is booked into an appointment at short notice, it isn’t always possible to send an updated letter as it wouldn’t arrive in time. Additionally, there are cut-offs for third-party suppliers sending reminder texts, meaning participants booked in after the cut-off won’t get a reminder. There's also a chance that participants who change their appointment after the cut-off may still receive reminders for their old appointment, which may cause confusion.
 
 ## Future considerations
 
@@ -59,3 +59,5 @@ Findings from this research have raised some design considerations for the team 
 - How might we better support BSOs with managing special appointments?
 
 However, further research to validate findings with additional BSOs and better understand the participant experience is recommended before we design solutions.
+
+Future work will also look at the process of initially booking appointments, which relates closely to rebooking. As we look to research and design a future appointment booking experience, these considerations may also help inform our thinking.
