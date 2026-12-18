@@ -30,7 +30,9 @@ The needs of our users are very different from someone registering for a new GP,
 
 ## Creating custom solutions
 
-We’ve made some custom modifications for Rubie to help make things feel faster, more efficient, and to keep repetitive interaction to a minimum. This includes introducing:
+Complementing the [work being done on the design system to incorporate the needs of staff-facing services](https://digital.nhs.uk/blog/design-matters/2026/one-design-system-is-better-than-2), we’ve made some custom modifications for Rubie.
+
+The default is always to use the robust inbuilt patters, but there are ares where we can help make things feel faster, more efficient, and to keep repetitive interaction to a minimum. This includes introducing:
 
 * compact styles
 * modals 
