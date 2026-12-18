@@ -96,6 +96,6 @@ The messiest records were also the most likely to fail our checks, often because
 
 ## Is it worth it?
 
-> Oh yeah, it’s worth it. If you’re strong enough.
+Oh yeah, it’s worth it. If you’re strong enough.
 
 Real records gave us a far better understanding of what parents want, what they understand and what they need, than dummy records ever could.
