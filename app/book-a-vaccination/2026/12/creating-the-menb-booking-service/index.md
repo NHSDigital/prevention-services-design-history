@@ -16,7 +16,7 @@ We were asked to deliver the service in time for a July launch, which gave us a 
 
 We discussed as a team how we could deliver the service quickly, to meet the tight deadline. NBS is built using a basic template, from which we configure things like vaccine types, and differences in journeys centrally.
 
-### Delivering a fast MVP
+### Delivering a fast minimum viable product (MVP)
 
 The MenB vaccine is given in 2 doses, which need to be at least 4 weeks apart. We determined that for MenB we would deliver an MVP journey that would:
 
