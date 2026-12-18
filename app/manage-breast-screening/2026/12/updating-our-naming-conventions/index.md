@@ -5,18 +5,19 @@ date: 2026-12-18
 author: Danny Chadburn
 opengraphImage:
   src: /manage-breast-screening/2026/12/updating-our-naming-conventions/names-in-page-heading.png
-  alt: A typical appointment page with the participant name as the page heading displaying as lastmane, firstname
+  alt: A typical appointment page with the participant name as the page heading displaying as lastname (in all capitals), firstname
 tags:
   - beta
   - prototype
   - breast screening
+  - image reading
 ---
 
-We’ve been working with the NHS style guide team to decide how names should be presented across our service.
+We’ve been working with the [NHS service manual content team](https://service-manual.nhs.uk/content) to decide how names should be presented across our service.
 
 People play a significant part in our product. There are the participants who have been invited to screening, and the staff handling them (loosely grouped into admins, mammographers and image readers).
 
-We need to make their names clear at every stage, for efficiency and clinical safety reasons.
+We need to make these names clear at every stage, for efficiency and clinical safety reasons.
 
 ## Participant names
 
@@ -25,30 +26,32 @@ In most NHS systems, the convention for displaying patient names is:
 > [!NOTE]
 > LASTNAME, Firstname
 
-This tends to make people easier to find, especially where there are multiple people with the same or similar first names.
+This tends to make people easier to find, especially where there are multiple people with the same or similar first names. It's a style inherited from the [NHS Common User Interface standard](https://digital.nhs.uk/data-and-information/information-standards/governance/latest-activity/standards-and-collections/isb-1500-1508-common-user-interface/). This is now retired, but many of the good elements are still retained by various systems. 
 
 We’ve adopted this across most instances of names across our service wherever there are participants referenced in a heading or list.
 
-*Note that all screenshots used in this post contain fictional names, NHS numbers and other data.*
+All screenshots used in this post contain fictional names, NHS numbers and other data.
 
-![A list of appointments in a clinic with participant names displayed as lastmane, firstname](names-on-clinic-list.png)
+![A list of appointments in a clinic with participant names displayed as lastname (in all capitals), firstname](names-on-clinic-list.png)
 
 <figure class="nhsuk-image">
   <div style="background: #f2f8fd; padding: 24px; text-align: center;">
     <img
       src="names-in-page-heading.png"
-      alt="A typical appointment page with the participant name as the page heading displaying as lastmane, firstname"
+      alt="A typical appointment page with the participant name as the page heading displaying as lastname (in all capitals), firstname"
       style="display: block; width: 320px; max-width: 100%; height: auto; margin: 0 auto;">
   </div>
 </figure>
 
-![the header bar that appears throughout an active appointment with the participant name displayed as lastmane, firstname](names-on-appointment-header.png)
+![the header bar that appears throughout an active appointment with the participant name displayed as lastname (in all capitals), firstname](names-on-appointment-header.png)
 
-![An example of a data collection page for a symptom, with the aprticipant name displayed as lastmane, firstname](names-in-form-heading.png)
+![An example of a data collection page for a symptom, with the aprticipant name displayed as lastname (in all capitals), firstname](names-in-form-heading.png)
 
 There are a few exceptions to this rule.
 
-When we’re showing the ‘Full name’ in a participant record table, we’re using ‘Firstname Middlename(s) Lastname’. This is to reflect the scenario where a user is checking a participant’s ID and asks for their full name. They will usually say that in order (rather than “Bond, James Bond“) so we’ve made the data reflect the natural response. This is the only place we use middle names, purely as an extra identity check for when there are two participants with similar names.
+When we’re showing the ‘Full name’ in a participant record table, we’re using ‘Firstname Middlename(s) Lastname’. This is to reflect the scenario where a user is checking a participant’s ID and asks for their full name. They will usually say that in order (rather than “Bond, James Bond“) so we’ve made the data reflect the natural response.
+
+This is the only place we use middle names, purely as an extra identity check for when there are two participants with similar names. This would be an improvement on NBSS which does not have the ability to distinguish between first and middle names. These names are currently grouped in a single field when they exist in a participant's record, which means they are always displayed together.
 
 ![A table of participant information. There is a row labelled 'Full name' showing the participant's first name, middle name and last name](full-name-in-table.png)
 
@@ -66,24 +69,24 @@ The resulting campaign included [some excellent videos](https://callmebecausenam
 
 The [Personal Demographics Service](https://digital.nhs.uk/services/personal-demographics-service) (PDS) is used by the NHS as a master record of a person’s name, address, date of birth, contact details, registered GP, nominated pharmacy and NHS number.
 
-The name field can contain various complicated scenarios, and is able to distinguish between someone called Jo with Ann as a middle name, and someone who goes by the name “Jo Ann”.
+The PDS 'name' value can be made up of multiple pieces, and is able to distinguish between someone called Jo with Ann as a middle name, and someone who goes by the name “Jo Ann”.
 
 There are also ways to highlight which part of a name should be used to cover various scenarios, such as:
 
 * Mary Katharine Ball wanting to use her middle name as their first - “Katharine Ball”
 * Mary Katharine Ball wanting to use a variation of one of their names (first or middle) as their first name - “Katie Ball“
 * Mary Katharine Ball wanting to use her maiden name (Harris) but is going through a divorce, so it’s not her official record name - “Mary Harris“
-* a combination of these - “Mary Katharine Ball” wants to be known as “Katy Harris”
+* a combination of these - Mary Katharine Ball wants to be known as “Katy Harris”
 
-We want to make every breast screening experience as comfortable as possible, so we plan to integrate with the core database. 
+We want to make every breast screening experience as comfortable as possible, so our long term aim is to integrate with the core PDS database. 
 
-If someone tells their GP about a preferred name, we will know about that when we next send out their next screening invite. We should also be able to feed any updated data back to PDS if it’s changed during a screening appointment.
+That means if someone tells their GP about a preferred name, we would know about that when we next send out their next screening invite. We also hope in future to feed any updated data back to PDS if it’s changed during a screening appointment.
 
 ## User’s names
 
 The admins and clinicians involved at various stages of the screening process need to be personally logged in to our sevice whenever they do something related to an appointment or case.
 
-This is for clinical assurance (so there’s an official log of exactly who did what in case it’s ever needed), and also to help others involved so they can ask any questions to the right people.
+This is for clinical assurance (so there’s an official record of exactly who did what in case it’s ever needed), and also to help others involved so they can ask any questions to the right people.
 
 Generally the teams work in relatively small groups, and know each other by first name. So we’ve made the decision to display all users as:
 
