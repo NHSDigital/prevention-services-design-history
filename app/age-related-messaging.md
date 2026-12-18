@@ -1,6 +1,6 @@
 ---
 layout: collection
-title: Age‑based messaging
+title: Age-based messaging
 description: Sending timely advice to parents and guardians
 area: digital-best-start
 pagination:

@@ -1,15 +1,15 @@
 ---
-title: Introduction to age‑based messaging
+title: Introduction to age-based messaging
 description: A new way of providing timely advice and guidance to parents and carers of infants
 date: 2025-11-17
 tags:
-  - age‑based messaging
+  - age-based messaging
   - Digital Child Health
   - Digital Best Start
   - infants
 ---
 
-Age‑based messaging is a project to send messages via the NHS App (and SMS) to parents of newborns.
+Age-based messaging is a project to send messages via the NHS App (and SMS) to parents of newborns.
 
 ## Background
 
@@ -17,7 +17,7 @@ It comes out of a piece of work that looked at how to support the Labour governm
 
 This was under the umbrella of “Digital Child Health”, which has since been incorporated into the Digital Prevention Services Portfolio, under the name of Digital Best Start (DiBS).
 
-A discovery was carried out in late 2024, from which a series of use cases were formed. One of these use cases involves sending out age‑based, standardised communications to parents of newborns and infants.
+A discovery was carried out in late 2024, from which a series of use cases were formed. One of these use cases involves sending out age-based, standardised communications to parents of newborns and infants.
 
 ## Getting reliable information to parents
 
@@ -43,4 +43,4 @@ To tackle this, a series of universal prompts will be sent to parents and carers
 
 These notifications would be delivered at specific intervals in the neonatal and infancy stages of a child’s life, with the intention being to provide reminders to parents and carers at key stages, and signpost them to NHS services.
 
-The team is currently preparing a pilot of age‑based messaging.
+The team is currently preparing a pilot of age-based messaging.
