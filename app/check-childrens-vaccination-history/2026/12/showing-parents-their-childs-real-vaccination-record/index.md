@@ -20,9 +20,7 @@ Parents struggled to engage with a made-up record for an imaginary child. When w
 
 We asked parents on our research panel for consent to view their children’s vaccination records. Over 100 parents agreed.
 
-Once we had consent, we looked closely at these records. We compared them with the UK schedule and noted anything that looked odd, such as a missing dose, an early dose, or 2 doses a few days apart. We describe this analysis in [How we analysed children’s MMR vaccination records](#).
-
-<!-- TODO: placeholder link. Replace # with the URL of ‘How we analysed children’s MMR vaccination records’ once it is published. -->
+Once we had consent, we looked closely at these records. We compared them with the UK schedule and noted anything that looked odd, such as a missing dose, an early dose, or 2 doses a few days apart. We describe this analysis in [How we analysed children’s MMR vaccination records](/check-childrens-vaccination-history/2026/12/analysing-childrens-mmr-vaccination-records/).
 
 That analysis became a set of questions for each parent.
 
@@ -60,7 +58,7 @@ A mother who was confident her child was up to date for MMR had been sent messag
 
 > It makes me doubt whether he is fully vaccinated.
 
-She was reassured to see that her child’s record matched her recollections and showed her child as being ‘up to date’.
+She was reassured to see that her child’s record matched her recollections and showed her child as being up to date.
 
 ## What surprised us
 
@@ -78,7 +76,7 @@ Not every parent knew about the vaccinations section in the red book either. One
 
 Whether their red book had stopped being updated, or they had no records at all, seeing the digital record filled a gap.
 
-> It was like a box not open... This was like a secret.
+> Before, I didn’t know anything. It was like a box not open... This was like a secret.
 
 ## What it cost us
 
