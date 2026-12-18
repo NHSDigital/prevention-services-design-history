@@ -2,7 +2,10 @@
 title: Adjusting standard patterns to better suit our users
 description: We’ve adjusted standard service patterns to better support the needs of users in breast screening
 date: 2026-12-18
-author: Rebecca Cottrell
+author: 
+  - Rebecca Cottrell
+  - Danny Chadburn 
+  
 opengraphImage:
   src: /manage-breast-screening/2026/12/adjusting-standard-patterns-to-better-suit-our-users/image-name.png
   alt: Alt text for the lead image
