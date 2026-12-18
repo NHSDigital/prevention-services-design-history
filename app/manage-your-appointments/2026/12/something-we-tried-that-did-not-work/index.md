@@ -62,7 +62,7 @@ With the benefit of hindsight it's easy to see we focused on the wrong thing. We
 
 These are core needs we're still to meet, so how did we end up jumping ahead to something that should probably come later? 
 
-On reflection I think we could have engaged more deeply with all the evidence we have about our users and their needs. When you're working on a service with many thousands of users there are a lot of useful things you _can_ do, all with some evidence attached. I should have paused for longer and really considered whether this was the most important thing to work on next.
+On reflection I think we could have engaged more deeply with all the evidence we have about our users and their needs. When you're working on a service with many thousands of users there are a lot of useful things you can do, all with some evidence attached. I should have paused for longer and really considered whether this was the most important thing to work on next.
 
 I also think we were swayed by our own excitement at the prospect of designing a calendar-style interface and turning a relatively pedestrian set of tables into something altogether more shiny. So the experience is another helpful reminder to keep a healthy disinterest in your solutions, and foster the love you have for understanding the problem.
 
