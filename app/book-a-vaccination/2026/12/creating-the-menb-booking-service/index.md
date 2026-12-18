@@ -1,4 +1,4 @@
---- 
+---
 title: Creating the MenB vaccine booking service
 date: 2026-12-18
 tags:
@@ -6,7 +6,7 @@ tags:
 - MenB
 description: How we stood up a new NBS journey to support the vaccination of young people against MenB
 author: Jo Lumley
---- 
+---
 
 Earlier this year we were asked to support the roll out of a MenB vaccine for young people.   For the National Booking Service (NBS) this meant creating a new journey, which would allow young people to book their MenB vaccine online.
 
@@ -18,7 +18,9 @@ We discussed as a team how we could deliver the service quickly, to meet the tig
 
 ### Delivering a fast minimum viable product (MVP)
 
-The MenB vaccine is given in 2 doses, which need to be at least 4 weeks apart. We determined that for MenB we would deliver an MVP journey that would:
+The MenB vaccine is given in 2 doses, which need to be at least 4 weeks apart.
+
+We determined that for MenB we would deliver an MVP journey that would:
 
 - determine eligiblity based on age only
 - only allow one person to book at a time
@@ -42,10 +44,11 @@ The centrally configured NBS model meant our development team were able to creat
 
 The service needed to go live on 13 July 2026.  We planned quick improvements, including:
 
-Integration with our eligibility tool, to ensure users book their 2nd doses at least 4 weeks after their 1st dose
-
-Expanding eligibility to include people under the age of 25 who are starting certain higher education settings this autumn (self-referral)
+ * integration with our eligibility tool, to ensure users book their 2nd doses at least 4 weeks after their 1st dose
+ * expanding eligibility to include people under the age of 25 who are starting certain higher education settings this autumn (self-referral)
 
 ## Next steps
 
-The MenB booking service went live on 13 July 2026, and the first appointments were on 20 July. Since the service went live on 13 July, almost 600,000 appointments have been booked.
+The [MenB booking service](https://www.nhs.uk/nhs-services/vaccination-and-booking-services/book-a-menb-vaccination-appointment/) went live on 13 July 2026, and the first appointments were on 20 July.
+
+Since the service went live on 13 July, almost 600,000 appointments have been booked.
