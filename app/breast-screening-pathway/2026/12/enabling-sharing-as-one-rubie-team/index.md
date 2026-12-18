@@ -19,7 +19,7 @@ Both colleagues could have attended the sessions live if their diaries had allow
 
 A disproportionate value for 1 hour of their time, and something that even the best usability testing report would not have conveyed as effectively and efficiently.
 
-Both colleagues would have been able to attend the sessions had their busy diaries allowed it. Accessing recordings had the added benefits of faster delivery and increased chances of Rubie’s success.
+Accessing recordings had the added benefits of faster delivery and increased chances of Rubie’s success.
 
 Connecting decision-makers with insight better across 5 Rubie and 3 live service teams can multiply the benefits and allow us to speed up delivering Rubie. How can we enable this in an ethical and responsible way?
 
@@ -31,7 +31,7 @@ BSOs are professional users and our partners. They speak to Rubie digital teams,
 
 Serving a shared mission gave us an opportunity to question our existing consent processes. Many professions talk to and record meetings with BSOs. Access is sometimes based on profession, rather than need. Even when BSOs give their consent, our internal processes often prevent it.
 
-Supporting transformation is also part of the service specification, so unlike research with the general public, where participation is voluntary, BSOs are actually expected to get involved.
+Supporting transformation is also part of the service specification. So unlike research with the general public, BSOs as organisations are expected to get involved, but individual staff can still choose whether to take part.
 
 ## What happens if teams don't share recordings effectively
 
