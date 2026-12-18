@@ -8,7 +8,7 @@ author:
   
 opengraphImage:
   src: /manage-breast-screening/2026/12/adjusting-standard-patterns-to-better-suit-our-users/modal.png
-  alt: Alt text for the lead image
+  alt: Example of a modal component, showing a check in screen appearing above a dimmed clinic list in the background
 tags:
   - beta
   - prototype
