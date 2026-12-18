@@ -53,7 +53,7 @@ This action used to be called "Cancel" but following user research we changed it
 
 ## What's next
 
-We tested this prototype remotely with 6 users. We learnt that users understood the concept and could see how it would save them time, but they also need more fine-grained control when setting up a clinic.
+We tested this prototype remotely with 6 users. We learnt that users understood the concept and could see how it would save them time, but they also need more options and more control when setting up a clinic.
 
 For our next iteration, we'd like to explore the following:
 
