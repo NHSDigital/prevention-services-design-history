@@ -16,7 +16,7 @@ That wasn’t always the plan. In initial design iterations, we included the que
 
 This post explains why we went back and forth, and what we learned from parents and school age immunisation service (SAIS) teams along the way.
 
-[Diagram: timeline – included (Feb to Mar), optional (Mar to May), removed for the pilot (May), pilot (summer), decision to reinstate (Sep), live for all teams (10 Sep), reinstated (17 Dec)]
+![Timeline showing health questions for parents included in early designs, then optional, then not asked from 19 May 2026 through the pilot and the first part of the flu season, and mandatory from 17 December. Clinic booking was piloted with 4 teams in the summer and went live for all teams in September.](timeline.png 'How health questions in the parents’ booking journey changed during 2026.')
 
 ## Why health questions matter
 
@@ -99,7 +99,7 @@ Our main concern was still that parents might give up partway through a longer j
 - By the time of the pilot, parents were booking for one child at a time, so the questions would lengthen the journey by a similar amount to school consent.
 - When a parent books more than one vaccination, Mavis asks any question shared between them only once.
 
-[Screenshot: a health question in the parents’ booking journey]
+![Screenshot of a page in the parents’ clinic booking journey asking ‘Does your child have any severe allergies?’, with Yes and No options.](parent-health-question.png 'Parents now answer each health question as part of booking. A question shared by several vaccinations, like this one for flu and HPV, is only asked once.')
 
 We considered sending different booking links depending on whether a child already had health answers, so some parents could skip the questions. We rejected this because parents share booking links, existing answers might only cover some of the programmes being booked, and older answers may no longer be accurate.
 
@@ -107,7 +107,7 @@ We considered sending different booking links depending on whether a child alrea
 
 When SAIS teams book an appointment themselves, for example for a parent who phones in, the health questions are optional. This lets teams move existing bookings from other systems into Mavis, even where those systems didn’t collect health answers. We expect teams will still ask the questions when they take a new booking over the phone. And because teams book for a specific child, Mavis doesn’t ask questions the child already has answers for.
 
-[Screenshot: the SAIS team’s choice of whether to answer health questions when booking]
+![Screenshot of a page in Mavis asking ‘When do you want to submit the parent’s answers to the health questions?’, with Now and Later options.](team-health-questions-choice.png 'When booking on a parent’s behalf, SAIS teams can record the health answers now or leave them until later.')
 
 ## The flu season so far
 
