@@ -23,7 +23,7 @@ As automatic enrolment increases, to follow the principles of consensual design,
 
 This work is particularly important because ABM is not delivering traditional appointment reminders or other transactional NHS communications. Instead, it provides developmental information, advice and support over a five-year period, creating unique considerations around consent, relevance, engagement and user control.
 
-Only two people have opted out in the pilot- however we have gone for a different consensual model as we are asking users if they would like to partake in our trial. This has resulted in a large proportion of users disagreeing beforehand which may skew our results of the lack of opt-outs. The plan after our pilot is to resume our consensual model of automatically enrolling users ourselves. 
+Only two people have opted out in the pilot – however we have gone for a different consensual model as we are asking users if they would like to partake in our trial. This has resulted in a large proportion of users disagreeing beforehand which may skew our results of the lack of opt-outs. The plan after our pilot is to resume our consensual model of automatically enrolling users ourselves.
 
 
 ## User needs
@@ -61,7 +61,7 @@ ABM messages are delivered within existing NHS App patterns and components. This
 
 ### Preference management
 
-The NHS App previously explored a broader "manage your preferences" capability. However, this work did not progress due to insufficient evidence of user value at the time, limiting available infrastructure for ABM preference management within the apps interface.
+The NHS App previously explored a broader "manage your preferences" capability. However, this work did not progress due to insufficient evidence of user value at the time, limiting available infrastructure for ABM preference management within the app’s interface.
 
 
 ## Content considerations
@@ -106,7 +106,7 @@ Users expected a greater degree of control and often separated messages into two
 
 - advice, support and developmental guidance
 
-- several participants expressed a desire to receive essential health information while opting out of less relevant content. This suggests that users think in terms of managing preferences rather than simply leaving the service altogether
+Several participants expressed a desire to receive essential health information while opting out of less relevant content. This suggests that users think in terms of managing preferences rather than simply leaving the service altogether
 
 ### Users were unclear about the ABM Service
 
@@ -124,7 +124,7 @@ This lack of service identity created confusion throughout the unsubscribe and r
 
 ### Users expected an offline opt-out mechanism
 
-Many users that viewed the SMS messages and were prompted to go through the online journey to opt out expressed the desire to have an opt-out capability via text; there was a familiarity with a "Text STOP to 1234" model of opting-out. Unfortunately, due to Notify constraints and privacy concerns this has been ruled out presently. 
+Many users that viewed the SMS messages and were prompted to go through the online journey to opt out expressed the desire to have an opt-out capability via text; there was a familiarity with a "Text STOP to 1234" model of opting-out. Unfortunately, due to Notify constraints and privacy concerns this has been ruled out presently.
 
 
 ## Design decisions
@@ -142,9 +142,9 @@ Based on the research, we have prioritised the following areas for further explo
 
 ## Progress and next steps
 
-Due to delivery constraints, we have decided to use a Qualtrics-based opt-out journey as the temporary solution for private beta. Qualtrics is he journey allows users to identify themselves, request to stop receiving messages and optionally provide reasons for opting out, which we then process on our end. We are still aiming to have our own solutions developed in time. 
+Due to delivery constraints, we have decided to use a Qualtrics-based opt-out journey as the temporary solution for private beta. The journey allows users to identify themselves, request to stop receiving messages and optionally provide reasons for opting out, which we then process on our end. We are still aiming to have our own solutions developed in time.
 
-In the meantimes, we presented our findings and proposed a reusable design pattern for managing certain communication preferences across NHS services. This includes highlighting in what situations the pattern can and can't be used. We are developing guidance to ensure that nHS services use a consistent approach to managing communication preferencing including opting-out or managing multiple choice of preferences. 
+In the meantime, we presented our findings and proposed a reusable design pattern for managing certain communication preferences across NHS services. This includes highlighting in what situations the pattern can and can't be used. We are developing guidance to ensure that NHS services use a consistent approach to managing communication preferencing including opting-out or managing multiple choice of preferences.
 
 ## Next steps
 
@@ -152,7 +152,7 @@ We will continue testing service iterations throughout the remaining cohort peri
 
 Alongside this, we will:
 
-- explore opportunities where usrs can rejoin ABM after opting out, ensuring that decisions can be reversed later
+- explore opportunities where users can rejoin ABM after opting out, ensuring that decisions can be reversed later
 
 - validate whether message categorisation provides meaningful user value without adding complexity
 
