@@ -36,7 +36,7 @@ The requirements indicated we needed to implement a basic booking journey, witho
 
 We mapped out the basic NBS journey, and did a content review to help us understand where we needed to change the content to meet the requirements of the MenB vaccination service.
 
-![an image of the mapped out MenB journey for MenB release1](menb-journey.png)
+[![an image of the mapped out MenB journey for MenB release1](menb-journey.png 'Our MenB booking journey, mapped out for release1')](book-a-vaccination/2026/12/creating-the-menb-booking-service/menb-journey.png)
 
 The centrally configured NBS model meant our development team were able to create the MenB journey quickly, and that the journey for changing and cancelling appointments would be included by default. This allowed us to ensure the MenB service had all the most important functionality that our users need.
 
