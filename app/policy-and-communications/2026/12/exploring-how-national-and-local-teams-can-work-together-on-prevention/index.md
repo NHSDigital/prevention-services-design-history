@@ -17,15 +17,15 @@ The Digital Prevention Services Portfolio’s (DPSP) role is to meet the whole n
 The way prevention services are commissioned, designed and delivered is changing as health and prevention shift towards local-led delivery:
 
 - the [10 Year Health Plan](https://www.gov.uk/government/publications/10-year-health-plan-for-england-fit-for-the-future) set the intent to shift health closer to communities and for integrated care boards (ICBs) to become strategic commissioners for all but the most specialised services
-- The [Health Bill](https://bills.parliament.uk/bills/4124) (expected to pass in April 2027) abolishes NHS England and transfers most of NHS England’s direct commissioning to ICBs, including vaccinations and screening. The Health Bill also moves NHS England’s functions into the Department of Health and Social Care
-- ICBs have gone from 42 to 25, with further mergers planned for April 2027
-- the Health Bill abolishes integrated care partnerships and makes neighbourhood plans, led by local teams, statutory. This means they are set in law.
+- the [Health Bill](https://bills.parliament.uk/bills/4124) (expected to pass in April 2027) abolishes NHS England and transfers most of NHS England’s direct commissioning to ICBs, including vaccinations and screening. The Health Bill also moves NHS England’s functions into the Department of Health and Social Care
+- the number of ICBs has decreased from 42 to 25, with further mergers planned for April 2027
+- the Health Bill abolishes integrated care partnerships and makes neighbourhood plans, led by local teams, statutory. This means they are set in law
 - the [neighbourhood health framework](https://www.gov.uk/government/publications/neighbourhood-health-framework) sets out how local teams should start building neighbourhood health ahead of the statutory plans
 - the [English Devolution and Community Empowerment Act 2026](https://www.legislation.gov.uk/ukpga/2026/23/enacted) gives strategic authorities a new duty on health improvement and health inequalities
 
 To prepare for these changes, we are exploring what more national teams can do to support local prevention. As part of this, we kicked off a small discovery to explore how DPSP and local areas can work better together to reach more people earlier, particularly those who currently miss out.
 
-Our hypothesis is that, by working together, DPSP and local teams can reduce inequality in the uptake of prevention more effectively than either can by themselves.
+Our hypothesis is that, by working together, DPSP and local teams can reduce inequalities in the uptake of prevention more effectively than either can on its own.
 
 We know local collaboration will be different in different places. We will need to experiment with different ways of working with local teams, depending on local needs and configurations. We are drawing ideas to experiment with from James Plunkett and Richard Pope, and their work on [NHS operating patterns](https://operatingpatterns.org/paper/).
 
