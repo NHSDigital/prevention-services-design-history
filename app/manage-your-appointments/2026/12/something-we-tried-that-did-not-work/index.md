@@ -39,7 +39,7 @@ So, earlier in the Autumn we designed some new screens.
 ![Redesigned month view for January 2027, shown as a calendar grid. Each weekday with a clinic shows a small progress bar and how full it is, for example '39/90 booked · 43%'. Weekends have no clinics.](month-view-calendar.png)
 
 These screens were meant to help with the following user needs:
-* see how appointments are distributed throughout the day so I know when I take a break or catch up on something else
+* see how appointments are distributed throughout the day so I know when I can take a break or catch up on something else
 * check the pattern of clinics I've set up across the week so I get people coming in at the times that work for us
 * spot days that are going to be really busy so I can adjust my plans or arrange for extra staff to come and help
 * see how clinics are filling up so that I have a feel for how we're doing compared to the previous year
