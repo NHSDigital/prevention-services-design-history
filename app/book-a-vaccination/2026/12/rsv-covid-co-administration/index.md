@@ -1,25 +1,28 @@
 ---
 title: RSV and COVID-19 co-administration
-date: 2026-12-18 
+date: 2026-12-18
 tags:
-- appointments and booking
+- appointments
+- booking
 - co-administration
-- RSV
-- COVID-19
+- RSV vaccine
+- COVID-19 vaccine
 description: How we implemented booking RSV and COVID-19 vaccines in the same appointment
 author: Jo Lumley
 ---
 
-The RSV (Respiratory Syncytial Virus) vaccine has recently been approved to be given in the same appointment (co-administered) with the COVID-19 jab. During the spring 2026 season, RSV and COVID-19 vaccines were available to:
+The RSV (Respiratory Syncytial Virus) vaccine has recently been approved to be given in the same appointment (co-administered) with the COVID-19 jab.
+
+During the spring 2026 season, RSV and COVID-19 vaccines were available to:
 
 - over 75s
-- all residents in care homes for older adults 
+- all residents in care homes for older adults
 
 This overlap makes co-administration easier, and means that we can:
 
 - increase RSV awareness
 - improve our user experience by allowing them to book RSV and COVID-19 in one journey
-- help increase vaccine uptake, evidence shows convenience is important to our users 
+- help increase vaccine uptake, evidence shows convenience is important to our users
 
 ## The approach
 
@@ -39,6 +42,8 @@ We used our existing design pattern for offering vaccines in the same appointmen
 
 During user research to test the RSV and COVID-19 co-admin offering, we found that users clearly understood what the co-admin page was offering them.
 
-Users had different preferences around getting co-admin.  Some users prefer to have the vaccines at the same time, to save themselves and the NHS time.  Other users prefer to have the vaccines separately, due to them feeling unwell after being vaccinated.
+Users had different preferences around getting co-admin.  Some users prefer to have the vaccines at the same time, to save themselves and the NHS time. Others prefer to have the vaccines separately, due to them feeling unwell after being vaccinated.
 
-While user preferences regarding co-admin were mixed during research, we know that offering co-admin is a valuable way to save time and increase vaccine uptake.  Since co-admin went live on the RSV journey, 1,767 RSV and COVID-19 co-admin appointments have been booked. This demonstrates significant time saved for both citizens and the healthcare professionals who vaccinate them.
+While user preferences regarding co-admin were mixed during research, we know that offering co-admin is a valuable way to save time and increase vaccine uptake.
+
+Since co-admin went live on the RSV journey, 1,767 RSV and COVID-19 co-admin appointments have been booked. This demonstrates significant time saved for both citizens and the healthcare professionals who vaccinate them.
