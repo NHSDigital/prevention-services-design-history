@@ -4,7 +4,7 @@ description: "Presented with useful and relevant options, do people feel encoura
 date: 2025-10-01
 author: Mat Johnson and Roz Strachan
 tags:
-- prototyping
+- prototype
 ---
 
 Hello! We’ve undergone a mild rebrand. We’re now known as the Weight Management team, still under Personalised Prevention Services.

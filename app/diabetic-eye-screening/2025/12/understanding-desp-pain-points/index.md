@@ -6,6 +6,7 @@ author: Harleen Kaur Dhillon
 tags:
   - discovery
   - cohort manager diabetic eye screening
+  - workshops
 ---
 
 To ensure our evolving ideas were grounded in operational reality and reflected the needs of those delivering diabetic eye screening on the ground, we worked with cohorting as a service (CaaS) to host two focused workshops with diabetic eye screening providers (DESPs). These conversations helped validate current assumptions, illuminate the challenges providers face day-to-day, and highlight opportunities for more sustainable and scalable improvements.

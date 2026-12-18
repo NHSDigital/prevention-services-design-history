@@ -5,6 +5,9 @@ related:
   items:
     - text: Prototype pull request
       href: https://github.com/nhsuk-archive/manage-childrens-vaccinations-prototype/pull/35
+tags:
+  - MenACWY vaccine
+  - Td/IPV vaccine
 screenshots:
   items:
     - Which vaccines given?

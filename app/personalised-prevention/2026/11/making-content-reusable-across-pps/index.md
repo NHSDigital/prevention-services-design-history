@@ -21,7 +21,7 @@ We reviewed existing service journeys and research, spoke to delivery teams and 
 
 We needed to work through a real journey to understand what could be reused, what needed to vary and how teams could apply the learning in practice.
 
-![Process-flow diagram mapping a blood pressure monitoring journey from invitation and access through login, onboarding, measurement and return to the service. Colour-coded notes show clinical and non-clinical routes, measurement options and follow-up content.](image1.png "Figure 1: Mapping the journey for reporting a blood pressure reading")
+![Process-flow diagram mapping a blood pressure monitoring journey from invitation and access through login, onboarding, measurement and return to the service. Colour-coded notes show clinical and non-clinical routes, measurement options and follow-up content.](image1.png 'Figure 1: Mapping the journey for reporting a blood pressure reading')
 
 ## Using blood pressure as a test case
 

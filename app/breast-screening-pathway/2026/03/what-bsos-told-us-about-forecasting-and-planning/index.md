@@ -10,6 +10,7 @@ tags:
   - breast screening
   - NBSS
   - forecasting
+  - discovery
 ---
 
 At the end of November 2025 our team was asked to understand why breast screening offices (BSOs) were increasingly struggling to screen all of their population within a 3-year period.

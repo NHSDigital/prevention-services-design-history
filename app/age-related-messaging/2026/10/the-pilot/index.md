@@ -92,7 +92,6 @@ Our current happy path assumes:
 
 ![Overview and service blueprint for ABM.](service-blueprint.jpg)
 
-
 ### Behaviour states
 
 Within this, the research has suggested that users may respond in one or more of the followings ways:
@@ -123,4 +122,3 @@ The relationship between age-based messaging and [Best Start in Life](https://be
 Research has also shown that the term "age-based messaging" is not always intuitive or user-friendly. As the service develops, we will explore alternative naming options and clearer ways of describing the service, helping users understand what it is, why they are receiving messages and what value it provides.
 
 The content strategy is currently under review as part of the scaling and discovery work.
-

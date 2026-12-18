@@ -5,7 +5,8 @@ date: 2025-08-04
 author: Sakshi Lamba Jhanji
 tags:
   - discovery
-  - cohort manager diabetic eye screening
+  - cohort manager
+  - diabetic eye screening
 ---
 
 The next challenge for us was to zoom into the cohorting phase of the Diabetic Eye Screening (DES) journey so we could make a start on our remit for Cohort Manager.

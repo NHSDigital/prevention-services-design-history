@@ -21,7 +21,7 @@ We had already learned a lot by testing our questions with people who smoke shis
 
 In this post, we explain why we chose co-design, how we ran the workshops, and what we learned about using co-design as a research and design method.
 
-![Seven people working in small groups around tables. Two research team members, one community leader and four participants are taking part. Some participants are drawing or writing while others discuss the activities together. Paper, pens and other workshop materials are spread across the tables.](co-design-workshop.png "Members of the research team working with participants around the tables in Croydon")
+![Seven people working in small groups around tables. Two research team members, one community leader and four participants are taking part. Some participants are drawing or writing while others discuss the activities together. Paper, pens and other workshop materials are spread across the tables.](co-design-workshop.png 'Members of the research team working with participants around the tables in Croydon')
 
 ## Why we chose co-design
 
@@ -51,7 +51,7 @@ They could include:
 - social occasions
 - important life events
 
-![Hand-drawn timeline stretching from age 0 to the present. The participant started because they liked the smell of shisha, then began smoking with their father at age 18. They stopped because of coughing, started smoking a lot again while living in Iran, then stopped again after being diagnosed with asthma at around 28. After moving to the UK and their asthma improving, they started again at around 33. Since then, they have smoked shisha monthly or weekly with their partner.](timeline-task-hammersmith.png "An example from our Hammersmith workshop of one participant’s shisha history timeline")
+![Hand-drawn timeline stretching from age 0 to the present. The participant started because they liked the smell of shisha, then began smoking with their father at age 18. They stopped because of coughing, started smoking a lot again while living in Iran, then stopped again after being diagnosed with asthma at around 28. After moving to the UK and their asthma improving, they started again at around 33. Since then, they have smoked shisha monthly or weekly with their partner.](timeline-task-hammersmith.png 'An example from our Hammersmith workshop of one participant’s shisha history timeline')
 
 The aim was to see how people naturally remembered and described their smoking history, so we told participants not to worry about being accurate.
 
@@ -63,9 +63,9 @@ We gave them blank NHS-style pages and asked:
 
 > What would you ask someone so they could tell their shisha story accurately?
 
-![A handwritten set of questions on a piece of A4 paper with an NHS England header and footer. The first question asks 'have you ever smoked shisha?' with yes and no as possible answers. The second asks 'why did you start smoking?' with the answers 'friends', 'see how it feels', 'don't want people to look down on me' and 'sign of intelligence'. The third asks 'how long did you smoke for (roughly)?' with options of 3 years, 5 years, 10 years, 6 months and 20 years. The final question asks 'how much did you smoke?' with 'too difficult to answer' written in brackets.](question-task-croydon.png "An example of some question designs that were created during the Croydon workshop")
+![A handwritten set of questions on a piece of A4 paper with an NHS England header and footer. The first question asks 'have you ever smoked shisha?' with yes and no as possible answers. The second asks 'why did you start smoking?' with the answers 'friends', 'see how it feels', 'don't want people to look down on me' and 'sign of intelligence'. The third asks 'how long did you smoke for (roughly)?' with options of 3 years, 5 years, 10 years, 6 months and 20 years. The final question asks 'how much did you smoke?' with 'too difficult to answer' written in brackets.](question-task-croydon.png 'An example of some question designs that were created during the Croydon workshop')
 
-This gave participants something practical to create, rather than asking them what they thought of our ideas. Sometimes, if participants were not confident in drawing or writing questions themselves, members of the research team helped. 
+This gave participants something practical to create, rather than asking them what they thought of our ideas. Sometimes, if participants were not confident in drawing or writing questions themselves, members of the research team helped.
 
 The conversations that happened while people completed the activities were just as useful as what they put on paper. We took notes to record the important things people told us during these conversations.
 

@@ -15,7 +15,7 @@ Making sure no one is missed is a key goal for every breast screening office (BS
 
 BSOs [adjust and refine their plans](/breast-screening-pathway/2026/03/what-bsos-told-us-about-forecasting-and-planning/), going from approximate to specific:
 
-- a round plan typically looks 3 years ahead 
+- a round plan typically looks 3 years ahead
 - estimates look 1 year ahead and are based on annual population figures
 - batches look about 6 weeks ahead and set out who will be invited
 
@@ -25,7 +25,7 @@ The round plan is adjusted based on estimates and round length. Estimates are do
 
 If the number of participants in the estimate matches the number in the batch to within tens of people, BSOs know they are on track.
 
-For smaller BSOs if the numbers are out by 100 or more, they know something is off. Staff interrogate the figures and check for errors or GP practice mergers. For larger BSOs, 100 could be an acceptable difference. 
+For smaller BSOs if the numbers are out by 100 or more, they know something is off. Staff interrogate the figures and check for errors or GP practice mergers. For larger BSOs, 100 could be an acceptable difference.
 
 Over time, experienced staff develop a sense of what a safe difference is, but this knowledge can be hard to pass on.
 
@@ -34,9 +34,9 @@ Over time, experienced staff develop a sense of what a safe difference is, but t
 
 ## Working in pairs
 
-One staff member prepares the yearly estimate once the annual population figures come through. These estimates are often done in spreadsheets. 
+One staff member prepares the yearly estimate once the annual population figures come through. These estimates are often done in spreadsheets.
 
-Another staff member takes those estimates to specify then create batches in NBSS and BS Select, the two pieces of software currently in use. 
+Another staff member takes those estimates to specify then create batches in NBSS and BS Select, the two pieces of software currently in use.
 
 The people working together are often a manager and their deputy: for example, a programme manager and deputy, an admin lead and deputy or an office manager and deputy.
 
@@ -47,9 +47,9 @@ Their goal is to check each other's work, refine estimates, move towards more pr
 
 ## BSOs do it differently
 
-Each BSO has its own process and way of doing things. In London, each of the 6 BSOs sends its requirements to the central admin hub, which specifies the batches on their behalf. 
+Each BSO has its own process and way of doing things. In London, each of the 6 BSOs sends its requirements to the central admin hub, which specifies the batches on their behalf.
 
-Some BSOs use ages to set who is invited, while others use dates of birth. Some split their population by month of birth and screen a third of their cohort once a year. 
+Some BSOs use ages to set who is invited, while others use dates of birth. Some split their population by month of birth and screen a third of their cohort once a year.
 
 > [!NOTE]
 > "It's a 3-year screening round and we split it into 3 one-year batches by month of birth: those born from January to April, May to August and September to December"
@@ -60,7 +60,7 @@ The interviews showed that even small changes to batching screens on BS Select c
 
 Rubie (Run breast screening in England) will need to support BSOs in going from population estimates to batches, helping staff gain certainty or detect where numbers are out and, ideally, why.
 
-Batching is currently shared between people and across systems, including spreadsheets, NBSS and BS Select. Rubie will make the experience more coherent by putting alternatives in front of BSOs and getting their feedback. 
+Batching is currently shared between people and across systems, including spreadsheets, NBSS and BS Select. Rubie will make the experience more coherent by putting alternatives in front of BSOs and getting their feedback.
 
 > [!NOTE]
 > "We've seen a lot of changes over the years. When we first got NBSS there was a whole department that did batching for us. They [batches] were always sent to us. We then had to learn batching. Change is scary at first but then you get used to it."

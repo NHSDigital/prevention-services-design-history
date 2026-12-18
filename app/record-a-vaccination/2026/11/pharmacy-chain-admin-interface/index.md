@@ -7,6 +7,7 @@ tags:
   - permissions
   - reporting
   - user management
+  - dashboards
 ---
 
 How we created a new interface and a new permission level in RAVS for teams who work in the head office of a pharmacy chain.
@@ -25,7 +26,7 @@ But we then decided to rethink our approach as it became increasingly clear that
 
 We explored creating an interface specifically for users who have company-wide responsibilities where they could not only onboard their pharmacies but also manage users and create reports.
 
-This involved creating a different view of RAVS which we've been calling the "admin interface", and a new user type or permission level of "group administrator".  
+This involved creating a different view of RAVS which we've been calling the "admin interface", and a new user type or permission level of "group administrator".
 
 In our new designs, a group administrator logging into RAVS for their pharmacy chain can access 4 sections.
 
@@ -111,7 +112,7 @@ On the other hand, now that the chains had started recording MenB vaccinations, 
 
 In August 2026, we went live with a simplified version of the interface that included the Reports and the Pharmacies sections, but not the Dashboard or Users sections.
 
-The initial version of the Pharmacies section showed all the pharmacy branches that were signed up to RAVS, and all users at these branches including their permissions. But it did not include the functionality to add users or change a user's status or permissions.  
+The initial version of the Pharmacies section showed all the pharmacy branches that were signed up to RAVS, and all users at these branches including their permissions. But it did not include the functionality to add users or change a user's status or permissions.
 
 But critically in the Reports section, a group admin could run a report that includes vaccination data across all their branches.
 

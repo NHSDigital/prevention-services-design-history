@@ -5,6 +5,7 @@ date: 2025-09-30
 tags:
   - breast screening
   - NBSS
+  - discovery
 ---
 
 In the summer of 2025 we set up the breast screening pathway team. Our mission is to enable the creation of a modern, clinically safe and integrated breast screening service.

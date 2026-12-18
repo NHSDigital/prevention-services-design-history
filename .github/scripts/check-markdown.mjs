@@ -2,7 +2,7 @@
  * Checks markdown files for common mistakes.
  *
  * Current checks:
- * - H1 headings (# ...): the H1 is already generated from the `title` field
+ * - H1 headings: the H1 is already generated from the `title` field
  *   in the frontmatter, so adding a `#` heading manually creates a duplicate.
  * - Absolute URLs to the published site: links beginning with
  *   https://design-history.prevention-services.nhs.uk/ should use
@@ -29,23 +29,10 @@ import { fileURLToPath } from 'url'
 import MarkdownIt from 'markdown-it'
 import markdownItFootnote from 'markdown-it-footnote'
 
-/**
- * Checks if a line contains an H1 heading.
- *
- * @param {string} line
- * @returns {{ message: string } | null}
- */
-function checkH1Heading(line) {
-  const message =
-    'The page title H1 is already generated from the `title` field in the frontmatter. ' +
-    'If this heading duplicates the title, remove it. ' +
-    'If it is a different heading, change it to an H2 using `##`.'
-
-  if (/^# /.test(line)) {
-    return { message }
-  }
-  return null
-}
+const h1Message =
+  'The page title H1 is already generated from the `title` field in the frontmatter. ' +
+  'If this heading duplicates the title, remove it. ' +
+  'If it is a different heading, change it to an H2 using `##`.'
 
 /**
  * Checks if a line contains an absolute URL to the published site.
@@ -79,6 +66,25 @@ const italicsMessage =
   'You can also use bold (`**text**`), but sparingly.'
 
 const markdown = new MarkdownIt().use(markdownItFootnote)
+
+/**
+ * Blanks code blocks while preserving line numbers for all checks.
+ *
+ * @param {string} text
+ * @returns {string}
+ */
+function excludeCodeBlocks(text) {
+  const source = text.replace(
+    /^---\r?\n[\s\S]*?\r?\n---[ \t]*(?=\r?\n|$)/,
+    (m) => m.replace(/[^\n]/g, '')
+  )
+  const lines = text.split('\n')
+  for (const token of markdown.parse(source, {})) {
+    if (!['fence', 'code_block'].includes(token.type) || !token.map) continue
+    for (let i = token.map[0]; i < token.map[1]; i++) lines[i] = ''
+  }
+  return lines.join('\n')
+}
 
 /**
  * Finds italic (emphasis) text by parsing the whole document, so that code
@@ -308,21 +314,6 @@ function checkBlockquoteQuotes(text) {
   return mistakes
 }
 
-const checks = [checkH1Heading, checkAbsoluteUrl]
-
-/**
- * Runs all checks against a single line and returns any mistakes found.
- *
- * @param {string} line
- * @returns {{ message: string, suggestion?: string }[]}
- */
-function checkLine(line) {
-  return checks.flatMap((check) => {
-    const result = check(line)
-    return result ? [result] : []
-  })
-}
-
 /**
  * Recursively finds all .md files under the given directory.
  *
@@ -340,6 +331,40 @@ function findMarkdownFiles(dir) {
 }
 
 /**
+ * Runs all checks on a document, excluding code blocks.
+ *
+ * @param {string} text
+ * @returns {{ line: number, endLine?: number, message: string, suggestion?: string }[]}
+ */
+export function checkDocument(text) {
+  const source = excludeCodeBlocks(text)
+  const mistakes = []
+  const parsedSource = source.replace(
+    /^---\r?\n[\s\S]*?\r?\n---[ \t]*(?=\r?\n|$)/,
+    (m) => m.replace(/[^\n]/g, '')
+  )
+  for (const token of markdown.parse(parsedSource, {})) {
+    if (token.type === 'heading_open' && token.tag === 'h1' && token.map) {
+      const [start, end] = token.map
+      mistakes.push({
+        line: start + 1,
+        ...(end > start + 1 ? { endLine: end } : {}),
+        message: h1Message
+      })
+    }
+  }
+  for (const [index, line] of source.split('\n').entries()) {
+    const result = checkAbsoluteUrl(line)
+    if (result) mistakes.push({ line: index + 1, ...result })
+  }
+  return [
+    ...mistakes,
+    ...checkItalics(source),
+    ...checkBlockquoteQuotes(source)
+  ]
+}
+
+/**
  * Scans all markdown files under app/ and returns mistakes.
  *
  * @returns {{ path: string, line: number, endLine?: number, message: string, suggestion?: string }[]}
@@ -350,24 +375,8 @@ export function scanAllFiles() {
   const mistakes = []
 
   for (const filePath of files) {
-    const text = readFileSync(filePath, 'utf8')
-    const lines = text.split('\n')
-    for (let i = 0; i < lines.length; i++) {
-      for (const result of checkLine(lines[i])) {
-        mistakes.push({ path: filePath, line: i + 1, ...result })
-      }
-    }
-    for (const result of checkItalics(text)) {
+    for (const result of checkDocument(readFileSync(filePath, 'utf8'))) {
       mistakes.push({ path: filePath, ...result })
-    }
-    for (const result of checkBlockquoteQuotes(text)) {
-      mistakes.push({
-        path: filePath,
-        line: result.line,
-        endLine: result.endLine,
-        message: result.message,
-        suggestion: result.suggestion
-      })
     }
   }
 
@@ -396,7 +405,10 @@ export function getMistakes(baseRef) {
     // e.g. "diff --git a/app/test.md b/app/test.md"
     const diffFileMatch = rawLine.match(/^diff --git a\/.+ b\/(.+)$/)
     if (diffFileMatch) {
-      currentFile = diffFileMatch[1].endsWith('.md') ? diffFileMatch[1] : null
+      currentFile =
+        diffFileMatch[1].startsWith('app/') && diffFileMatch[1].endsWith('.md')
+          ? diffFileMatch[1]
+          : null
       lineNumber = 0
       continue
     }
@@ -417,10 +429,6 @@ export function getMistakes(baseRef) {
       lineNumber++
       if (!addedLines.has(currentFile)) addedLines.set(currentFile, new Set())
       addedLines.get(currentFile).add(lineNumber)
-      const lineContent = rawLine.slice(1)
-      for (const result of checkLine(lineContent)) {
-        mistakes.push({ path: currentFile, line: lineNumber, ...result })
-      }
     } else if (!rawLine.startsWith('-')) {
       // Context line -- still advances the new-file line number
       lineNumber++
@@ -428,25 +436,16 @@ export function getMistakes(baseRef) {
     // Deleted lines ('-') do not advance the new-file line number
   }
 
-  // Italics need the whole document to be parsed, so check each changed file
-  // and keep only results on lines added in the diff
+  // Parse each whole document to identify code blocks and multi-line mistakes, then
+  // keep only results that intersect lines added in the diff.
   for (const [path, added] of addedLines) {
     if (!path.startsWith('app/') || !existsSync(path)) continue
-    for (const result of checkItalics(readFileSync(path, 'utf8'))) {
-      if (added.has(result.line)) mistakes.push({ path, ...result })
-    }
-    for (const result of checkBlockquoteQuotes(readFileSync(path, 'utf8'))) {
+    for (const result of checkDocument(readFileSync(path, 'utf8'))) {
       const addedLine = [...added].find(
-        (line) => line >= result.line && line <= result.endLine
+        (line) => line >= result.line && line <= (result.endLine ?? result.line)
       )
       if (addedLine) {
-        mistakes.push({
-          path,
-          line: result.line,
-          endLine: result.endLine,
-          message: result.message,
-          suggestion: result.suggestion
-        })
+        mistakes.push({ path, ...result })
       }
     }
   }

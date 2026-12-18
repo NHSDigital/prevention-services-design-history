@@ -8,7 +8,7 @@ tags:
   - content
   - user research
   - rules
-  - iteration
+  - iterations
   - copy
 ---
 
