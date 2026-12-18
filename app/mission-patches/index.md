@@ -2,6 +2,9 @@
 layout: hub
 title: Mission patches and other stickers
 description: Archive of mission patches and other stickers created to celebrate the milestones and support our culture
+opengraphImage:
+  src: /mission-patches/mission-patches-opengraph.png
+  alt: A collection of mission patches from digital prevention services
 tags:
   - reference
 eleventyComputed:
@@ -117,6 +120,16 @@ groups:
         image:
           alt: Managing my health mission patch showing an orca leaping through a yellow ring reading DPSP and Managing my health
           src: managing-my-health-whale.png
+  - title: Personalised prevention services
+    description: The team chose a burrowing owl as their mascot. Burrowing owls nest in networks of tunnels underground. In the same way, the team works to understand how complex local health systems are, so that what they build fits within them. Owls are also clever and can turn their heads to look in almost any direction, which reflects the team’s long-term aim to build things that can scale and be reused across the health system.
+    columns: 3
+    type: "secondary"
+    items:
+      - description: The mission patch for the Personalised prevention services.
+        date: 2026-07-01
+        image:
+          alt: Personalised Prevention Services mission patch showing a burrowing owl tilting its head in front of a burrow, inside a blue ring
+          src: pps-owl-mission-patch.png
   - title: Mission patch print specifications
     description: >
       We use [Diginate](http://diginate.com) to print our stickers. Recommended specifications:
@@ -160,5 +173,9 @@ groups:
         image:
           alt: VDS Ideas Summit 2025
           src: vds-ideas-summit-2025.png
+      - description: This sticker celebrated the Vaccination Digital Services (VDS) Away Day in November 2026, exploring the future of vaccinations.
+        image:
+          alt: Vaccination Digital Services 2026 Away Day sticker showing a syringe-shaped rocket launching from Earth into a starry sky, with the words 'Exploring the future of vaccinations'
+          src: vds-away-day-2026-sticker.png
 
 ---

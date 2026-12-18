@@ -5,7 +5,7 @@ date: 2025-08-10
 tags:
   - cervical screening
   - hpv self testing
-  - workshop
+  - workshops
   - content
 ---
 

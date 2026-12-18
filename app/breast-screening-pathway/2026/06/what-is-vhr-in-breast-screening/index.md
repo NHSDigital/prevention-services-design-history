@@ -10,6 +10,7 @@ tags:
   - Very high risk screening
   - BSO process
   - Genetic referrals
+  - breast screening
 ---
 
 Very high risk (VHR) breast screening is a service provided to people who are at exceptionally high risk of breast cancer. The cohort of eligible participants may be identified through:
