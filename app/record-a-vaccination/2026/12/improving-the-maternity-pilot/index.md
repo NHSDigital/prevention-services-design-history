@@ -14,7 +14,7 @@ We recently [launched a new area of RAVS](/record-a-vaccination/2026/10/a-pilot-
 
 ## What we've achieved so far 
 
-In November 2026, our first pilot Trust used RAVS to run targeted vaccination campaigns it could not run before. 
+In November 2026, our first pilot Trust used RAVS to run targeted vaccination campaigns that it could not run before. 
 
 For example, it invited patients who had not had their pertussis vaccination to get one when they were due their RSV vaccination. Before the pilot, the Trust could not see which patients had missed their pertussis vaccination. 
 
