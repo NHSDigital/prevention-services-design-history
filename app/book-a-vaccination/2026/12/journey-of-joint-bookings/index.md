@@ -30,7 +30,7 @@ Our first joint bookings release went live in December 2025, and it contained ba
 
 ### Multi-cohort joint bookings
 
-In order to extend joint bookings to our COVID-19 and flu journeys, we needed to implement multi-cohort joint bookings.  this would enable 2 people from different age or eligibility cohorts to book appointments together.  We released multi-cohort joint bookings in March 2026.
+In order to extend joint bookings to our COVID-19 and flu vaccine journeys, we needed to implement multi-cohort joint bookings.  this would enable 2 people from different age or eligibility cohorts to book appointments together.  We released multi-cohort joint bookings in March 2026.
 
 ### Joint bookings with co-admin
 
