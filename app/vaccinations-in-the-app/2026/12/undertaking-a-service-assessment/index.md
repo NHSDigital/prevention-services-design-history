@@ -105,6 +105,6 @@ We passed our assessment with 5 ambers. We're in the process of addressing those
 ## Top tips
 
 1. Meet regularly as a team - frequent alignment maintains progress
-2. Speak to other teams - learning from other teams experience is invaluable
+2. Speak to other teams - learning from other teams' experience is invaluable
 3. Do as many dry runs as possible - practice makes perfect
 
