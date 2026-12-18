@@ -38,8 +38,6 @@ Each of these different messages might have more than one variation. For example
 
 So, the why is simply 100s of letters. All very similar. But not identical. If anything changes, say for example the eligibility age, then someone needs to make that change in every letter that includes it. A content designer’s idea of hell.
 
-![person raises hand through pile of paperwork](hand-paperwork.png)
-
 ## What we did and how we did it
 
 I started to explore different ideas for writing and storing content components centrally.
