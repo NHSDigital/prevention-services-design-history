@@ -16,7 +16,7 @@ We’ve been working with the NHS style guide team to decide how names should be
 
 People play a significant part in our product. There are the participants who have been invited to screening, and the staff handling them (loosely grouped into admins, mammographers and image readers).
 
-We need to make these names clear at every stage, for efficiency and clinical safety reasons.
+We need to make their names clear at every stage, for efficiency and clinical safety reasons.
 
 ## Participant names
 
