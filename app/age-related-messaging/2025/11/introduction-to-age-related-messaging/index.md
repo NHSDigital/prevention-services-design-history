@@ -1,15 +1,15 @@
 ---
-title: Introduction to age‑related messaging
+title: Introduction to age‑based messaging
 description: A new way of providing timely advice and guidance to parents and carers of infants
 date: 2025-11-17
 tags:
-  - age‑related messaging
+  - age‑based messaging
   - Digital Child Health
   - Digital Best Start
   - infants
 ---
 
-Age‑related messaging is a project to send messages via the NHS App (and SMS) to parents of newborns.
+Age‑based messaging is a project to send messages via the NHS App (and SMS) to parents of newborns.
 
 ## Background
 
@@ -43,4 +43,4 @@ To tackle this, a series of universal prompts will be sent to parents and carers
 
 These notifications would be delivered at specific intervals in the neonatal and infancy stages of a child’s life, with the intention being to provide reminders to parents and carers at key stages, and signpost them to NHS services.
 
-The team is currently preparing a pilot of age‑related messaging.
+The team is currently preparing a pilot of age‑based messaging.
