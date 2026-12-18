@@ -1,11 +1,13 @@
 ---
 name: new-post
-description: Scaffold or draft a new design history post in this repository. Creates a git branch, post folder, and index.md from a title or pasted draft (including Slack canvas pastes), checks image references, and validates markdown and the Eleventy build.
+description: Scaffold, draft, or update a design history post in this repository. Creates a git branch, post folder, and index.md from a title or pasted draft (including Slack canvas pastes), or replaces/reviews the content of an existing draft, checks the post date, checks image references, and validates markdown and the Eleventy build.
 ---
 
-# Scaffold a new design history post
+# Scaffold or update a design history post
 
-Use this skill when a user asks to create, scaffold, or draft a new design history post in this repository.
+Use this skill when a user asks to create, scaffold, or draft a new design history post in this repository, or to update, replace the content of, or review an existing post (for example ahead of or during a PR).
+
+If the post already exists, follow [Updating an existing post](#updating-an-existing-post) instead of steps 1–3, then continue from step 4.
 
 ## 1. Gather inputs and infer defaults
 
@@ -79,6 +81,20 @@ Preserve the author’s voice and wording. Fix copy-paste artefacts and repo mar
 - **Formatting**: use UK English spelling, sentence case for headings, and no hard line wraps in prose (one line per paragraph or bullet).
 - If you spot minor typos or rough phrasing in a pasted draft, leave the author’s wording intact and list suggested fixes in your recap rather than rewriting silently.
 
+## Updating an existing post
+
+Work out whether the post is already published by checking whether its `index.md` exists on `origin/main` (`git fetch` first, then `git cat-file -e origin/main:<path>`).
+
+- **Already on `main`**: treat changes as updates to a published post. Leave the date, slug, folder, and other frontmatter alone unless the user asks otherwise. Still create or use a feature branch (see step 2).
+- **Not yet merged** (a draft on a branch or in an open PR): check the frontmatter `date`.
+  - If it is in the past, it is very unlikely to be wanted — the post would appear backdated when merged. Offer to update it to today’s date (or a date the user gives).
+  - A future date is fine (for example when the author plans to publish after approvals) — leave it.
+  - Do this whenever you replace a draft’s content, and whenever you review a draft ahead of or during a PR.
+
+When applying a pasted replacement draft, follow the pasted draft guidance in step 3 for the body, and keep the existing frontmatter except where the new draft or the user changes it.
+
+If a date change moves the post into a different month or year, move the folder to the matching `app/<service>/<YYYY>/<MM>/<slug>/` path with `git mv` (images included), and update `opengraphImage.src` and any internal links that point at the old path. Mention the move in your recap.
+
 ## 4. Check referenced images
 
 Extract all local image filenames referenced in `index.md` (both markdown images and `opengraphImage.src`).
@@ -98,7 +114,8 @@ Run these checks before finishing:
 
 Finish with a brief bulleted recap covering:
 
-- Branch name and created file path
+- Branch name and created or updated file path
+- For existing posts: whether it was already on `main`, and any date change offered or made (and folder moves)
 - Local preview URL as a clickable Markdown link (for example, [http://localhost:8080/service/YYYY/MM/slug/](http://localhost:8080/service/YYYY/MM/slug/), not wrapped in backticks), noting `npm start` if the dev server is not already running
 - Inferred defaults and assumptions (service, author, tags, `opengraphImage`, reconstructed headings)
 - Missing image filenames to copy into the post folder, plus any warnings about existing image size, resolution, or format
