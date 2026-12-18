@@ -62,7 +62,7 @@ Our new design for a vaccine product page has 2 tabs. The default view shows the
 
 ![Abrysvo vaccine product screen showing active batches with a link to deactivate each batch.](abrysvo-with-deactivate.png)
 
-If you select **Deactivate** next to a batch, the next screen informs you that you will not be able to select the deactivated when you record or edit a vaccination, but you can reactivate it anytime. There is a **Deactivate** button to confirm you want to go ahead.
+If you select **Deactivate** next to a batch, the next screen informs you that you will not be able to select the deactivated batch when you record or edit a vaccination, but you can reactivate it anytime. There is a **Deactivate** button to confirm you want to go ahead.
 
 ![Screen shown when a user selects to deactivate a batch.](deactivate-batch.png)
 
