@@ -3,7 +3,7 @@ title: Creating the MenB vaccine booking service
 date: 2026-12-18
 tags:
 - appointments and booking
-- MenB
+- MenB vaccine
 description: How we stood up a new NBS journey to support the vaccination of young people against MenB
 author: Jo Lumley
 ---
