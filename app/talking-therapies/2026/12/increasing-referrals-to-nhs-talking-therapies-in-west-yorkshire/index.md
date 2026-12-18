@@ -2,33 +2,33 @@
 title: Increasing referrals to NHS Talking Therapies in West Yorkshire
 author: Emma Parnell
 description: What we learned from messaging people in West Yorkshire about referring themselves to NHS Talking Therapies.
-date: 2026-12-17
+date: 2026-12-18
 ---
 
 Since mid-2025 the Talking Therapies team in Personalised Prevention Services has been working with the NHS Mental Health Policy and Behavioural Science teams to help more people in underserved groups self‑refer to NHS Talking Therapies. Underserved groups are people who are less likely to access services than we would expect, based on their representation in the wider population and the prevalence of common mental health conditions in their demographic. 
 
-A discovery found some of the barriers faced by people in underserved groups. During alpha, we ran a local pilot with one GP surgery to test some of our assumptions. We wrote about what we learned from this experiment. We have now run and evaluated a private beta with West Yorkshire ICB using national products and platforms. 
+A discovery found some of the barriers faced by people in underserved groups. During alpha, we ran a local pilot with one GP surgery to test some of our assumptions. We wrote about what we learned from this experiment. We have now run and evaluated a private beta with West Yorkshire ICB using national products and platforms.
 
 ## The problem and opportunity
 
-Some people who experience common mental health problems are not accessing the NHS treatments which could help them to get better. This affects their well‑being and, sometimes, their ability to work. 
+Some people who experience common mental health problems are not accessing the NHS treatments which could help them to get better. This affects their wellbeing and, sometimes, their ability to work.
 
-People aged 45 to 70 are under-represented in services despite having good outcomes. We chose to contact people who also have a long‑term health condition. This let us test how we can use both health and demographic data to target people. Hypertension, osteoarthritis, diabetes, asthma and coronary heart disease were indicated in the Population and Person Insight (PAPI) dashboard as the five conditions for which older working age people also have the highest prevalence of depression. 
+People aged 45 to 70 are under-represented in services despite having good outcomes. We chose to contact people who also have a long‑term health condition. This let us test how we can use both health and demographic data to target people. Hypertension, osteoarthritis, diabetes, asthma and coronary heart disease were indicated in the Population and Person Insight (PAPI) dashboard as the five conditions for which older working-age people also have the highest prevalence of depression.
 
 Proactively contacting people about NHS Talking Therapies has a few potential benefits. It could help people to: 
 - find out about NHS Talking Therapies
 - recognise that it could help them
 - understand that they can refer themselves
 
-Essentially taking a preventative approach, not waiting for people’s needs to escalate.  
+This is a preventative approach, supporting people when their needs are easier to address.
 
-While local providers have run targeted messaging campaigns using local insight and technology, it can be time intensive to establish the partnerships required to access the data (via GPs). The technology doesn’t always have the functionality needed and campaigns come at a cost. 
+While local providers have run targeted messaging campaigns using local insight and technology, it can be time-intensive to establish the partnerships required to access the data (via GPs). The technology doesn’t always have the functionality needed and campaigns come at a cost.
 
 ## Building on what we learned in alpha
 
 We ran a local pilot in October 2025 to test one of our riskiest assumptions: that people would act on a message prompting them to get help with their mental health.  
 
-We also wanted to understand where the value for this approach was for local service teams. What could we offer nationally that they couldn’t do locally themselves? 
+We also wanted to understand what this approach was worth to local service teams. What could we offer nationally that they couldn’t do locally themselves?
 
 What we learned from our local pilot was that: 
 
@@ -53,7 +53,7 @@ The user journey was similar to the local pilot. Users received a text message (
 
 ## Measuring the approach
 
-Reach was measured with dashboards provided by NHS Notify. We could see how many messages were sent and how many failed. NHS.UK analytics gave us awareness metrics with click throughs to NHS.UK, clicks out to the service provider’s website and the journey in between.
+Reach was measured with dashboards provided by NHS Notify. We could see how many messages were sent and how many failed. NHS.UK analytics gave us awareness metrics with click-throughs to NHS.UK, clicks out to the service provider’s website and the journey in between.
 
 Conversion was measured by comparing the NHS numbers of the people in the cohort to the NHS numbers of the people receiving treatment – as shown in the monthly data reporting to NHS England. 
 
@@ -72,12 +72,12 @@ Alongside the quantitative measurement we also sent a survey to people who went 
 - 16 out of 25 people didn’t know they could self‑refer to NHS Talking Therapies without seeing a GP first
 - 13 out of 25 people told someone else about the message
 
-People also shared their thoughts on the message content and receiving the message. Most were positive, citing the timings being right and not knowing about self‑referral. A few mentioned concerns over the message being a scam and confusion over why they received it.
+People also shared their thoughts on the message content and receiving the message. Most were positive, saying the timing was right and that they hadn’t known they could refer themselves. A few mentioned concerns over the message being a scam and confusion over why they received it.
 
-During the private beta we were unable to gather significant learning on how to design a scalable operating model to give direct access to national products for local teams. This is partly because the work is highly dependent on the roadmaps and strategies of other product teams but also because of the ICB changes happening. It appeared, at the time, that the roles for people who would use a service like this at ICB level did not exist and it would be more likely used by people working in Talking Therapies services. 
+During the private beta we were unable to gather significant learning on how to design a scalable operating model to give direct access to national products for local teams. This is partly because the work is highly dependent on the roadmaps and strategies of other product teams but also because of the ICB changes happening. It appeared, at the time, that the roles for people who would use a service like this at ICB level did not exist and it would more likely be used by people working in Talking Therapies services.
 
-We also know the accuracy of targeting could be improved with access to GP data (something that NHSE do not currently have the legal basis for outside of vaccinations and screening, hence using HES). 
+We also know the accuracy of targeting could be improved with access to GP data (something that NHS England does not currently have the legal basis for outside of vaccinations and screening, hence using HES).
 
 ## What next?
 
-Personalised Prevention Services are exploring if and how to scale this work. This includes options to roll out geographically, change the cohort or further experiment with the wider applicability of the approach outside of mental health.
+Personalised Prevention Services is exploring if and how to scale this work. This includes options to roll out geographically, change the cohort or further experiment with the wider applicability of the approach outside of mental health.
