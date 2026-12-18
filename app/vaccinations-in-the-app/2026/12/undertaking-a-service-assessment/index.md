@@ -26,7 +26,7 @@ It's worth starting discussions as early as possible, even if you feel you're no
 
 Transparency is really important. Make sure everyone understands the value of service assessments and why we do them. We ran a few intro sessions for this as we had some new team members who had never done any type of GDS assessment before.
 
-Ensure that you have representatives from each discipline area who will be responsible for pulling together the content you'll need for slides/presentations etc. Also, make sure you have a single coordinator in place to pull everyone in the right direction.
+Ensure that you have representatives from each discipline area who will be responsible for pulling together the content you'll need for slides, presentations etc. Also, make sure you have a single coordinator in place to pull everyone in the right direction.
 
 We covered:
 1. What service assessments are
