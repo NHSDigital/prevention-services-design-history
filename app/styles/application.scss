@@ -1,6 +1,6 @@
 @use "pkg:nhsuk-frontend/dist/nhsuk" as *;
 
-@forward "pkg:@x-govuk/nhsuk-eleventy-plugin";
+// @forward "pkg:@x-govuk/nhsuk-eleventy-plugin";
 
 // Add the highlighter styles
 @forward "pkg:nhsuk-frontend/lib/highlighter/styles";
