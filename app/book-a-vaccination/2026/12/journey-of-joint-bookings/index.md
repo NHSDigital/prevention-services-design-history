@@ -26,7 +26,7 @@ Because joint bookings has taken around 2 years from design to full implementati
 
 ### Single-cohort joint bookings
 
-Our first joint bookings release went live in December 2025, and it contained background functionality that would only allow two people in the same age and eligibility group (cohort) to book at the same time. Because the RSV (Respiratory Syncytial Virus) service only served a single cohort, we released joint bookings on the RSV journey as an initial MVP.
+Our first joint bookings release went live in December 2025, and it contained background functionality that would only allow two people in the same age and eligibility group (cohort) to book at the same time. Because the RSV (Respiratory Syncytial Virus) service only served a single cohort, we released joint bookings on the RSV journey as an initial minimum viable product (MVP).
 
 ### Multi-cohort joint bookings
 
