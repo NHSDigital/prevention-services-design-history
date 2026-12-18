@@ -79,7 +79,7 @@ In Mavis, booking a clinic appointment counts as consent for the vaccinations bo
 
 > I think not being able to book a clinic appointment unless we have a completed consent form is fundamental to ensuring a smooth running clinic.
 
-Teams also pointed out that children are often brought to clinic by a grandparent, sibling or other relative who can’t answer the questions on the parent’s behalf. And a child with additional needs may not be able to answer them themselves.
+Teams also pointed out that children are often brought to clinic by a grandparent, sibling or other relative who can’t answer the questions on the parent’s behalf.
 
 ## Putting the questions back
 
