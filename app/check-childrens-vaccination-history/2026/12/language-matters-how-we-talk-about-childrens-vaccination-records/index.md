@@ -55,7 +55,7 @@ We chose the banner text ‘May be missing a dose’ to prompt parents to invest
 
 ### Naming doses outside the routine schedule
 
-Sometimes a child has a dose that does not count towards their vaccination status because it’s outside the UK Health Security Agency (UKHSA) routine schedule.
+Sometimes a child has a dose that does not count towards their vaccination status because it’s outside the [UK Health Security Agency (UKHSA) routine schedule](https://www.gov.uk/government/publications/routine-childhood-immunisation-schedule/routine-childhood-immunisations-from-1-july-2025-babies-born-from-1-july-2024).
 
 It’s important to be clear when an out-of-schedule vaccination does not contribute to a child’s overall coverage. A parent may see their child has the expected number of doses and question why the record still says ‘May be missing a dose’.
 
