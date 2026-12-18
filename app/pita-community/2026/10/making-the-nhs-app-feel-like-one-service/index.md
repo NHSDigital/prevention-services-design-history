@@ -7,15 +7,17 @@ author:
   - Steve Messer
 ---
 
-When someone gets an invitation to book a vaccination. They follow a link, check which vaccinations they need, read some information and book an appointment. To the user that is one journey. But several teams designed and built the separate parts.
+When someone gets an invitation to book a vaccination, they follow a link, check which vaccinations they need, read some information and book an appointment. To the user that is one journey. But several teams designed and built the separate parts.
 
-The question was the theme of the first [Prevention in the app community](/pita-community/2026/10/what-is-the-prevention-in-the-app-community/) session in October was – how do we make those parts feel like one connected experience?
+Hhow do we make those parts feel like one connected experience?
+
+That question was the theme of the first [Prevention in the app community](/pita-community/2026/10/what-is-the-prevention-in-the-app-community/) session in October.
 
 ## Agreeing the words
 
-The My Vaccines team shared their work on Check and Book Vaccinations, which helps people understand which vaccinations they may need and how to get them through the NHS app.
+The My Vaccines team shared their work on [Check and Book Vaccinations](/vaccinations-in-the-app/), which helps people understand which vaccinations they may need and how to get them through the NHS app.
 
-The team reviewed content across vaccination services, including NHS.UK, the National Booking Service and Find a Service. They found differences in terminology, in how eligibility was explained and in how much information people got at each point. None of it was wrong on its own. But someone moving between services could read different words for the same thing, which makes it harder to understand your health information and act on it.
+The team reviewed content across vaccination services, including NHS.UK, the [National Booking Service](/book-a-vaccination/) and Find a Service. They found differences in terminology, in how eligibility was explained and in how much information people got at each point. None of it was wrong on its own. But someone moving between services could read different words for the same thing, which makes it harder to understand your health information and act on it.
 
 So the team now agrees terminology with other services. They are starting with the vaccination catch-up programme for people aged 16 to 24.
 
@@ -27,7 +29,9 @@ Other teams could use the same approach:
 
 ### User research with young adults
 
-The My Vaccines user research team shared findings from three rounds of research with young adults. They told us:
+The My Vaccines user research team shared findings from three rounds of research with young adults.
+
+They told us:
 
 - many do not think about vaccinations unless something prompts them, and some assume they are already up to date
 - relevance matters, so people wanted to know which vaccinations they had missed rather than read about ones they had probably already had
