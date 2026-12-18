@@ -22,7 +22,7 @@ And once that is done, the batch appears in a list of available batches to selec
 
 As well as being able to add vaccine batches in the Vaccines section, users have until recently also had an option to deplete a batch that was no longer needed.  If you depleted a batch in RAVS, that batch would be listed as inactive in the Vaccines section and it would no longer be available to select when you record a vaccination. 
 
-![Screen showing batches of Adjuvanted Trivalent Influenza Vaccine (aTIV) with a "Deplete" link next to all the active batches.](adjuvatned-with-deplete.png)
+![Screen showing batches of Adjuvanted Trivalent Influenza Vaccine (aTIV) with a "Deplete" link next to all the active batches.](adjuvanted-with-deplete.png)
 
 This was especially useful for organisations doing large numbers of vaccinations and using lots of different batches. When they'd used up a particular batch, they could deplete it in RAVS. This would make the list of batches available to select in the recording journey shorter and reduce the risk of a user selecting the wrong batch. 
 
@@ -100,6 +100,3 @@ We decided that in the short term it was better to remove the deplete option com
  So we removed the option to deplete a batch in early November. 
 
 Since then, we've had a flurry of requests from users asking to reinstate the deplete option and questioning why we removed it. The feedback has highlighted how important this type of functionality is to our users. It's also told us that we did not do enough to communicate this change – but more on that in a future design history on telling users about updates to RAVS.   
-
-
-We are planning to make a full version of the CP admin interface available over the next few months, releasing additional features in increments.
