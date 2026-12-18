@@ -42,7 +42,7 @@ A key part of a private beta is testing the full end-to-end journey. For HPV sel
 - lab processing
 - result
 
-Invitations are going out via the NHS App, text message, email or letter respectively, and once invited you will be able to order a free kit through the NHS App or the telephone helpline.
+Invitations are going out via the NHS app, text message, email or letter respectively, and once invited you will be able to order a free kit through the NHS app or the telephone helpline.
 
 The self-testing kit contains a swab, which is used to collect a sample from the vagina. How you do the test depends on which type of test kit you have. The sample is then posted back to the NHS for free, where it is checked for high-risk HPV.
 
@@ -89,7 +89,7 @@ The roll-out of HPV self-testing is a step towards the NHS' ambition to eliminat
 
 As detailed in our [previous design histories](/hpv-self-testing/) , getting to this stage has involved user research, service design and content testing across the invitation, ordering, and kit return to result journey. Throughout successful discovery and alpha stages, and through to private beta, we used feedback from potential users and accessibility testing to improve the service. Private beta gives us the opportunity to validate those decisions in a real-world setting.
 
-This has been a hugely collaborative effort and wouldn’t have been possible without the dedicated HPV team, wider Screening Senior Leadership Team, Clinical Screening colleagues and colleagues from NHS Notify, NHS App and NHS.UK.
+This has been a hugely collaborative effort and wouldn’t have been possible without the dedicated HPV team, wider Screening Senior Leadership Team, Clinical Screening colleagues and colleagues from NHS Notify, NHS app and NHS.UK.
 
 ### Key learnings
 

@@ -36,7 +36,7 @@ From there we'll:
 
 - Bring in parents and families to understand when and why accurate vaccination history matters to them, and test prototypes with realistic data.
 - Work with SAIS teams and clinicians to understand how to present vaccination history in a way that supports clinical decision-making.
-- Talk to stakeholders across the NHS landscape, including teams working on vaccination history in the NHS App, to understand where this work fits and avoid duplicating effort.
+- Talk to stakeholders across the NHS landscape, including teams working on vaccination history in the NHS app, to understand where this work fits and avoid duplicating effort.
 
 The longer-term shape is: understand individual records deeply, prototype ways to cleanse and surface them, build feedback loops, then work out how a consolidated record can be shared more widely and extended to other vaccines.
 

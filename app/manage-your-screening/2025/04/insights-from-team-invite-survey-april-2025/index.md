@@ -51,7 +51,7 @@ Of the three contact methods surveyed (letter, SMS, in app) SMS was the delivery
 
 90% of respondents stated they would be willing to view their normal results in the NHS app.
 
-![A Three-part bar chart comparing patient comfort levels for different communication methods of breast screening results: NHS App, SMS, and letter. 160 people comfortable with the NHS App, 44 feel neutral and 22 uncomfortable. 132 are comfortable with SMS, 39 are neutral, and 52 feel uncomfortable. 208 participants are comfortable receiving results via letter, 16 feel neutral, and 8 uncomfortable](normal-results-survey-graph2.png)
+![A Three-part bar chart comparing patient comfort levels for different communication methods of breast screening results: NHS app, SMS, and letter. 160 people comfortable with the NHS app, 44 feel neutral and 22 uncomfortable. 132 are comfortable with SMS, 39 are neutral, and 52 feel uncomfortable. 208 participants are comfortable receiving results via letter, 16 feel neutral, and 8 uncomfortable](normal-results-survey-graph2.png)
 
 #### Impact on Mays:
 

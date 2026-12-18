@@ -89,8 +89,8 @@ Out of 17 participants:
 
 Depending on how participants answered initial questions on app, email and text usage, we showed them a combination of prototypes: ​
 
-- If participant had the NHS App, we would start with the NHS App notification and invitation.​
-- If participant **didn't have** the NHS App, we would start with either SMS or Email invitation and then continue. As SMS and Email are comms that will be sent at the same time, we started showing both to the user for a realistic reaction. ​
+- If participant had the NHS app, we would start with the NHS app notification and invitation.​
+- If participant **didn't have** the NHS app, we would start with either SMS or Email invitation and then continue. As SMS and Email are comms that will be sent at the same time, we started showing both to the user for a realistic reaction. ​
 
 #### Prototype flows
 
@@ -125,7 +125,7 @@ From our pop-up research back in March, we understand that in many countries HPV
 - App and Email invites were preferred over SMS​
 
 > [!NOTE]
-> At the time of testing, we only had 160 characters for our SMS content which meant there was not as much room to go into detail as there was for NHS App and Email invites.
+> At the time of testing, we only had 160 characters for our SMS content which meant there was not as much room to go into detail as there was for NHS app and Email invites.
 
 Although many participants mentioned they check SMS more frequently, there was a lack of trust of the text message itself.​
 
@@ -171,7 +171,7 @@ All participants mentioned they felt the order confirmation screen and email con
 
 **41% of participants** had the expectation that they would be able to choose how they would receive their results. It was assumed that as the journey was digital that results would be too.
 
-When asked directly about receiving an NHS App message if HPV positive (HPV was detected in a test) **all participants** were happy to receive their results that way if the next steps were well explained. ​
+When asked directly about receiving an NHS app message if HPV positive (HPV was detected in a test) **all participants** were happy to receive their results that way if the next steps were well explained. ​
 
 However, for screen reader users receiving letters in the post poses a barrier and reduces independence. Paper letters do not have braille on them and so to access results another person will have to read their letter for them. It also exacerbates pain points for users with low vision, as we are aware there have been challenges to get large print for results when asked.
 

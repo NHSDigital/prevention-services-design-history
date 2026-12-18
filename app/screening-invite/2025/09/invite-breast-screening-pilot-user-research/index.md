@@ -6,7 +6,7 @@ tags:
   - appointments
 ---
 
-Team Invite is working on inviting people to breast screening appointments using the NHS App notifications, a text message or a letter if both digital channels are unsuccessful.
+Team Invite is working on inviting people to breast screening appointments using the NHS app notifications, a text message or a letter if both digital channels are unsuccessful.
 
 In our first post, we gave an [overview of the pilot work](/screening-invite/2025/06/invite-pilot-overview/).
 
@@ -27,7 +27,7 @@ Some of the details we wanted to learn included:
 
 We didn't have a way to observe people receiving messages, or call them directly about receiving their invites.
 
-Instead, we started with some content and usability testing of the NHS App invitation to see how people responded to it.
+Instead, we started with some content and usability testing of the NHS app invitation to see how people responded to it.
 
 During the pilot we:
 
@@ -49,7 +49,7 @@ This was so any issues we encountered were easy to attribute to the change in in
 
 ### Significant quantitative data
 
-Most users saw the SMS messages. Just under a third of the sample read their NHS App messages and a few people received letters. You can see [how each type of message was sent in sequence in our earlier post on this](/screening-invite/2025/06/invite-pilot-overview/#:~:text=We’re%20using%20NHS%20Notify%20to%20send%20these%20messages%20through%20the%20NHS%20App%2C%20text%20messages%20and%20letters.).
+Most users saw the SMS messages. Just under a third of the sample read their NHS app messages and a few people received letters. You can see [how each type of message was sent in sequence in our earlier post on this](/screening-invite/2025/06/invite-pilot-overview/#:~:text=We’re%20using%20NHS%20Notify%20to%20send%20these%20messages%20through%20the%20NHS%20App%2C%20text%20messages%20and%20letters.).
 
 However, 150 people isn't a large enough sample. We can't be confident these results would be the same for all 6 million people who get breast screening invites.
 
@@ -90,7 +90,7 @@ We’ve found out that:
 1. **The change to digital messages will affect the people who use their letter as a reminder**
    Two people said they forgot about their appointment because they didn’t have a letter, with one of them saying they need letters because they have memory loss issues.
 
-Letters have the advantage of being easily visible. Users put them on fridges or other places at home. Messages on a phone can be harder to remember. In previous research we saw people have issues relocating NHS App messages.
+Letters have the advantage of being easily visible. Users put them on fridges or other places at home. Messages on a phone can be harder to remember. In previous research we saw people have issues relocating NHS app messages.
 
 2. **Letters do not need to act as reminders to people with strong calendar habits**
    Most of this sample added their appointment to either a physical or digital calendar. This suggests there could be a health inequality issue to consider here.

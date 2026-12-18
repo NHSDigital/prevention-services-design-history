@@ -7,7 +7,7 @@ author:
 - Jeannie Foulsham
 opengraphImage:
   src: /managing-my-health/2026/07/helping-users-do-more-with-results/places-for-results.png
-  alt: NHS App home screen highlighting that results can appear in sections for Test results, Documents and Messages.
+  alt: NHS app home screen highlighting that results can appear in sections for Test results, Documents and Messages.
 ---
 
 Test results is one of the most‑used parts of the NHS App. Recent changes to the home page are likely to increase the volume of people looking at test results in the NHS App.
@@ -51,7 +51,7 @@ There are 3 main ways users get results in the NHS App:
 - documents
 - in‑app messages
 
-![NHS App home screen highlighting that results can appear in sections for Test results, Documents and Messages.](places-for-results.png 'Results can reach users in 3 places in the NHS App – the test results feed, documents, and messages.')
+![NHS app home screen highlighting that results can appear in sections for Test results, Documents and Messages.](places-for-results.png 'Results can reach users in 3 places in the NHS app – the test results feed, documents, and messages.')
 
 Each has limitations, and they’re not mutually exclusive. For most screening results, users get both a message (in the app, by SMS, or by letter) and the same result in the test results feed.
 
@@ -94,7 +94,7 @@ How a result reaches someone shapes how they experience it. 3 things matter most
 
 ### Content design
 
-![NHS App screen titled ‘Cervical cytology screen test’ with a heading ‘Your results’ followed by 2 results. The first, ‘HPV Test’, has a laboratory comment reading ‘High risk HPV NOT detected’. The second, ‘Cervical cytology test’, has a laboratory comment reading ‘No Cytology result (HPV Primary Screening)’.](cervical-screening-results.png 'An example of how cervical screening results appear for some users in the NHS App.')
+![NHS app screen titled ‘Cervical cytology screen test’ with a heading ‘Your results’ followed by 2 results. The first, ‘HPV Test’, has a laboratory comment reading ‘High risk HPV NOT detected’. The second, ‘Cervical cytology test’, has a laboratory comment reading ‘No Cytology result (HPV Primary Screening)’.](cervical-screening-results.png 'An example of how cervical screening results appear for some users in the NHS app.')
 
 The test results feed surfaces results directly from the lab. It’s possible for the lab or GP practice to add content before the result reaches the user, but in most cases users get results as they come from the lab. The results contain medical terms and are not designed to give reassurance or clarity. We have seen examples where users found the results confusing and distressing. Faced with a result they can’t understand, people turn to Google and AI tools to work out what it means.
 

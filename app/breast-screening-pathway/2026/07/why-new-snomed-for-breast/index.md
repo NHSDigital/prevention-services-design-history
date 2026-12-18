@@ -18,9 +18,9 @@ Breast screening results are [largely still sent as PDF and paper](/explore-team
 
 ## GP admin burden
 
-Results sent in this way arrive uncoded, which means that practices cannot define software rules to process them automatically. The vast majority of breast screening results, approximately 97%, are normal and require no further action, so they can be auto-filed. This filing work is currently done manually by GP admin staff. This is important because this is what adds a breast screening result to the patient record, which can be seen on the NHS App.
+Results sent in this way arrive uncoded, which means that practices cannot define software rules to process them automatically. The vast majority of breast screening results, approximately 97%, are normal and require no further action, so they can be auto-filed. This filing work is currently done manually by GP admin staff. This is important because this is what adds a breast screening result to the patient record, which can be seen on the NHS app.
 
-![NHS App screenshot using test data](test-result-in-app.png 'How a breast screening result might show in the app')
+![NHS app screenshot using test data](test-result-in-app.png 'How a breast screening result might show in the app')
 
 ## Unreliable data
 
@@ -30,7 +30,7 @@ Cumulatively, this results in a lack of timely and accurate national data about 
 
 ## Poor participant experience
 
-[SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct) stands for systematised nomenclature of medicine - clinical terms. It is a standardized clinical terminology used in healthcare IT to consistently code and share diagnoses, symptoms, procedures and other clinical information across systems. Screening participants should not see codes like `Breast neoplasm screening normal (finding)`, but they sometimes do when [results are shown in the NHS App](../../../../managing-my-health/2026/07/helping-users-do-more-with-results/). This can be distressing, as some participants worry this means they have cancer.
+[SNOMED CT](https://digital.nhs.uk/services/terminology-and-classifications/snomed-ct) stands for systematised nomenclature of medicine - clinical terms. It is a standardized clinical terminology used in healthcare IT to consistently code and share diagnoses, symptoms, procedures and other clinical information across systems. Screening participants should not see codes like `Breast neoplasm screening normal (finding)`, but they sometimes do when [results are shown in the NHS app](../../../../managing-my-health/2026/07/helping-users-do-more-with-results/). This can be distressing, as some participants worry this means they have cancer.
 
 It has been pointed out that breast screening is behind other programmes like, bowel cancer screening, that [already have their own SNOMED CT](../../04/before-integrating-with-GP-IT/) codes to denote screening results.
 

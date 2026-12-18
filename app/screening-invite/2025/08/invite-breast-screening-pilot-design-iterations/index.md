@@ -13,9 +13,9 @@ Team Invite is working on inviting people to breast screening appointments using
 
 Currently, people are invited to routine breast screening based on their eligibility every 36 months. They are sent a letter by post, usually a couple of weeks before the scheduled appointment. They can contact the breast screening office (BSO) to reschedule if the initial appointment time does not suit them, or cancel if they don’t want to be screened in this round. They should be reminded of the visit by a text message in the lead-up to the appointment.
 
-In our work, we’re expanding the channels we use to contact invitees. We’re introducing invitations through the NHS App message or a text message with the help of NHS Notify cascade. If we cannot use either of them, a letter will be sent.
+In our work, we’re expanding the channels we use to contact invitees. We’re introducing invitations through the NHS app message or a text message with the help of NHS Notify cascade. If we cannot use either of them, a letter will be sent.
 
-![A flow diagram showing the message delivery sequence for contacting users. First, an NHS App message is sent. If the message is not read within 24 hours, an SMS message is sent. If the SMS is not delivered within 72 hours, a letter is then sent by post.](fallback-illustration.png 'Breast screening pilot NHS Notify cascade')
+![A flow diagram showing the message delivery sequence for contacting users. First, an NHS app message is sent. If the message is not read within 24 hours, an SMS message is sent. If the SMS is not delivered within 72 hours, a letter is then sent by post.](fallback-illustration.png 'Breast screening pilot NHS Notify cascade')
 
 ## Starting point
 
@@ -27,14 +27,14 @@ After mapping user needs for the invitation experience, we made assumptions abou
 
 However, we needed to adjust the messages so that they fitted well with new digital touchpoints, considered usability and accessibility best practice. Our main objective was to ensure people could access essential information regardless of the channel they’d use.
 
-### NHS App and SMS invites version 1
+### NHS app and SMS invites version 1
 
-![Left – NHS App message: Message from NHS screening service sent 5 September 2024 at 4:00pm. Addressed to 'Hi Jane'. States: 'We are inviting you for your NHS breast screening appointment. Regular breast screening saves lives. It can find breast cancer before you can see or feel any changes to your breasts and treat it earlier.' Appointment details: Friday 20 September 2024 at 2:30pm, Epping Breast Screening Unit, St Margaret’s Hospital, The Plain, Epping, Essex, CM16 6TN. Advises calling 020 3299 9000 if unable to attend, to reschedule and free the slot for someone else. Includes link: 'Find out more about what happens during NHS breast screening appointments.’ Right – SMS message: Sent from NHS Screening Service on 20 February at 11:00am. Addressed to 'Hi Jane'. States: 'We are inviting you for your NHS breast screening appointment.' Appointment details: Tuesday 16 April 2024 at 2:30pm, Denmark Hill, London, Kings College Hospital. Advises calling 020 3299 9000 to reschedule or cancel. Includes link: 'You can choose to take part in NHS breast screening. Read to help you decide.'](app-and-sms-v1.png 'NHS App and SMS invites version 1')
+![Left – NHS app message: Message from NHS screening service sent 5 September 2024 at 4:00pm. Addressed to 'Hi Jane'. States: 'We are inviting you for your NHS breast screening appointment. Regular breast screening saves lives. It can find breast cancer before you can see or feel any changes to your breasts and treat it earlier.' Appointment details: Friday 20 September 2024 at 2:30pm, Epping Breast Screening Unit, St Margaret’s Hospital, The Plain, Epping, Essex, CM16 6TN. Advises calling 020 3299 9000 if unable to attend, to reschedule and free the slot for someone else. Includes link: 'Find out more about what happens during NHS breast screening appointments.’ Right – SMS message: Sent from NHS Screening Service on 20 February at 11:00am. Addressed to 'Hi Jane'. States: 'We are inviting you for your NHS breast screening appointment.' Appointment details: Tuesday 16 April 2024 at 2:30pm, Denmark Hill, London, Kings College Hospital. Advises calling 020 3299 9000 to reschedule or cancel. Includes link: 'You can choose to take part in NHS breast screening. Read to help you decide.'](app-and-sms-v1.png 'NHS app and SMS invites version 1')
 
 **First versions of the messages incorporated:**
 
 - reusable components from the NHS design system
-- trialled and tested interaction design patterns used across NHS App
+- trialled and tested interaction design patterns used across NHS app
 - content best practice as outlined in the NHS content style guidelines.
 
 ## Research and iterations
@@ -70,14 +70,14 @@ Following the changes, we were able to get sign off from our service owner and c
 In the background, we worked with technical colleagues from our multi-disciplinary team and the NHS Notify team to ensure the correct formatting and structure of the message templates. We reviewed data sources, defined the static and dynamic parts of the content, and agreed how to code each of them, so that there would be no doubt when automated processes run.
 
 **Pilot templates and prototypes:**
-![The image shows the NHS Notify template for the NHS App breast screening invite beside a visual of how it would appear to users in the NHS App. The template is a word document which uses double brackets to call out which information is dynamically populated including: the participant's name, appointment date, appointment time, appointment location and the contact telephone number for calling the BSO.](template-and-pilot-app-message.png 'NHS Notify template and prototype screen for the NHS App pilot invite.')
+![The image shows the NHS Notify template for the NHS app breast screening invite beside a visual of how it would appear to users in the NHS app. The template is a word document which uses double brackets to call out which information is dynamically populated including: the participant's name, appointment date, appointment time, appointment location and the contact telephone number for calling the BSO.](template-and-pilot-app-message.png 'NHS Notify template and prototype screen for the NHS app pilot invite.')
 ![The image shows the NHS Notify template for the SMS breast screening invite beside a visual of how it would appear to users as an iphone message. The template is a word document which uses double brackets to call out which information is dynamically populated including: the participant's name, appointment date, appointment time, appointment location and the contact telephone number for calling the BSO.](template-and-pilot-sms-message.png 'NHS Notify template and prototype screen for the SMS pilot invite.')
 
-**Sender Name**: During the pilot, the sender name for NHS App messages was displayed as **‘NHS ENGLAND - DIGITAL SCREENING’**.
+**Sender Name**: During the pilot, the sender name for NHS app messages was displayed as **‘NHS ENGLAND - DIGITAL SCREENING’**.
 
 This naming was due to the sender name being linked to an **Organisation Data Service (ODS) code**, which comes with a pre-defined organisation name. These ODS codes are used across the NHS and social care to identify organisations.
 
-Currently, sender names in the NHS App appear in **capital letters**.
+Currently, sender names in the NHS app appear in **capital letters**.
 
 Following the pilot, we agreed to update the name associated with the ODS code to **‘NHS ENGLAND - SCREENING’**, as it will be more easily recognised by users. This updated sender name will also be used by Cervical Screening.
 
