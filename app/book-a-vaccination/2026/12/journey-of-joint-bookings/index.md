@@ -20,7 +20,7 @@ The new joint bookings functionality was large and complex, and because NBS has 
 
 ## What we did
 
-We needed to break joint bookings up into chunks so that we could deliver it between our other commitments. The product and UCD team worked together to determine how we could increment the joint bookings design, to deliver it as several, smaller improvements over a longer period.
+We needed to break joint bookings up into chunks so that we could deliver it between our other commitments. The product and UCD team worked together to determine how we could split up the joint bookings design, to deliver it as several, smaller improvements over a longer period.
 
 Because joint bookings has taken around 2 years from design to full implementation, there have been several other changes and improvements to the service during this time. Each time we've released an iteration of joint bookings, the UCD team has reviewed the existing joint bookings design, and made changes where necessary, to make sure it integrates seamlessly into the improved service.
 
