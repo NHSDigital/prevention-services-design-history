@@ -48,7 +48,7 @@ These screens were meant to help with the following user needs:
 
 We were excited about these potential changes but the response when we tested the designs was lukewarm.
 
-For the day view, the loss of detail about each appointment in favour of a view that showed how they were distributed did not work. Immediate access to the appointment details is the primary need, while seeing gaps was not actually so important. This was due to the unpredictable footfall in pharmacies and the other work, and appointments not shown in MYA. Essentially what look like an opportunity for a break in MYA, is unlikely to be one in reality.
+For the day view, the loss of detail about each appointment in favour of a view that showed how they were distributed did not work. Immediate access to the appointment details is the primary need, while seeing gaps was not actually so important. This was due to the unpredictable footfall in pharmacies and the other work, and appointments not shown in MYA. Essentially what looks like an opportunity for a break in MYA, is unlikely to be one in reality.
 
 For the week view we found that having a complex weekly pattern of clinics, each with different appointment types, is even less common than we thought. If you're just running a generic vaccination clinic every day from 9.30am till 5pm, a week view that shows your clinics does not tell you anything new. 
 
