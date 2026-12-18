@@ -39,7 +39,7 @@ Our participants were limited to a small group most of whom had a relatively goo
 ### Screening information and eligibility:
 
 - Users want clear indicators of which screenings they are eligible for based on age and individual circumstances.
-- Personalised, age-related messaging is highly valued.
+- Personalised, age-based messaging is highly valued.
 - Some users are concerned about potentially missing screenings they are eligible for.
   Key quote: “I didn’t realise there was a certain age when I’d be eligible for something like the AAA screening, but on the flip side, I wasn’t aware when I’d exceeded the age limit for others either. A reminder or update would have helped.”(Participant 3)
 
