@@ -13,6 +13,8 @@ Our earlier [discovery on clinics and appointments](/cohort-to-clinic/2026/05/wh
 
 This design history focuses on the four main themes we identified in relation to individual appointment rebooking.
 
+![Screenshot showing the appointments screen BSOs use to rebook participants in their current system, NBSS. There are three main sections - a short summary of the participant's details across the top, a column showing appointment slots to the left, and on the right hand side, a box showing events in the participant's current screening episode)](NBSS-test-appointments-view.png "Screenshot of the NBSS appointments screen BSOs use to rebook participants (test data)")
+
 ## Suitable capacity is difficult to find
 We heard from BSOs that finding capacity can be challenging as there’s no easy way to see where the gaps are to backfill. While NBSS has a ‘next available’ button which can be used to find an available slot, this only searches within the current clinic and doesn’t account for special appointment needs. Staff must scan diaries to find suitable gaps, making capacity hard to find – particularly for special appointments requiring longer timeslots.
 
@@ -60,4 +62,4 @@ Findings from this research have raised some design considerations for the team 
 
 However, further research to validate findings with additional BSOs and better understand the participant experience is recommended before we design solutions.
 
-Future work will also look at the process of initially booking appointments, which relates closely to rebooking. As we look to research and design a future appointment booking experience, these considerations may also help inform our thinking.
+Future work will also look at the process of initial appointment booking. As this is closely related to rebooking, many of these considerations may also be relevant to consider as we look to research and design a future appointment booking experience.
