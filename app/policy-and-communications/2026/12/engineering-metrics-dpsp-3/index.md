@@ -34,11 +34,11 @@ That's a problem when you're building an engineering measurement platform. We ne
 
 We also had to consider the audience and how they would consume it best.
 
-**The first answer was Jira.**
+The first answer was Jira.
 
 ## Jira seemed like a reasonable answer
 
-When the data collection capability was begun, it was understood that we wanted to understand engineering delivery around operational services. A repository might contain the code for part of a service, but the repository itself wasn't necessarily what we wanted to measure, there are other tools for that already. 
+When the data collection capability was begun, it was understood that we wanted to understand engineering delivery around operational services. A repository might contain the code for part of a service, but the repository itself wasn't necessarily what we wanted to measure, there are other tools for that already.
 
 Equally, a team might work on several services, making the team an imperfect representation of any one of them. The many-to-many puzzle.
 
@@ -52,6 +52,8 @@ We knew this wasn't a perfect representation of the world. A Jira project isn't 
 
 The December 2025 configuration shows just how literal that organising choice was. Squads sat in hard-coded, programme-specific lists, with a Jira project ID and name acting as the anchor; repository and infrastructure associations were attached to the same record.
 
+Below is a shortened representation of the original Jira-centred configuration. The programme grouping, numeric Jira ID and attached repository list reflect the historical structure. Identifiers and repository names are fictional, the explanatory comments are new:
+
 ```toml
 # DESIGN HISTORY: anonymised, shortened December 2025 pattern
 [[programme_projects]]               # hard-coded programme names
@@ -64,11 +66,9 @@ github_repositories = [              # Manually maintained associations
 ]
 ```
 
-> Figure 1. A shortened representation of the original Jira-centred configuration. The programme grouping, numeric Jira ID and attached repository list reflect the historical structure. Identifiers and repository names are fictional; the explanatory comments are new.
-
 ## Considering the consumer
 
-As the work moved on from exploratory analysis into a product, another question became increasingly important, namely **the audience were we actually building this for**.
+As the work moved on from exploratory analysis into a product, another question became increasingly important, namely the audience were we actually building this for.
 
 We'd already begun to refine the primary audience for the dashboard to be engineering squads and their technical leads, rather than simply providing another reporting capability for Product or Delivery.
 
@@ -88,9 +88,10 @@ We are not the only people asking these questions. From early in the project's d
 
 We didn't want to create an isolated capability in our programme, if we could complemented existing tooling across NHS England.
 
-Through our bridges with Engineering Technical Authority, a recommendation emerged.
+Through our bridges with Engineering Technical Authority, a recommendation emerged:
 
-**Why not consider using the same established engineering metadata that the wider tooling already relied upon?**
+> [!NOTE]
+> Why not consider using the same established engineering metadata that the wider tooling already relied upon?
 
 This made a lot of sense. As we intended to integrate over time this will save work later. We were equally keen to avoid defining yet another standard that aims to encompass all the existing ones but merely adds to the total.
 
@@ -102,21 +103,21 @@ One positive aspect we unearthed is that the contents of the engineering metadat
 
 So several arguments end up reinforcing. We wanted to align with wider engineering capabilities. We'd already concluded that our primary audience was engineering rather than Product or Delivery. And we preferred to reference established information wherever possible rather than maintain another manually entered interpretation of it.
 
-**The opportunity wasn't simply to replace Jira with something else. It was to make our architectural model better reflect both our users and the wider engineering environment.**
+The opportunity wasn't simply to replace Jira with something else. It was to make our architectural model better reflect both our users and the wider engineering environment.
 
 Taken together, those considerations convinced us to change direction; we would move towards the existing engineering metadata structure as our foundation.
 
 ## The problem with starting again
 
-Whilst we were focused on DPSP and it's programmes and squads, we knew we'd need to able to handle the entirety of the NHS England estate at some point.
+Whilst we were focused on DPSP and its programmes and squads, we knew we'd need to able to handle the entirety of the NHS England estate at some point.
 
 We'd already built a considerable amount of configuration. Our original Jira-centred model hadn't remained a simple list of project identifiers. As we'd connected more teams and systems, we'd added information about repos, infrastructure, deployment and organisational relationships a needed interpret engineering activity.
 
-Much of that came from established systems however a non-trivial amount did not. We'd spent time identifying relationships, reconciling different names and working out how particular engineering environments fitted together. For each rough edge we had to determine if a change to the model or a change to the organisation was the best remedy.
+Much of that came from established systems, however a non-trivial amount did not. We'd spent time identifying relationships, reconciling different names and working out how particular engineering environments fitted together. For each rough edge we had to determine if a change to the model or a change to the organisation was the best remedy.
 
-Our first choice of approach was to look at bringing the established engineering metadata directly into our service. We could rebuild the config from the ground up, simplify the service and, since we were not in any way 'live' it would have minimal effect. However it did beg the question **what happens to everything we've already added that the external source doesn't know about?**
+Our first choice of approach was to look at bringing the established engineering metadata directly into our service. We could rebuild the config from the ground up, simplify the service and, since we were not in any way 'live' it would have minimal effect. However it did beg the question: what happens to everything we've already added that the external source doesn't know about?
 
-If we regenerated our configuration from the **foundational** information each time the service ran, we risked losing relationships and settings we'd already manually added. And those additions weren't simply mistakes or unnecessary duplication. They represented information that the foundational source either didn't contain or wasn't intended to contain.
+If we regenerated our configuration from the foundational information each time the service ran, we risked losing relationships and settings we'd already manually added. And those additions weren't simply mistakes or unnecessary duplication. They represented information that the foundational source either didn't contain or wasn't intended to contain.
 
 We would have adopted a more authoritative foundation and simultaneously made our operational model less useful.
 
@@ -138,6 +139,8 @@ We couldn't necessarily recover those relationships automatically. Neither did w
 > The **generated operational model** combines those things into a representation that a service can actually use.
 
 The June 2026 configuration shows that distinction in practice. The project catalogue was flattened, and ownership information from established engineering metadata appeared alongside locally maintained Jira and metric settings. This was a mixed transition: enriched existing entries, retained manual entries and newly discovered services awaiting enrichment lived together.
+
+The code below illustrates two entries coexistence, not a completed migration. The first combines metadata-derived ownership with locally maintained configuration. The second has been discovered but still needs human enrichment. The `TODO_JIRA_ID` and `needs_manual_enrichment` patterns are historical; all identifying values are anonymised. These extracts are deliberately shortened and annotated for publication.
 
 ```toml
 # DESIGN HISTORY: anonymised, shortened June 2026 pattern
@@ -162,27 +165,27 @@ repo_meta_service = "Service B"
 onboarding_status = "needs_manual_enrichment"
 ```
 
-> Figure 2. The two entries illustrate coexistence, not a completed migration. The first combines metadata-derived ownership with locally maintained configuration. The second has been discovered but still needs human enrichment. The `TODO_JIRA_ID` and `needs_manual_enrichment` patterns are historical; all identifying values are anonymised. These extracts are deliberately shortened and annotated for publication.
-
 We also elected to separate the synchronisation of the foundational information from running the actual service. This allowed us to inspect changes and preserve existing decorations.
 
 The resulting configuration was authoritative for how our service operates, but it wasn't intended to become another authoritative definition of engineering ownership across NHS England.
 
 ## Choosing not to rebuild
 
-Before moving into a more production-ready environment, we meant to preserve the existing configuration, generate a fresh model from the established engineering metadata and then carefully reapply the additional information we'd accumulated. 
+Before moving into a more production-ready environment, we meant to preserve the existing configuration, generate a fresh model from the established engineering metadata and then carefully reapply the additional information we'd accumulated.
 
 It would be an opportunity to clean things up. That wholesale rebuild never happened though.
 
 Not because we'd forgotten about it or decided the existing configuration was good enough; instead we made a conscious choice to continue improving the model incrementally.
 
-As we worked, we were tweaking the configuration, correcting relationships, improving the way information was represented and trying to document the knowledge we'd already accumulated. 
+As we worked, we were tweaking the configuration, correcting relationships, improving the way information was represented and trying to document the knowledge we'd already accumulated.
 
 The structure became progressively cleaner without us having to stop delivery and replace everything at once.
 
 It's tempting to clean the stables as it feels, logically, like the easiest way forward. It's worth taking a moment to think about being more pragmatic.
 
 A December 2026 development snapshot shows how far that evolution went. Jira project as a definition of a squad, moved to a stable squad identifier and keeps Jira associations in a separate mapping. Repository membership and other integrations have their own mappings too. That separation makes the different kinds of relationship visible rather than hiding them inside one overloaded record.
+
+The code below illustrates an explanatory composite of three separate configuration fragments, **not** a single valid TOML file. The stable squad ID links the catalogue and integration mappings. The exact metadata path and infrastructure locators are intentionally omitted. The source snapshot was found on a locally tracked development branch; it is not independent evidence of what was deployed in production.
 
 ```toml
 # DESIGN HISTORY: anonymised, shortened December 2026 development pattern
@@ -201,8 +204,6 @@ squad_a = { project_ids = [10002], board_ids = [] } # DECORATION
 [squads.squad_a]
 repositories = ["ExampleOrg/service-a-api"] # FOUNDATIONAL-derived
 ```
-
-> Figure 3. An explanatory composite of three separate configuration fragments, **not** a single valid TOML file. The stable squad ID links the catalogue and integration mappings. The exact metadata path and infrastructure locators are intentionally omitted. The source snapshot was found on a locally tracked development branch; it is not independent evidence of what was deployed in production.
 
 To be clear: This wasn't an abandoned migration or an accidental accumulation of technical debt. It was a conscious decision preferring continued delivery and learning over a disruptive reset.
 
