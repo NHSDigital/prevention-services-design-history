@@ -1,7 +1,7 @@
 ---
 title: Our first arbitration journey
 description: Designing our first arbitration journey for deciding cases where image readers disagree
-date: 2026-12-17
+date: 2026-12-18
 author: Ed Horsford
 opengraphImage:
   src: /manage-breast-screening/2026/12/our-first-arbitration-journey/5-arbitrate-case.png
