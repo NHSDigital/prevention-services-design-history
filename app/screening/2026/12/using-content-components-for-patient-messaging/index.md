@@ -65,7 +65,7 @@ opengraphImage:
 
 <p>Next up, I tried Figma. This required some guidance from our interaction designer Lasara and a lot of help from AI. I created a component page with separate layers for each of the sections in the Word document. I then created each message using a copy of the main component.</p>
 
-![message component library in Figma](/screening/2026/12/using-content-components-for-consistent-patient-messaging/figma-components.png 'Figma component library')
+![message component library in Figma](figma-components.png)
 
 <p>This solved the problem for changing content. Any changes made to the main components were immediately updated in every message they had been copied to.</p>
 
