@@ -104,14 +104,14 @@ This caused us to pause and think. We would have the same concern and we had unc
 
 ## The 'north star' for the dashboard
 
-We first agreed internally on a couple of principals for this tooling:
+We first agreed internally on a couple of principles for this tooling:
 
 * The service is first and foremost for engineers to understand the health of their own processes.
 * The service will not provide or support comparison of health across teams, squads or services.
 
 Our squads are autonomous, which results in varying goals, working methods, and tools. Although we do have well managed internal guidance on the 'how' of software engineering, there is still a range of options and the types of services and tools differ hugely across the estate.
 
-We started to make sure that everything from README files in the code repository to our language and messaging in conversations was consistent with the principals we had agreed on.
+We started to make sure that everything from README files in the code repository to our language and messaging in conversations was consistent with the principles we had agreed on.
 
 This meant we could start to win over hearts and minds. This process is still ongoing.
 
