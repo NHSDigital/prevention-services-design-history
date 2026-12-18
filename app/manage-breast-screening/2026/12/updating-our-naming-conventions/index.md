@@ -50,7 +50,7 @@ There are a few exceptions to this rule.
 
 When we’re showing the ‘Full name’ in a participant record table, we’re using ‘Firstname Middlename(s) Lastname’. This is to reflect the scenario where a user is checking a participant’s ID and asks for their full name. They will usually say that in order (rather than “Bond, James Bond“) so we’ve made the data reflect the natural response. This is the only place we use middle names, purely as an extra identity check for when there are two participants with similar names.
 
-![A table of participant information. There is a row labelled 'Full name' showing the participant's first anme, middle name and last name](full-name-in-table.png)
+![A table of participant information. There is a row labelled 'Full name' showing the participant's first name, middle name and last name](full-name-in-table.png)
 
 Whenever names are used in prose, we’re using ‘Firstname Lastname’ as the reverse wouldn’t read in a natural way. These are few and far between, but there are some instances where including names within forms humanises the process.
 
