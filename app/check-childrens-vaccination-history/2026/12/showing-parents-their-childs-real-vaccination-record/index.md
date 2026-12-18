@@ -4,7 +4,7 @@ description: What we learned by showing parents their own child’s real MMR rec
 date: 2026-12-17
 ---
 
-In our last post, we explained [how we chose the words for a parent-facing vaccination record](/check-childrens-vaccination-history/2026/12/language-matters-how-we-talk-about-childrens-vaccination-records/). We tested the design with parents, using dummy records based on the data quality issues we knew about. This showed us whether parents understood the statuses, our designs and whether they knew what to do next.
+In our earlier post, we explained [how we chose the words for a parent-facing vaccination record](/check-childrens-vaccination-history/2026/12/language-matters-how-we-talk-about-childrens-vaccination-records/). We tested the design with parents, using dummy records based on the data quality issues we knew about. This showed us whether parents understood the statuses, our designs and whether they knew what to do next.
 
 For this next round of research, we showed parents their child’s real MMR record.
 
