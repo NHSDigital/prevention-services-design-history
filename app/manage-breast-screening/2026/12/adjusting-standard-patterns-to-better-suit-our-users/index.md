@@ -7,7 +7,7 @@ author:
   - Danny Chadburn 
   
 opengraphImage:
-  src: /manage-breast-screening/2026/12/adjusting-standard-patterns-to-better-suit-our-users/image-name.png
+  src: /manage-breast-screening/2026/12/adjusting-standard-patterns-to-better-suit-our-users/modal.png
   alt: Alt text for the lead image
 tags:
   - beta
