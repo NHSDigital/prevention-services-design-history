@@ -46,7 +46,7 @@ We're also working on a new error page. It will show problems in the CSV file ro
 
 Our research so far suggests that being able to send messages from RAVS is likely to have a big impact on uptake. Many Trusts already send messages, but often by cross-checking information across different systems and spreadsheets. Some Trusts do not send messages at all. 
 
-Sending invitations from RAVS is on our roadmap. In the meantime, we wanted to make the process easier for Trusts using the private beta now, so we've let them add patients' phone numbers to their CSV file. 
+Sending invitations from RAVS is on our roadmap. In the meantime, we wanted to make the process easier for Trusts who are currently using the private beta, so we've let them add patients' phone numbers to their CSV file. 
 
 "Phone number" is now an optional column, alongside the required "NHS number" and "Due date" columns. 
 
