@@ -2,6 +2,11 @@
 title: 'Language matters: how we talk about children’s vaccination records'
 description: How we chose words for children’s vaccination records that describe what the record shows, without overstating what we know about the child.
 date: 2026-12-18
+tags:
+  - MMR vaccine
+  - vaccinations
+  - content
+  - user research
 ---
 
 ## Talking to parents

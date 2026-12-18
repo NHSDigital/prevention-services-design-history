@@ -2,6 +2,11 @@
 title: '‘Like a box not open’: showing parents their child’s real vaccination record'
 description: What we learned by showing parents their own child’s real MMR record, and what it took to do it safely.
 date: 2026-12-18
+tags:
+  - MMR vaccine
+  - vaccinations
+  - user research
+  - consent
 ---
 
 In our earlier post, we explained [how we chose the words for a parent-facing vaccination record](/check-childrens-vaccination-history/2026/12/language-matters-how-we-talk-about-childrens-vaccination-records/). We tested the design with parents, using dummy records based on the data quality issues we knew about. This showed us whether parents understood the statuses, our designs and whether they knew what to do next.
