@@ -24,7 +24,7 @@ Our users (including reception staff, mammographers and radiologists) perform a 
 
 We’re designing a service that’s better suited to their day-to-day needs. Part of that is reducing any ergonomic strain that leads to annoyance, or even injury.
 
-Our starting point for this work is the NHS Design System. It’s a valuable set of tried and tested components and patterns for putting together a prototype, however much of it is geared towards public-facing services.
+Our starting point for this work is the [NHS Design System](https://service-manual.nhs.uk/design-system). It’s a valuable set of tried and tested components and patterns for putting together an accessible service, however much of it is geared towards public-facing services.
 
 The needs of our users are very different from someone registering for a new GP, completing a passport application or applying for a licence for their pet pig. 
 
