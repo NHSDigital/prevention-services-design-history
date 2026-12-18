@@ -25,7 +25,7 @@ Other teams could use the same approach:
 - identify where language or interactions differ
 - work together to resolve those differences before they reach users
 
-## What young adults told us
+### User research with young adults
 
 The My Vaccines user research team shared findings from three rounds of research with young adults. They told us:
 
