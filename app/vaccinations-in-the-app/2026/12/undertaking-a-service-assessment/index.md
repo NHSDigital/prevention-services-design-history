@@ -1,5 +1,5 @@
 ---
-title: Undertaking a Beta service assessment
+title: Undertaking a beta service assessment
 description: How the My Vaccines team planned and prepared for a beta service assessment
 date: 2026-12-18
 tags:
