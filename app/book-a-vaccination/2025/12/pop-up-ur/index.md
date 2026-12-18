@@ -83,7 +83,7 @@ We observed users during the pop-up research trying to click on the ‘GP practi
 
 ![screenshot showing site list page, with the dark blue NHS tag to show that the site is a GP practice](site-list-gp-old.png)
 
-We changed our design to use the NHS App tag, which has been modified to improve accessibility, and make it look less like a clickable button.
+We changed our design to use the NHS app tag, which has been modified to improve accessibility, and make it look less like a clickable button.
 
 ![screenshot showing site list page, with the light blue NHS app tag to show that the site is a GP practice](site-list-gp-new.png)
 

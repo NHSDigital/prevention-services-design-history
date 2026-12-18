@@ -36,6 +36,6 @@ We’re beginning with people invited for routine breast screening. In this firs
 - Check when your next appointment is due
 - View a clear record of your past screening appointments
 
-You’ll be able to do this through a new website called Manage Your Screening—even if you’re not logged in or using the NHS App.
+You’ll be able to do this through a new website called Manage Your Screening—even if you’re not logged in or using the NHS app.
 
-In the future, we’ll also bring this service into the NHS App, so you can choose the way that works best for you.
+In the future, we’ll also bring this service into the NHS app, so you can choose the way that works best for you.

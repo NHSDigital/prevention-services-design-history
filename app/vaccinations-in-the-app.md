@@ -1,7 +1,7 @@
 ---
 layout: collection
 title: Check and book vaccinations
-description: NHS App feature to let people see which vaccinations they need and book them
+description: NHS app feature to let people see which vaccinations they need and book them
 area: vaccinations
 pagination:
   data: collections.vaccinations-in-the-app

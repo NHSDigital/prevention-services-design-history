@@ -97,6 +97,6 @@ And next time, we will:
 - **personalise communications** where possible (e.g. “Because you’re under 75…”)
 - **align national messaging and digital services** more closely to set expectations
 
-These lessons will shape how we communicate eligibility in future campaigns, and in the upcoming [Check and book an RSV vaccination service](https://www.service-catalogue.nhs.uk/services/check-my-vaccination-record) in the NHS App, currently in alpha.
+These lessons will shape how we communicate eligibility in future campaigns, and in the upcoming [Check and book an RSV vaccination service](https://www.service-catalogue.nhs.uk/services/check-my-vaccination-record) in the NHS app, currently in alpha.
 
 We're constantly learning and improving how we design digital services. As we work to increase uptake of seasonal vaccinations, we also have a responsibility to support those who are no longer eligible - with clear, compassionate communication that helps everyone understand where they stand.

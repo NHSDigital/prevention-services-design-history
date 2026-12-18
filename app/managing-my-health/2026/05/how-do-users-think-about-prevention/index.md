@@ -12,7 +12,7 @@ When we asked 11 people to sort NHS prevention services into groups, they didn't
 - things you do when you have a problem
 - things you explore when you're curious
 
-This early finding is shaping how we think about prevention in the NHS App.
+This early finding is shaping how we think about prevention in the NHS app.
 
 ## Background
 
@@ -20,13 +20,13 @@ Managing My Health is a new team in the Digital Prevention Services Portfolio (D
 
 - what existing research already tells us about people's needs from prevention services
 - how people group and think about different services – vaccines, screening, health checks, behaviour change tools
-- where people expect to find these in the NHS App
+- where people expect to find these in the NHS app
 
 ## What we did
 
 ### Desk research
 
-Before running interviews, we reviewed existing research from across NHS England to understand what was already known. This covered user research from teams working on vaccines, screening, test results, and the NHS App more broadly.
+Before running interviews, we reviewed existing research from across NHS England to understand what was already known. This covered user research from teams working on vaccines, screening, test results, and the NHS app more broadly.
 
 The desk research gave us a foundation of understanding and shaped our discussion guide. Key findings are summarised below.
 
@@ -34,7 +34,7 @@ The desk research gave us a foundation of understanding and shaped our discussio
 
 We ran 11 remote, 60‑minute 1:1 interviews. Participants were recruited across 2 age cohorts relevant to prevention eligibility – adults aged 25 to 45 (eligible for cervical screening) and adults aged 65 to 74 (eligible for vaccines and other screening). We recruited for a range of tech confidence levels, health conditions, caring responsibilities, and ethnicities across UK locations.
 
-Interviews included a structured discussion of the NHS App and prevention, prototype testing of early concepts, and a card sorting exercise to explore mental models for prevention services.
+Interviews included a structured discussion of the NHS app and prevention, prototype testing of early concepts, and a card sorting exercise to explore mental models for prevention services.
 
 ## What we found
 

@@ -1,15 +1,15 @@
 ---
-title: Improving vaccination booking within the NHS App
+title: Improving vaccination booking within the NHS app
 date: 2026-08-25 
 tags: 
 - service integration
 - vaccination booking
-- NHS App
-description: How we changed the booking journey to create a streamlined journey for NHS App users
+- NHS app
+description: How we changed the booking journey to create a streamlined journey for NHS app users
 author: Jo Lumley
 ---
 
-We encourage people to use the NHS App to access services where possible. Because NHS App users are already securely logged in, they can access services more easily than if they use a web browser.
+We encourage people to use the NHS app to access services where possible. Because NHS app users are already securely logged in, they can access services more easily than if they use a web browser.
 
 The National Booking Service (NBS) includes several optional features, such as:
 
@@ -25,7 +25,7 @@ These features made sense in the web-based version of NBS. But we realised when 
 
 ## The problem
 
-Because NHS App users are already verified, and the initial stage of our integration only included app users who were booking for themselves, our agnostic language model in the web based NBS journey didn’t quite fit the app. This meant our development team needed to create some dynamic language handling, to make sure that app users saw first person language throughout the journey. The team needed to make sure we considered both language requirements every time we added a new feature.
+Because NHS app users are already verified, and the initial stage of our integration only included app users who were booking for themselves, our agnostic language model in the web based NBS journey didn’t quite fit the app. This meant our development team needed to create some dynamic language handling, to make sure that app users saw first person language throughout the journey. The team needed to make sure we considered both language requirements every time we added a new feature.
 
 We then encountered another issue with joint bookings. As the web-based NBS journey asked users about joint bookings before the PDS authentication step, this meant that the already authenticated app user would miss this step when they entered NBS from the app. We needed to design a different version of joint bookings for the app, which would mean more work for the dev team, and more work to maintain the different journeys.
 
@@ -33,7 +33,7 @@ We knew that we needed to be more integrated with the app, and that keeping the 
 
 ## What we did
 
-We mapped out the NBS user journey to see where we could move key decisions. We needed these decision points to happen after a user enters from the NHS App.
+We mapped out the NBS user journey to see where we could move key decisions. We needed these decision points to happen after a user enters from the NHS app.
 
 Designing the service this way makes integration much easier. Users can drop into the booking process from the app and continue smoothly. It also reduces our workload, as we only need to build and maintain one version of NBS for both the website and the app.
 

@@ -15,11 +15,11 @@ opengraphImage:
 
 Over the last year, teams across Vaccination Digital Services have delivered new products, features and improvements. But for commissioners, stakeholders and colleagues, it can be difficult to see how those pieces fit together as part of a single vaccination journey.
 
-To help make that visible, we created an end-to-end demo showing how our digital services support someone getting an RSV and COVID vaccination in one appointment using the NHS App.
+To help make that visible, we created an end-to-end demo showing how our digital services support someone getting an RSV and COVID vaccination in one appointment using the NHS app.
 
 The demo follows a fictional person, Rosie, through the journey from invitation to vaccination. This helped us tell a story about the service as a whole, and show how different products work together to support vaccination campaigns.
 
-We centred the journey on RSV so we could demonstrate an NHS App feature – [Check and Book Vaccinations](/vaccinations-in-the-app/), currently in private beta – that offers a more personalised vaccination experience.
+We centred the journey on RSV so we could demonstrate an NHS app feature – [Check and Book Vaccinations](/vaccinations-in-the-app/), currently in private beta – that offers a more personalised vaccination experience.
 
 ## Watch the demo
 

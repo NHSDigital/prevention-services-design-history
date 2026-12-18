@@ -9,7 +9,7 @@ tags:
   - infants
 ---
 
-Age-based messaging is a project to send messages via the NHS App (and SMS) to parents of newborns.
+Age-based messaging is a project to send messages via the NHS app (and SMS) to parents of newborns.
 
 ## Background
 

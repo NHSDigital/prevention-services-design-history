@@ -7,7 +7,7 @@ author:
   - Ralph Hawkins
 ---
 
-The NHS App is changing from a digital front door to a lifelong companion. The app will meet people where they are, on demand. The Managing my health team will shape and support the Digital Prevention Services Portfolio's (DPSP) role in that future.
+The NHS app is changing from a digital front door to a lifelong companion. The app will meet people where they are, on demand. The Managing my health team will shape and support the Digital Prevention Services Portfolio's (DPSP) role in that future.
 
 We sit between prevention services and the app so it is easy for people to stay healthy – for themselves and the people they care for. To do this, we:
 
@@ -18,7 +18,7 @@ We sit between prevention services and the app so it is easy for people to stay 
 
 ## Hypothesis
 
-The NHS App can help more people get the prevention support that is right for them, sooner – by giving them simpler, more relevant choices and making the steps between easier.
+The NHS app can help more people get the prevention support that is right for them, sooner – by giving them simpler, more relevant choices and making the steps between easier.
 
 We think this works in 2 ways – by reaching people who don't engage with prevention services today, and by offering a clearer route to those who do.
 
@@ -26,7 +26,7 @@ We think this works in 2 ways – by reaching people who don't engage with preve
 
 1. More people use prevention services
 2. More people make sustained behaviour change
-3. More prevention services are available in the NHS App
+3. More prevention services are available in the NHS app
 
 ## Framing prevention in the app
 

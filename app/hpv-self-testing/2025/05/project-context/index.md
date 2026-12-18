@@ -38,7 +38,7 @@ Planning is already underway to ensure that, if the UKNSC makes a recommendation
 
 As part of our planning, we have been looking at how the service could be designed, should it be approved by the Government.
 
-We are building a service in alpha phase that will allow NHS App users to order an HPV self-testing kit to an address of their choosing.
+We are building a service in alpha phase that will allow NHS app users to order an HPV self-testing kit to an address of their choosing.
 
 ### Timelines
 

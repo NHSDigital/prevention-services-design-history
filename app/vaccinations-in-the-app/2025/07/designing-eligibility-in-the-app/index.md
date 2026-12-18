@@ -1,11 +1,11 @@
 ---
-title: Designing eligibility for vaccinations in the NHS App
+title: Designing eligibility for vaccinations in the NHS app
 date: 2025-07-02
 tags:
   - RSV vaccine
 ---
 
-We’re working on a new vaccination feature in the NHS App to help people of any age:
+We’re working on a new vaccination feature in the NHS app to help people of any age:
 
 - understand which vaccines they should get
 - check if they’ve already had them
