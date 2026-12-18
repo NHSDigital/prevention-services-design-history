@@ -44,7 +44,7 @@ We used the DHSC beta assessment booking checks and ran through them as a team. 
 
 We assigned the service standard points to team members based on their area of expertise (1 Understanding users > UCD | 9 Creating a secure service > development) and ran sessions where we mapped what evidence we had that met the point and also where we may have had gaps.
 
-Once we knew what gaps we had, we devised a plan on how to address those and worked on if we'd be able to complete that before our assessment.
+Once we knew what gaps we had, we made a plan to address them and worked out whether we could finish the work before the assessment.
 
 ---
 
