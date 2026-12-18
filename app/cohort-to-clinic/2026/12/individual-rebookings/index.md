@@ -6,8 +6,7 @@ tags:
   - appointments
   - rebookings
   - discovery
-author:
-  - Kathryn Murphy-Wright
+author: Kathryn Murphy-Wright
 ---
 
 Our earlier [discovery on clinics and appointments](/cohort-to-clinic/2026/05/what-we-learned-about-clinics-and-appointments) found that rebooking took up a lot of time for breast screening office (BSO) admin staff. We visited BSOs to see how staff handle requests and where they face challenges.
