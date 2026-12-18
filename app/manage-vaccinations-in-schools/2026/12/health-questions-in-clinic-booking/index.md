@@ -2,6 +2,9 @@
 title: Health questions in the parents’ clinic booking journey
 description: Why we took health questions out of the clinic booking journey for parents, what we learned when teams used it for real, and why we’ve now put them back in.
 date: 2026-12-18
+opengraphImage:
+  src: /manage-vaccinations-in-schools/2026/12/health-questions-in-clinic-booking/parent-health-question.png
+  alt: Screenshot of a page in the parents’ clinic booking journey asking ‘Does your child have any severe allergies?’, with Yes and No options.
 tags:
   - flu vaccine
   - HPV vaccine
