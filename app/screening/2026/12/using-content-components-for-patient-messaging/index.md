@@ -17,7 +17,7 @@ opengraphImage:
 
 NHS patient messages often use similar content and tested patterns. Or at least they should. The templates usually (but not always) start with best practice approaches and evolve through user testing.
 
-Staying on top of different versions through lengthy approval processes is an administrative challenge. Ensuring that all updates cascade through to the many different messages and their various formats, is yet another cognitive burden.
+Staying on top of different versions through lengthy approval processes is an administrative challenge. Ensuring that all updates cascade through to the many different messages and their various formats is yet another cognitive burden.
 
 What if we could write once and reuse infinitely? That’s what we had in mind when we combined our content and interaction design skills to prototype a message building tool: Screening Message Builder.
 
@@ -34,7 +34,7 @@ In the bowel cancer screening service (BCSS), there are several different groupi
 
 Within each of the groupings, there are numerous message templates to send to a person when anything changes in their screening record.
 
-Each of these different messages might have more than one variation. For example, one for someone who has had a previous diagnosis and a slightly different one for someone with no previous diagnosis. Also, one version if their GP ‘endorses’ bowel cancer screening but another if their GP does not (don’t ask - that’s a whole other design history.)
+Each of these different messages might have more than one variation. For example, one for someone who has had a previous diagnosis and a slightly different one for someone with no previous diagnosis. Also, one version if their GP ‘endorses’ bowel cancer screening but another if their GP does not (don’t ask - that’s a whole other design history).
 
 So, the why is simply 100s of letters. All very similar. But not identical. If anything changes, say for example the eligibility age, then someone needs to make that change in every letter that includes it. A content designer’s idea of hell.
 
@@ -57,7 +57,7 @@ Microsoft Copilot reviewed all of the letter templates saved in SharePoint and s
 - personal data statements
 - closures
 
-Within these sections, there can be a long version for app or letter alongside a short version for SMS. Keeping them close together makes it easier to compare and potentially change. This improves the process for drafting new message templates as content can be copied and pasted from the component library (like copying code from the NHS design system). Word is also quite useful for keeping a record of tracked changes and comments.
+Within these sections, there can be a long version for app or letter alongside a short version for SMS. Keeping them close together makes it easier to compare and potentially change them. This improves the process for drafting new message templates as content can be copied and pasted from the component library (like copying code from the NHS design system). Word is also quite useful for keeping a record of tracked changes and comments.
 
 However, this approach falls short when it comes to a change in content as it still relies on copying and pasting into all the relevant templates. This leaves us open to errors and inconsistency. Also, sometimes it’s hard to know if content is suitable until you see it in context with other content.
 
@@ -93,7 +93,7 @@ This is where all the content components are stored. Still organised under the s
 
 ![Start message builder](start-message-builder.png)
 
-This is a tool that allows you to build a message. You start by choosing the format (app or letter) and then populate a frame with the relevant components. The other you select each component dictates the order they appear in, giving a little flexibility of the reading order.
+This is a tool that allows you to build a message. You start by choosing the format (app or letter) and then populate a frame with the relevant components. The order in which you select the components dictates the order they appear in, giving a little flexibility of the reading order.
 
 ![Select message components](selecting-components.png)
 
@@ -101,7 +101,7 @@ There is a chance to review your selection (in the style of a GOV.UK ‘check yo
 
 ![Review message components](review-message-components.png)
 
-Once your happy, you can confirm the components and preview the app message as it would appear on a mobile screen.
+Once you’re happy, you can confirm the components and preview the app message as it would appear on a mobile screen.
 
 ![Preview app message](app-message-preview.png)
 
@@ -111,6 +111,6 @@ It’s hard to find a one size fits all solution to this problem. We now have a 
 
 ## What we're doing next
 
-We want to style the options for previewing a message in other formats, starting with SMS. It would be great to be able to export the message components in a format that could then be saved alongside the findings from research sessions - potentially even just uploaded into Notify template.
+We want to style the options for previewing a message in other formats, starting with SMS. It would be great to be able to export the message components in a format that could then be saved alongside the findings from research sessions - potentially even just uploaded into a Notify template.
 
-If there is enough interest, we'll publish a follow-up design history in the new year about how Dan created the prototype. We would love to work with anyone else interested in this, to design something that can be used across screening and beyond.
+If there is enough interest, we'll publish a follow-up design history in the new year about how Dan created the prototype. We would love to work with anyone else interested in this to design something that can be used across screening and beyond.
