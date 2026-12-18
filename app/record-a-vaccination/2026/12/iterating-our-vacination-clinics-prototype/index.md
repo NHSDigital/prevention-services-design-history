@@ -11,7 +11,7 @@ author:
   - Mark Harnett
 ---
 
-Following our [first round of design and research](/record-a-vaccination/2026/11/reducing-repetitive-admin-when-recording-vaccinations/), we wanted to create another iteration of our clinics prototype to explore these themes in more detail:
+Following our first round of design and research on [how to reduce repetitive admin when recording vaccinations](/record-a-vaccination/2026/11/reducing-repetitive-admin-when-recording-vaccinations/), we wanted to create another iteration of our clinics prototype to explore these themes in more detail:
 
 - setting default answers that can be reused multiple times
 - creating lists of patients in advance
