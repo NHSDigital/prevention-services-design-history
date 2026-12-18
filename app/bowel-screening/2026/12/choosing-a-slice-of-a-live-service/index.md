@@ -3,6 +3,8 @@ title: Choosing a slice of a long-running live service for modernisation
 description: How we went from a broad view of the bowel cancer screening system (BCSS) to one focused problem for our first discovery
 date: 2026-12-18
 author:
+  - Anisha Kanabar
+  - Jason Cadogan
   - Eddie Shannon
 tags:
   - bowel screening
