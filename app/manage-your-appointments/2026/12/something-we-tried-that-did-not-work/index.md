@@ -6,6 +6,10 @@ author: Joe Julier
 
 date: 2026-12-18
 
+opengraphImage:
+  src: /manage-your-appointments/2026/12/something-we-tried-that-did-not-work/month-view-calendar.png
+  alt: Redesigned month view for January 2027, shown as a calendar grid. Each weekday with a clinic shows a small progress bar and how full it is, for example '39/90 booked · 43%'. Weekends have no clinics.
+
 tags:
 
 - pharmacies
