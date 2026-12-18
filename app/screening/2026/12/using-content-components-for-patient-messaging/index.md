@@ -11,15 +11,15 @@ author:
   - Stu Lorente-Cronin
   - Dan Johnston
 opengraphImage:
-  src: /screening/2026/12/post-title/image-name.png
-  alt: Alternative text for the lead image
+  src: /screening/2026/12/using-content-components-for-patient-messaging/app-message-preview.png
+  alt: The message builder prototype showing a prostate screening appointment message in a phone preview.
 ---
 
 NHS patient messages often use similar content and tested patterns. Or at least they should. The templates usually (but not always) start with best practice approaches and evolve through user testing.
 
 Staying on top of different versions through lengthy approval processes is an administrative challenge. Ensuring that all updates cascade through to the many different messages and their various formats, is yet another cognitive burden.
 
-What if we could write once and reuse infinitely? That’s what we had in mind when we combined our content and interaction design skills to prototype a message building tool – Screening Message Builder ©️
+What if we could write once and reuse infinitely? That’s what we had in mind when we combined our content and interaction design skills to prototype a message building tool: Screening Message Builder.
 
 ## Why we did what we did
 
