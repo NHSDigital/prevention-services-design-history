@@ -26,13 +26,13 @@ We’re designing a service that’s better suited to their day-to-day needs. Pa
 
 Our starting point for this work is the [NHS Design System](https://service-manual.nhs.uk/design-system). It’s a valuable set of tried and tested components and patterns for putting together an accessible service, however much of it is geared towards public-facing services.
 
-The needs of our users are very different from someone registering for a new GP, completing a passport application or applying for a licence for their pet pig. 
+The needs of our users are very different from someone registering with a new GP surgery, completing a passport application or applying for a licence for their pet pig. 
 
 ## Creating custom solutions
 
 Complementing the [work being done on the design system to incorporate the needs of staff-facing services](https://digital.nhs.uk/blog/design-matters/2026/one-design-system-is-better-than-2), we’ve made some custom modifications for Rubie.
 
-The default is always to use the robust inbuilt patters, but there are ares where we can help make things feel faster, more efficient, and to keep repetitive interaction to a minimum. This includes introducing:
+The default is always to use the robust inbuilt patterns, but there are areas where we can help make things feel faster, more efficient, and to keep repetitive interaction to a minimum. This includes introducing:
 
 * compact styles
 * modals 
@@ -47,9 +47,9 @@ There are generous margins and spacing, but on an admin tool for internal staff 
 
 We’ve reduced padding and spacing to make things more information dense for easier viewing.
 
-![The participant information table shown side by side, with a compact and non-compact version](compact-compare.png "The difference between having compact mode turned off (left) and on (right) in our prototype") 
+![The participant information table shown side by side, with a compact and non-compact version](compact-compare.png "The difference between having compact mode turned off (left) and on (right) in our prototype.") 
 
-Because every pixel matters, we’ve made similar efficiencies by using smaller radio buttons checkboxes across our service.
+Because every pixel matters, we’ve made similar efficiencies by using smaller radio buttons and checkboxes across our service.
 
 ### Modals 
 
@@ -63,7 +63,7 @@ If the middle of a 6 minute screening appointment where a mammographer may need 
 
 ### A wider layout 
 
-Our users tend to use desktop computers. Giving them a wider layout on means visible space can be utilised, reducing the need to scroll.
+Our users tend to use desktop computers. Giving them a wider layout means more visible space can be utilised, reducing text wrapping and the need to scroll.
 
 This means we can fit more things in on a page, which is especially useful in areas such as our clinic list which has multiple columns containing useful information about each appointment.
 
@@ -79,17 +79,17 @@ Anyone who has completed a task on a GOV.UK or NHS service will notice that you 
 
 This is a well established pattern that helps users focus on each question, and different paths to be delivered based on their answer. But it tends to work best for infrequently used services.
 
-Our users want to complete their data entry accurately, but quickly. They want to skip past questions they don’t need to answer and don’t want to repeatedly go through a series of ‘select > continue’ actions to add information about simple symptom.
+Our users want to complete their data entry accurately, but quickly. They want to skip past questions they don’t need to answer and don’t want to repeatedly go through a series of ‘select' and 'continue’ actions to add information.
 
-We’ve decided to present all our forms on a single page making things easier for users who are using them frequently.
+We’ve decided to present each of our forms on a single page making things easier for users who are using them frequently.
 
-![Our implanted medical device form that appears on a single page, with a single continue action button](one-page-form.png "A selection of questions about a thing grouped on a single page")
+![Our implanted medical device form that appears on a single page, with a single continue action button](one-page-form.png "A selection of questions about a thing grouped on a single page.")
 
 ## Next steps
 
 Some of these developments are relatively small adjustments to standard NHS design patterns that we can easily adopt within our live service build.
 
-Others (such as modals) are more substantial changes that will need thorough testing for compatibility and accessibility before being built for real. Where we’re able to demonstrate genuine efficiency gains with our prototype, there is a greater justification to put into the efforts required to develop these properly.
+Others (such as modals) are more substantial changes that will need thorough extra testing for compatibility and accessibility before being built for real. Where we’re able to demonstrate genuine efficiency gains with our prototype, there is a greater justification to put in the efforts required to develop these properly.
 
-Anything we do end up building will be done with the core NHS design team so it can be made available for the greater good.
+Anything we do end up building will be done in collaboration with the core NHS design team so it can be made available for the greater good.
 
