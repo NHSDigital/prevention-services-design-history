@@ -35,7 +35,7 @@ We:
 
 - reviewed previous user research and user needs, change requests raised by BCSS users between 2008 and 2026, and the programme backlog
 - interviewed 7 programme stakeholders and hub and screening centre managers, using journey maps in Mural to test and add to our understanding
-- visited 2 screening hubs and 2 screening centres: the Southern and London hubs, St Mark’s Hospital and Royal Surrey Hospital
+- visited 2 screening hubs (Southern and London) and 2 screening centres (St Mark’s Hospital and Royal Surrey Hospital)
 - observed 3 colonoscopies to see how clinical teams use BCSS alongside other tools
 - updated our service and journey maps with what we heard and saw
 
@@ -48,7 +48,7 @@ We did not speak to participants directly during pre-discovery. What we know abo
 The service and its staff work well together to deliver screening, but we found friction at several points:
 
 - **Replacement FIT kits**: participants must phone a hub to ask for another faecal immunochemical test (FIT) kit. Staff then use a 2-part BCSS process. If the second part is not completed, the kit is not sent.
-- **Additional support needs**: staff often only find out about a participant’s needs when a problem comes up, which makes consistent support difficult.
+- **Additional support needs**: staff often only find out about a participant’s needs, such as large print for someone with a visual impairment, when a problem comes up, which makes consistent support difficult.
 - **Sample dates on FIT kits**: labs reported high numbers of spoilt kits because of dates being missing or wrong on the returned samples.
 - **Appointments**: inflexible booking of screening centre appointments makes it hard to use capacity well for staff and to manage for participants.
 - **Participant feedback**: paper questionnaires sent after 30 days must be typed up and analysed by hand.
@@ -66,13 +66,13 @@ For each area, we noted whether it was already being addressed. We then scored i
 
 The strongest candidate was: “Make it easier for participants to request a replacement FIT kit, and for hubs to manage and fulfil those requests”. We chose it as a team at a prioritisation workshop, then presented the options to stakeholders.
 
-It cuts across the service in a useful way. Participants need to carry on with screening, and hub staff need a reliable way to process their requests. It is small enough to investigate as one workflow, but it connects to wider questions about communications, uptake, exclusion, the NHS App and how BCSS supports the screening pathway. It also links to communications work that is already under way. As a newly formed team, we wanted our user-centred design work to be visible, and this area lets us show it to participants and staff.
+It cuts across the service in a useful way. Participants need to carry on with screening, and hub staff need a reliable way to process their requests. It is small enough to investigate as one workflow, but it connects to wider questions about communications, uptake, exclusion, the NHS app and how BCSS supports the screening pathway. It also links to communications work that is already under way. As a newly formed team, we wanted our user-centred design work to be visible, and this area lets us show it to participants and staff.
 
 The other shortlisted areas are still important:
 
 - **Participant feedback** was a close runner-up. There is a clear problem, and probably a clear solution that would save staff a lot of time. But it would teach us less about BCSS itself.
 - **Reasonable adjustments** is an area the cervical screening team is already working on. We can build on their research and design patterns later, rather than repeat them.
-- **Eligibility for people outside standard GP registration**, including people in prisons and other detained settings, is a very large area that depends heavily on policy and outside organisations. We risked spending a long time just understanding it.
+- **Eligibility for people outside standard GP registration**, including people in [prisons](/inclusion-team/2026/10/improving-bowel-screening-in-prisons/) and other detained settings, is a very large area that depends heavily on policy and outside organisations. We risked spending a long time just understanding it.
 - **Reportable events** were too large and needed significant scoping before a discovery could start.
 
 ## What we are taking into discovery
