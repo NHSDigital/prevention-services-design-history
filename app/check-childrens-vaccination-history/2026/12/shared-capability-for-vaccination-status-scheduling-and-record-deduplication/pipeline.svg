@@ -1,0 +1,44 @@
+<svg width="960" height="330" viewBox="0 0 960 330" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Pipeline from raw vaccination records to an auditable vaccination status">
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#005eb8"/>
+    </marker>
+  </defs>
+
+  <rect x="0" y="0" width="960" height="330" fill="#ffffff"/>
+
+  <text x="480" y="44" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" fill="#212b32">From raw records to an auditable vaccination status</text>
+
+  <rect x="500" y="70" width="190" height="60" rx="4" fill="#e8edee" stroke="#005eb8" stroke-width="2"/>
+  <text x="595" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#005eb8">Codified schedule</text>
+  <text x="595" y="117" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">Green Book rules as YAML</text>
+
+  <line x1="595" y1="130" x2="595" y2="176" stroke="#005eb8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="30" y="180" width="190" height="110" rx="4" fill="#ffffff" stroke="#005eb8" stroke-width="2"/>
+  <text x="125" y="208" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#005eb8">Raw vaccination</text>
+  <text x="125" y="228" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#005eb8">records</text>
+  <text x="125" y="256" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">Duplicates, gaps and</text>
+  <text x="125" y="275" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">different formats</text>
+
+  <line x1="220" y1="235" x2="261" y2="235" stroke="#005eb8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="265" y="180" width="190" height="110" rx="4" fill="#ffffff" stroke="#005eb8" stroke-width="2"/>
+  <text x="360" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#005eb8">Deduplication</text>
+  <text x="360" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">Choose the best record</text>
+  <text x="360" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">from each set</text>
+
+  <line x1="455" y1="235" x2="496" y2="235" stroke="#005eb8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="500" y="180" width="190" height="110" rx="4" fill="#ffffff" stroke="#005eb8" stroke-width="2"/>
+  <text x="595" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#005eb8">Status engine</text>
+  <text x="595" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">Valid doses, what's due</text>
+  <text x="595" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">and why</text>
+
+  <line x1="690" y1="235" x2="731" y2="235" stroke="#005eb8" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="735" y="180" width="190" height="110" rx="4" fill="#ffffff" stroke="#005eb8" stroke-width="2"/>
+  <text x="830" y="218" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="700" fill="#005eb8">Auditable output</text>
+  <text x="830" y="247" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">Doses, status and</text>
+  <text x="830" y="266" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="14" fill="#425563">recommendations</text>
+</svg>
