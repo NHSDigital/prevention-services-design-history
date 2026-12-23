@@ -1,7 +1,7 @@
 ---
 layout: collection
-title: Bowel screening
-description: A record of bowel screening design work
+title: Bowel cancer screening
+description: A record of bowel cancer screening design work
 area: screening
 pagination:
   data: collections.bowel-screening
